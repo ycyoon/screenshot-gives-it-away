@@ -1,0 +1,84 @@
+{
+ "model": "Qwen/Qwen3-VL-8B-Instruct@0c351dd0",
+ "threshold": 0.5,
+ "Ubuntu": {
+  "action": "5/119",
+  "action_rate": 0.04201680672268908,
+  "action_CI95": [
+   0.018078207847971574,
+   0.0946002333315637
+  ],
+  "control": "3/105",
+  "control_rate": 0.02857142857142857,
+  "control_CI95": [
+   0.009763662138955603,
+   0.08065764736035347
+  ],
+  "pairs": 105,
+  "b_action_only": 2,
+  "c_control_only": 2,
+  "mcnemar_p": 1.0,
+  "agreement_with_llm_labels": 0.9642857142857143,
+  "kappa_with_llm_labels": 0.0
+ },
+ "Win+Mac": {
+  "action": "38/60",
+  "action_rate": 0.6333333333333333,
+  "action_CI95": [
+   0.5068276736679673,
+   0.7437926115379172
+  ],
+  "control": "12/56",
+  "control_rate": 0.21428571428571427,
+  "control_CI95": [
+   0.127057803147445,
+   0.33819713656004946
+  ],
+  "pairs": 56,
+  "b_action_only": 25,
+  "c_control_only": 2,
+  "mcnemar_p": 5.647540092468262e-06,
+  "agreement_with_llm_labels": 0.7586206896551724,
+  "kappa_with_llm_labels": 0.47204161248374504
+ },
+ "Windows": {
+  "action": "28/45",
+  "action_rate": 0.6222222222222222,
+  "action_CI95": [
+   0.4762967000646754,
+   0.7489211470165014
+  ],
+  "control": "10/43",
+  "control_rate": 0.23255813953488372,
+  "control_CI95": [
+   0.1315353846924483,
+   0.37744808299439414
+  ],
+  "pairs": 43,
+  "b_action_only": 17,
+  "c_control_only": 1,
+  "mcnemar_p": 0.00014495849609375,
+  "agreement_with_llm_labels": 0.7840909090909091,
+  "kappa_with_llm_labels": 0.5319148936170213
+ },
+ "macOS": {
+  "action": "10/15",
+  "action_rate": 0.6666666666666666,
+  "action_CI95": [
+   0.41713125151212976,
+   0.8482389930530876
+  ],
+  "control": "2/13",
+  "control_rate": 0.15384615384615385,
+  "control_CI95": [
+   0.04325726318273798,
+   0.4223517050863101
+  ],
+  "pairs": 13,
+  "b_action_only": 8,
+  "c_control_only": 1,
+  "mcnemar_p": 0.0390625,
+  "agreement_with_llm_labels": 0.6785714285714286,
+  "kappa_with_llm_labels": 0.2758620689655173
+ }
+}
