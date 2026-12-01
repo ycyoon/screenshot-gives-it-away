@@ -1,0 +1,368 @@
+{
+ "label": "post-review additional analysis (exploratory)",
+ "n_boot": 20000,
+ "mde_multiplier": 2.8015852181129683,
+ "comparisons": {
+  "visible 2B held-out (pre-registered primary) T+S - T": {
+   "n": 76,
+   "users": 16,
+   "mean": 0.0052290717538395586,
+   "CI95": [
+    -0.06368289008741637,
+    0.0629214257837563
+   ],
+   "CI90": [
+    -0.05087350426297296,
+    0.05391446776503001
+   ],
+   "boot_SE": 0.031972166584234844,
+   "MDE_80power_alpha05": 0.08957274929343774,
+   "smallest_equivalence_margin": 0.05391446776503001,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "visible 137 2B T+S - T": {
+   "n": 137,
+   "users": 38,
+   "mean": 0.02543401100990195,
+   "CI95": [
+    -0.021641558021070643,
+    0.07129006680557813
+   ],
+   "CI90": [
+    -0.01384727802136833,
+    0.06391774170475992
+   ],
+   "boot_SE": 0.023650585090679008,
+   "MDE_80power_alpha05": 0.06625912958976926,
+   "smallest_equivalence_margin": 0.06391774170475992,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "visible 137 2B T+S - T+OCR": {
+   "n": 137,
+   "users": 38,
+   "mean": 0.03721463135643042,
+   "CI95": [
+    -0.012937298604730958,
+    0.08193878427338834
+   ],
+   "CI90": [
+    -0.0037271613331676732,
+    0.0746278243209942
+   ],
+   "boot_SE": 0.024015223022158007,
+   "MDE_80power_alpha05": 0.06728069382856412,
+   "smallest_equivalence_margin": 0.0746278243209942,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "visible 137 4B T+S - T": {
+   "n": 137,
+   "users": 38,
+   "mean": 0.05366000131895252,
+   "CI95": [
+    0.020242480119823457,
+    0.09417688274756089
+   ],
+   "CI90": [
+    0.024991195593534778,
+    0.08663109392251134
+   ],
+   "boot_SE": 0.018836664131640684,
+   "MDE_80power_alpha05": 0.05277251978976329,
+   "smallest_equivalence_margin": 0.08663109392251134,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "visible 137 4B T+S - T+OCR": {
+   "n": 137,
+   "users": 38,
+   "mean": 0.007043817901482137,
+   "CI95": [
+    -0.026549246614817418,
+    0.04150706809160014
+   ],
+   "CI90": [
+    -0.02154258732078281,
+    0.0358283719232823
+   ],
+   "boot_SE": 0.017395527461372087,
+   "MDE_80power_alpha05": 0.04873505259705825,
+   "smallest_equivalence_margin": 0.0358283719232823,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": true
+  },
+  "visible 137 8B T+S - T": {
+   "n": 137,
+   "users": 38,
+   "mean": 0.02422917149710047,
+   "CI95": [
+    -0.011150278242823488,
+    0.06525325967818586
+   ],
+   "CI90": [
+    -0.005773220743524996,
+    0.05817370852481173
+   ],
+   "boot_SE": 0.019552048840434356,
+   "MDE_80power_alpha05": 0.0547767310151837,
+   "smallest_equivalence_margin": 0.05817370852481173,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "visible 137 8B T+S - T+OCR": {
+   "n": 137,
+   "users": 38,
+   "mean": -0.008348257156970518,
+   "CI95": [
+    -0.04216863947997157,
+    0.030681829163229722
+   ],
+   "CI90": [
+    -0.03714422055792595,
+    0.02437801180086355
+   ],
+   "boot_SE": 0.0187537599699779,
+   "MDE_80power_alpha05": 0.05254025671592878,
+   "smallest_equivalence_margin": 0.03714422055792595,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": true
+  },
+  "visible 137 32B T+S - T": {
+   "n": 137,
+   "users": 38,
+   "mean": 0.027127606958571235,
+   "CI95": [
+    -0.00902489379293518,
+    0.06947241155217312
+   ],
+   "CI90": [
+    -0.0032004258775353137,
+    0.06218243041689011
+   ],
+   "boot_SE": 0.020019210851499884,
+   "MDE_80power_alpha05": 0.0560855251998488,
+   "smallest_equivalence_margin": 0.06218243041689011,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "visible 137 32B T+S - T+OCR": {
+   "n": 137,
+   "users": 38,
+   "mean": -0.016757600334242673,
+   "CI95": [
+    -0.055335723731057204,
+    0.02199771358090564
+   ],
+   "CI90": [
+    -0.04838808537199351,
+    0.015245848998510923
+   ],
+   "boot_SE": 0.01953087875613906,
+   "MDE_80power_alpha05": 0.054717421219955785,
+   "smallest_equivalence_margin": 0.04838808537199351,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": true
+  },
+  "visible 137 Gemma-12B T+S - T": {
+   "n": 137,
+   "users": 38,
+   "mean": -0.016227928920014973,
+   "CI95": [
+    -0.06877680153666997,
+    0.0379283724937343
+   ],
+   "CI90": [
+    -0.0595860447249075,
+    0.02797985117451061
+   ],
+   "boot_SE": 0.02671048581766141,
+   "MDE_80power_alpha05": 0.07483170223537629,
+   "smallest_equivalence_margin": 0.0595860447249075,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "visible 137 Gemma-12B T+S - T+OCR": {
+   "n": 137,
+   "users": 38,
+   "mean": -0.0030946142260010845,
+   "CI95": [
+    -0.0515993636863887,
+    0.0500026705597493
+   ],
+   "CI90": [
+    -0.04365032630409165,
+    0.04098459525818798
+   ],
+   "boot_SE": 0.02564840484756022,
+   "MDE_80power_alpha05": 0.07185619188910171,
+   "smallest_equivalence_margin": 0.04365032630409165,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": true
+  },
+  "page-wide 316 q2b V+S - V": {
+   "n": 316,
+   "users": 45,
+   "mean": 0.012508166911482753,
+   "CI95": [
+    -0.01883947864213853,
+    0.04282078192738016
+   ],
+   "CI90": [
+    -0.013395395352579501,
+    0.03784277401918755
+   ],
+   "boot_SE": 0.015675888605697838,
+   "MDE_80power_alpha05": 0.04391733779850857,
+   "smallest_equivalence_margin": 0.03784277401918755,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": true
+  },
+  "page-wide 2B held-out (pre-registered) V+S - V": {
+   "n": 167,
+   "users": 19,
+   "mean": 0.034963647188061595,
+   "CI95": [
+    -0.006778957338740194,
+    0.08255074755247062
+   ],
+   "CI90": [
+    0.0001321646287293432,
+    0.07358215142188473
+   ],
+   "boot_SE": 0.022517926854690725,
+   "MDE_80power_alpha05": 0.06308589101865059,
+   "smallest_equivalence_margin": 0.07358215142188473,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "page-wide 316 q4b V+S - V": {
+   "n": 316,
+   "users": 45,
+   "mean": -0.00269614108059681,
+   "CI95": [
+    -0.029447334840909535,
+    0.026435392740728942
+   ],
+   "CI90": [
+    -0.025042029688058513,
+    0.02155707702799467
+   ],
+   "boot_SE": 0.014218533439029693,
+   "MDE_80power_alpha05": 0.039834433106030534,
+   "smallest_equivalence_margin": 0.025042029688058513,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": true,
+   "equivalent_within_0.05": true
+  },
+  "page-wide 316 q8b V+S - V": {
+   "n": 316,
+   "users": 45,
+   "mean": -0.0042953221433276925,
+   "CI95": [
+    -0.03158201555239052,
+    0.029054615470532497
+   ],
+   "CI90": [
+    -0.027396287226867214,
+    0.023339451435190253
+   ],
+   "boot_SE": 0.015424181490847916,
+   "MDE_80power_alpha05": 0.04321215886625117,
+   "smallest_equivalence_margin": 0.027396287226867214,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": true,
+   "equivalent_within_0.05": true
+  },
+  "page-wide 316 q32b V+S - V": {
+   "n": 316,
+   "users": 45,
+   "mean": 0.003495697186139158,
+   "CI95": [
+    -0.025771508264014083,
+    0.03426715253877595
+   ],
+   "CI90": [
+    -0.02101887277728981,
+    0.02889699061241512
+   ],
+   "boot_SE": 0.015176303915524587,
+   "MDE_80power_alpha05": 0.04251770871532365,
+   "smallest_equivalence_margin": 0.02889699061241512,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": true,
+   "equivalent_within_0.05": true
+  },
+  "page-wide 316 gemma12b V+S - V": {
+   "n": 316,
+   "users": 45,
+   "mean": -0.06237003199746985,
+   "CI95": [
+    -0.1007393573378072,
+    -0.026908222165163566
+   ],
+   "CI90": [
+    -0.09395280935012303,
+    -0.03271265502274029
+   ],
+   "boot_SE": 0.01878615231011925,
+   "MDE_80power_alpha05": 0.052631006617248885,
+   "smallest_equivalence_margin": 0.09395280935012303,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": false
+  },
+  "exposure history 8B 316 V+H - V": {
+   "n": 316,
+   "users": 45,
+   "mean": -0.0062334748299721215,
+   "CI95": [
+    -0.02086746935065851,
+    0.007747573830344661
+   ],
+   "CI90": [
+    -0.01838701297162856,
+    0.005303590531089674
+   ],
+   "boot_SE": 0.007240903793758442,
+   "MDE_80power_alpha05": 0.020286009034371763,
+   "smallest_equivalence_margin": 0.01838701297162856,
+   "equivalent_within_0.02": true,
+   "equivalent_within_0.03": true,
+   "equivalent_within_0.05": true
+  },
+  "exposure history 8B 316 V+H+S - V+H": {
+   "n": 316,
+   "users": 45,
+   "mean": -0.010618221445113265,
+   "CI95": [
+    -0.04522323489662651,
+    0.029232514481517546
+   ],
+   "CI90": [
+    -0.03966203002194846,
+    0.022921365296977882
+   ],
+   "boot_SE": 0.019019587178829764,
+   "MDE_80power_alpha05": 0.0532849942948204,
+   "smallest_equivalence_margin": 0.03966203002194846,
+   "equivalent_within_0.02": false,
+   "equivalent_within_0.03": false,
+   "equivalent_within_0.05": true
+  }
+ }
+}

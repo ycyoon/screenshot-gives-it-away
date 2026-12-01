@@ -1,0 +1,238 @@
+{
+ "label": "post-review additional analysis (exploratory; not pre-registered)",
+ "method": "Holm step-down; sign-flip p by demonstration/user (min attainable 1/10001) or exact McNemar",
+ "n_tests": 23,
+ "tests": [
+  {
+   "table": "T4",
+   "test": "OPeRA appearance probe Hit@1",
+   "estimate": 0.29927007299270075,
+   "p": 0.0005999400059994001,
+   "p_holm_all": 0.008399160083991601,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": true,
+   "source": "robustness_analyses.json"
+  },
+  {
+   "table": "T4",
+   "test": "OPeRA appearance probe MRR",
+   "estimate": 0.26425263066638405,
+   "p": 0.00019998000199980003,
+   "p_holm_all": 0.0031996800319968005,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": true,
+   "source": "robustness_analyses.json"
+  },
+  {
+   "table": "T4",
+   "test": "OPeRA geometry probe MRR",
+   "estimate": 0.03900464189214726,
+   "p": 0.17498250174982502,
+   "p_holm_all": 0.6999300069993001,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": false,
+   "source": "robustness_analyses.json"
+  },
+  {
+   "table": "T4",
+   "test": "WebLINX initial appearance probe MRR (all_candidates, n=633)",
+   "estimate": 0.02692690521327014,
+   "p": 0.0047995200479952005,
+   "p_holm_all": 0.038396160383961604,
+   "p_holm_weblinx_only": 0.014398560143985602,
+   "reject_0.05_holm_all": true,
+   "source": "77a_weblinx_probe_per_pair.json"
+  },
+  {
+   "table": "T4",
+   "test": "WebLINX initial app+ring probe MRR (all_candidates, n=633)",
+   "estimate": 0.03811003791469195,
+   "p": 0.0017998200179982,
+   "p_holm_all": 0.0197980201979802,
+   "p_holm_weblinx_only": 0.011198880111988802,
+   "reject_0.05_holm_all": true,
+   "source": "77a_weblinx_probe_per_pair.json"
+  },
+  {
+   "table": "T4",
+   "test": "WebLINX initial geometry probe MRR (all_candidates, n=633)",
+   "estimate": -0.003285889415481833,
+   "p": 0.3715628437156284,
+   "p_holm_all": 1.0,
+   "p_holm_weblinx_only": 0.3715628437156284,
+   "reject_0.05_holm_all": false,
+   "source": "77a_weblinx_probe_per_pair.json"
+  },
+  {
+   "table": "T4",
+   "test": "WebLINX replication appearance probe MRR (all_candidates, n=1995)",
+   "estimate": 0.011326404511278192,
+   "p": 0.1272872712728727,
+   "p_holm_all": 0.6364363563643636,
+   "p_holm_weblinx_only": 0.2545745425457454,
+   "reject_0.05_holm_all": false,
+   "source": "77a_weblinx_probe_per_pair.json"
+  },
+  {
+   "table": "T4",
+   "test": "WebLINX replication app+ring probe MRR (all_candidates, n=1995)",
+   "estimate": 0.021487830075187973,
+   "p": 0.0014998500149985001,
+   "p_holm_all": 0.018198180181981802,
+   "p_holm_weblinx_only": 0.011198880111988802,
+   "reject_0.05_holm_all": true,
+   "source": "77a_weblinx_probe_per_pair.json"
+  },
+  {
+   "table": "T4",
+   "test": "WebLINX replication appearance probe MRR (size_matched, n=1991)",
+   "estimate": 0.023892616775489702,
+   "p": 0.0013998600139986002,
+   "p_holm_all": 0.018198180181981802,
+   "p_holm_weblinx_only": 0.011198880111988802,
+   "reject_0.05_holm_all": true,
+   "source": "77a_weblinx_probe_per_pair.json"
+  },
+  {
+   "table": "T4",
+   "test": "WebLINX all500 appearance probe MRR (all_candidates, n=2628)",
+   "estimate": 0.016123637366818874,
+   "p": 0.0033996600339966003,
+   "p_holm_all": 0.030596940305969402,
+   "p_holm_weblinx_only": 0.013598640135986401,
+   "reject_0.05_holm_all": true,
+   "source": "77a_weblinx_probe_per_pair.json"
+  },
+  {
+   "table": "T4",
+   "test": "WebLINX all500 app+ring probe MRR (all_candidates, n=2628)",
+   "estimate": 0.02504802207001522,
+   "p": 9.999000099990002e-05,
+   "p_holm_all": 0.0020997900209979003,
+   "p_holm_weblinx_only": 0.0013998600139986002,
+   "reject_0.05_holm_all": true,
+   "source": "77a_weblinx_probe_per_pair.json"
+  },
+  {
+   "table": "T4",
+   "test": "AgentNet Win/macOS cursor rater 1 (McNemar 18/0)",
+   "estimate": null,
+   "p": 7.62939453125e-06,
+   "p_holm_all": 0.0001678466796875,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": true,
+   "source": "exact McNemar on Table 4 counts"
+  },
+  {
+   "table": "T4",
+   "test": "AgentNet Win/macOS cursor rater 2 (McNemar 25/2)",
+   "estimate": null,
+   "p": 5.647540092468262e-06,
+   "p_holm_all": 0.00012989342212677002,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": true,
+   "source": "exact McNemar on Table 4 counts"
+  },
+  {
+   "table": "T4",
+   "test": "AgentNet Win/macOS hover rater 1 (McNemar 5/0)",
+   "estimate": null,
+   "p": 0.0625,
+   "p_holm_all": 0.375,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": false,
+   "source": "exact McNemar on Table 4 counts"
+  },
+  {
+   "table": "T4",
+   "test": "AgentNet Ubuntu cursor rater 1 (McNemar 0/0)",
+   "estimate": null,
+   "p": 1.0,
+   "p_holm_all": 1.0,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": false,
+   "source": "exact McNemar on Table 4 counts"
+  },
+  {
+   "table": "T4",
+   "test": "AgentNet Ubuntu cursor rater 2 (McNemar 2/2)",
+   "estimate": null,
+   "p": 1.0,
+   "p_holm_all": 1.0,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": false,
+   "source": "exact McNemar on Table 4 counts"
+  },
+  {
+   "table": "T5",
+   "test": "OPeRA held-out 2B screenshot-gain DiD",
+   "estimate": 0.10894174195257787,
+   "p": 0.009799020097990201,
+   "p_holm_all": 0.0685931406859314,
+   "p_holm_weblinx_only": null,
+   "reject_0.05_holm_all": false,
+   "source": "robustness_analyses.json"
+  },
+  {
+   "table": "T5",
+   "test": "WebLINX next-click Qwen3-VL-8B initial",
+   "estimate": 0.07582938388625593,
+   "p": 0.0004999500049995,
+   "p_holm_all": 0.007499250074992501,
+   "p_holm_weblinx_only": 0.0044995500449955,
+   "reject_0.05_holm_all": true,
+   "source": "robustness_analyses.json"
+  },
+  {
+   "table": "T5",
+   "test": "WebLINX next-click Qwen2.5-VL-7B initial",
+   "estimate": 0.05845181674565561,
+   "p": 0.0017998200179982,
+   "p_holm_all": 0.0197980201979802,
+   "p_holm_weblinx_only": 0.011198880111988802,
+   "reject_0.05_holm_all": true,
+   "source": "robustness_analyses.json"
+  },
+  {
+   "table": "T5",
+   "test": "WebLINX next-click Qwen3-VL-8B replication",
+   "estimate": 0.09473684210526316,
+   "p": 9.999000099990002e-05,
+   "p_holm_all": 0.0020997900209979003,
+   "p_holm_weblinx_only": 0.0013998600139986002,
+   "reject_0.05_holm_all": true,
+   "source": "robustness_analyses.json"
+  },
+  {
+   "table": "T5",
+   "test": "WebLINX next-click Qwen2.5-VL-7B replication",
+   "estimate": 0.05714285714285714,
+   "p": 9.999000099990002e-05,
+   "p_holm_all": 0.0020997900209979003,
+   "p_holm_weblinx_only": 0.0013998600139986002,
+   "reject_0.05_holm_all": true,
+   "source": "robustness_analyses.json"
+  },
+  {
+   "table": "T5",
+   "test": "WebLINX next-click Qwen3-VL-8B all 500",
+   "estimate": 0.09018264840182648,
+   "p": 9.999000099990002e-05,
+   "p_holm_all": 0.0020997900209979003,
+   "p_holm_weblinx_only": 0.0013998600139986002,
+   "reject_0.05_holm_all": true,
+   "source": "e2_500 recomputed"
+  },
+  {
+   "table": "T5",
+   "test": "WebLINX next-click Qwen2.5-VL-7B all 500",
+   "estimate": 0.05745814307458143,
+   "p": 9.999000099990002e-05,
+   "p_holm_all": 0.0020997900209979003,
+   "p_holm_weblinx_only": 0.0013998600139986002,
+   "reject_0.05_holm_all": true,
+   "source": "e2_500 recomputed"
+  }
+ ],
+ "excluded": "Multimodal-Mind2Web absolute probe level (no paired test reported)"
+}

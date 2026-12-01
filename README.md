@@ -236,6 +236,27 @@ their per-decision metrics (`*_per_sample.csv`) are.
 | Re-ranking combination | `combo_lr_prehover.json` |
 | Second model family | `gemma_part2.json`, `page_metrics_gemma12b.json` |
 
+## Additional robustness analyses
+
+These analyses address questions about the audit and were run after the main results. All run on CPU from the released
+per-sample outputs (`PYTHONPATH=src python scripts/<script>`; scripts 71 to 77 also need `SIGHTREC_PRED_DIR=results`).
+
+| Question (paper section) | Script | Output in `results/` |
+|---|---|---|
+| OPeRA geometry control, box heights, common candidates, fixed-size regions (3.4, 6.1) | `60_geometry_control.py` | `postreview_geometry_control.json` |
+| Hover on pre-action screens and re-analysis without them (7.1) | `61_preaction_hover.py` | `postreview_preaction_hover.json` |
+| Equivalence at several margins, minimum detectable effects (5.5, 7.3) | `62_equivalence_margins.py` | `postreview_equivalence_margins.json` |
+| Probe over fold seeds, within-pair permutation, chance levels, neutralized screens (3.3, 6.1) | `63_probe_inference.py` | `postreview_probe_inference.json` |
+| Position-based and viewport-aware click models (7.3) | `64_click_models.py` | `postreview_click_models.json` |
+| WebLINX shared helpers | `70_review_common.py` | |
+| Patch swap and placebo on one common pair set (6.2) | `71_same_subset_decomposition.py` | `71_same_subset_decomposition.json` |
+| Control-screen quality and events between screens (6.2) | `72_control_quality_intervening.py` | `72_control_quality_intervening.json` |
+| Time between screens and recency (6.2) | `73_time_gaps_recency.py` | `73_time_gaps_recency.json` |
+| Screenshots captured after the click (6.2) | `74_postclick_frame_check.py` | `74_postclick_frame_check.json` |
+| Cursor in WebLINX screenshots (Table 1) | `75_cursor_presence.py` | `75_cursor_presence_auto.json` |
+| WebLINX probe variants and pair counts (6.1) | `76_probe_variant_counts.py` | `76_probe_variant_counts.json` |
+| Holm correction over the paired tests of Tables 4 and 5 (6.1, 6.2) | `77a_weblinx_probe_per_screen.py`, `77_holm_part1.py` | `77a_weblinx_probe_per_pair.json`, `77_holm_part1.json` |
+
 ## Citation
 
 ```bibtex

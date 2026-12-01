@@ -1,0 +1,39 @@
+{
+ "label": "post-review additional analysis (exploratory; not pre-registered)",
+ "n_pairs": 100,
+ "crop_px": 160,
+ "threshold_95pct_recall_synthetic": 0.62415791451931,
+ "synthetic_recall_at_thr": 0.95,
+ "control_crops_above_thr": 0,
+ "action_crops_above_thr": 0,
+ "score_quantiles": {
+  "action": [
+   0.4868326336145401,
+   0.5413697838783265,
+   0.5973487496376038
+  ],
+  "control": [
+   0.48684440553188324,
+   0.5586028158664704,
+   0.5977826118469238
+  ],
+  "synthetic": [
+   0.624135434627533,
+   0.62415791451931,
+   0.6962128281593323
+  ]
+ },
+ "action_above_thr_ids": [],
+ "control_above_thr_ids": [],
+ "screenshot_sizes": {
+  "1366x657": 31,
+  "1366x643": 6,
+  "1920x902": 12,
+  "1920x932": 21,
+  "1366x649": 15,
+  "1920x934": 3,
+  "1366x651": 5,
+  "1920x924": 5,
+  "1920x893": 2
+ }
+}
