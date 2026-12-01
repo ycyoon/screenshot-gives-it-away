@@ -49,12 +49,13 @@ def fig1():
         im = Image.open(s["screenshot_path"]).convert("RGB")
         crops.append(im.crop((int(x0 - 140), int(y0 - 110), int(x1 + 340), int(y1 + 150))))
     d = "data/interim/agentnet_crops/winmac/"
-    crops += [Image.open(d + "41a38791.png").convert("RGB"), Image.open(d + "10c04f98.png").convert("RGB")]
+    # AgentNet crops are 240x240 around the click point; show the central 120x120 enlarged so the cursor is visible
+    crops += [Image.open(d + f).convert("RGB").crop((60, 60, 180, 180)) for f in ["41a38791.png", "10c04f98.png"]]
     titles = ["(a) OPeRA, click-time screenshot", "(b) OPeRA, earlier screenshot (same decision)",
               "(c) AgentNet (Windows), selected action frame", "(d) AgentNet, previous step's frame"]
     notes = ["clicked title in hover colour", "same title, no hover", "cursor on target; hover fill", "no cursor at click point"]
-    fig = plt.figure(figsize=(7.0, 3.6))
-    gs = fig.add_gridspec(2, 2, width_ratios=[2.6, 1.0], hspace=0.35, wspace=0.08)
+    fig = plt.figure(figsize=(7.0, 3.9))
+    gs = fig.add_gridspec(2, 2, width_ratios=[2.2, 1.0], hspace=0.35, wspace=0.08)
     pos = [(0, 0), (1, 0), (0, 1), (1, 1)]
     for k, (im, t, n) in enumerate(zip(crops, titles, notes)):
         r, c = pos[k] if k < 2 else (k - 2, 1)
@@ -67,7 +68,7 @@ def fig1():
         ax.text(0.0, -0.06, n, transform=ax.transAxes, fontsize=7, color=INK2, va="top")
         if k >= 2:  # mark the click point (crop centre)
             h, w = im.size[1], im.size[0]
-            ax.add_patch(plt.Circle((w / 2, h / 2), 26, fill=False, ec=ORANGE, lw=1.2, ls="--"))
+            ax.add_patch(plt.Circle((w / 2, h / 2), 25, fill=False, ec=ORANGE, lw=1.4, ls="--"))
     save(fig, "fig1_examples")
 
 
@@ -115,11 +116,10 @@ def fig3_values():
     wl = {"orig": load("leak_probe_weblinx.json")["all_candidates"]["paired_diff_action_minus_control"],
           "rep": load("leak_probe_weblinx_ext.json")["all_candidates"]["paired_diff_action_minus_control"]}
     row = lambda lab, v, smp, k="d_MRR": (lab, v[k], v[k + "_CI95"][0], v[k + "_CI95"][1], smp)
-    A = [row("OPeRA, appearance", op["appearance"], "orig")]
-    for fam, lab in [("appearance", "WebLINX, appearance"), ("app+ring", "WebLINX, appearance + ring")]:
+    A = [row("OPeRA, appearance", op["appearance"], "orig"), row("OPeRA, geometry (control)", op["geometry"], "orig")]
+    for fam, lab in [("appearance", "WebLINX, appearance"), ("app+ring", "WebLINX, appearance + ring"),
+                     ("geometry", "WebLINX, geometry (control)")]:
         A += [row(lab, wl["orig"][fam], "orig"), row(lab, wl["rep"][fam], "rep")]
-    A += [row("OPeRA, geometry (control)", op["geometry"], "orig"),
-          row("WebLINX, geometry (control)", wl["orig"]["geometry"], "orig"), row("WebLINX, geometry (control)", wl["rep"]["geometry"], "rep")]
     B = [row(lab, load(f)["E2"], smp, "d") for lab, f, smp in [
         ("Qwen3-VL-8B", "e2_full_metrics.json", "orig"), ("Qwen3-VL-8B", "e2_ext_qwen3vl8b_metrics.json", "rep"),
         ("Qwen2.5-VL-7B", "e1b_e2b_metrics.json", "orig"), ("Qwen2.5-VL-7B", "e2_ext_qwen25vl7b_metrics.json", "rep")]]
@@ -133,6 +133,8 @@ def fig3_values():
     pre_ids = set(pd.read_csv(RESULTS / "vlm_per_sample_holdout_users_prehover.csv").sample_id)
     C = [("click-time screens", *gain("vlm_per_sample_holdout_users.csv", pre_ids), "orig"),
          ("pre-action screens", *gain("vlm_per_sample_holdout_users_prehover.csv"), "orig")]
+    did = load("robustness_analyses.json")["opera_reversal_did"]["difference_in_differences"]
+    C += [("difference (click-time minus pre-action)", did["mean"], *did["CI95"], "orig")]
     return A, B, C
 
 
@@ -142,9 +144,9 @@ def fig3():
     json.dump({p: [dict(zip(keys, r)) for r in rows] for p, rows in zip("abc", [A, B, C])}, open(RESULTS / "fig3_values.json", "w"), indent=1)
     panels = [(A, "(a) Leak probe, ΔMRR (action-time − earlier screen)"),
               (B, "(b) WebLINX next-click accuracy, Δ (action-time − earlier)"),
-              (C, "(c) OPeRA: screenshot gain over text (ΔMRR), held-out")]
+              (C, "(c) OPeRA, held-out users: screenshot gain over text (ΔMRR) and its difference")]
     fig, axes = plt.subplots(3, 1, figsize=(7.0, 5.2), gridspec_kw={"height_ratios": [len(A), len(B) + 0.6, len(C) + 0.6]})
-    style = {"orig": (BLUE, "o", "initial / pre-registered sample"), "rep": (ORANGE, "s", "independent replication sample")}
+    style = {"orig": (BLUE, "o", "initial sample"), "rep": (ORANGE, "s", "held-out replication sample")}
     for ax, (rows, title) in zip(axes, panels):
         labels, y = [], []
         prev = None

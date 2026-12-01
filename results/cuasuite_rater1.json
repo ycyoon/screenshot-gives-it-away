@@ -1,0 +1,27 @@
+{
+ "n_clicks": 100,
+ "near_25px_unsure_as_no": {
+  "R1": 89,
+  "R3": 3,
+  "n": 100,
+  "only_R1": 86,
+  "only_R3": 0,
+  "mcnemar_p": 2.5849394142282115e-26
+ },
+ "near_25px_unsure_as_yes": {
+  "R1": 93,
+  "R3": 4,
+  "n": 100,
+  "only_R1": 89,
+  "only_R3": 0,
+  "mcnemar_p": 3.2311742677852644e-27
+ },
+ "visible_anywhere": {
+  "R1": 99,
+  "R3": 30,
+  "n": 100,
+  "only_R1": 69,
+  "only_R3": 0,
+  "mcnemar_p": 3.3881317890172014e-21
+ }
+}

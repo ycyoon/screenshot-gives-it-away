@@ -1,0 +1,56 @@
+{
+ "n_pairs": 1889,
+ "n_participants": 47,
+ "radius_px": 25.0,
+ "logged_near": {
+  "act_rate": 0.9904711487559555,
+  "ctl_rate": 0.0,
+  "diff": {
+   "n": 1889,
+   "clusters": 47,
+   "mean": 0.9904711487559555,
+   "CI95": [
+    0.9858226772685214,
+    0.9946552252552188
+   ],
+   "perm_p": 9.999000099990002e-05
+  },
+  "discordant_act_only": 1871,
+  "discordant_ctl_only": 0,
+  "mcnemar_exact_p": 0.0,
+  "act1_rate": 0.9899417681312864
+ },
+ "drawn_near": {
+  "act_rate": 0.946003176283748,
+  "ctl_rate": 0.0,
+  "diff": {
+   "n": 1889,
+   "clusters": 47,
+   "mean": 0.946003176283748,
+   "CI95": [
+    0.9312991115702479,
+    0.9590903847989379
+   ],
+   "perm_p": 9.999000099990002e-05
+  },
+  "discordant_act_only": 1787,
+  "discordant_ctl_only": 0,
+  "mcnemar_exact_p": 0.0,
+  "act1_rate": 0.907358390682901
+ },
+ "act_drawn_at_logged_position_rate": 0.9645314981471678,
+ "act_drawn_at_logged_position_n": 1889,
+ "ctl_drawn_at_logged_position_rate": 0.9189618644067796,
+ "ctl_drawn_at_logged_position_n": 1888,
+ "click_marker_present_act": {
+  "rate": 0.015352038115404976,
+  "n": 1889,
+  "rate_maskable": 0.019832985386221295
+ },
+ "click_marker_present_act1": {
+  "rate": 0.06511381683430387,
+  "n": 1889,
+  "rate_maskable": 0.06263048016701461
+ },
+ "label": "secondary (a) pre-registered; drawn_at_log and click-marker presence are descriptive"
+}

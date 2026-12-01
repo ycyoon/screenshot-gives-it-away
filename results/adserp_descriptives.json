@@ -1,0 +1,94 @@
+{
+ "n_trials_logs": 2776,
+ "n_dev_excluded": 33,
+ "n_processed": 2743,
+ "funnel": {
+  "click_not_on_visible_candidate": 297,
+  "mousedowns_2": 161,
+  "ok": 1889,
+  "calibration_weak": 141,
+  "no_control_frame": 126,
+  "mousedowns_3": 17,
+  "action_registration_failed": 7,
+  "trial_too_short": 52,
+  "video_unreadable_or_short": 24,
+  "action_frame_out_of_video": 16,
+  "mousedowns_0": 1,
+  "mousedowns_5": 1,
+  "mousedowns_4": 1,
+  "no_video": 10
+ },
+ "n_eligible": 1889,
+ "n_participants": 47,
+ "n_maskable": 958,
+ "n_maskable_participants": 47,
+ "calibration_delta_ms_counts": {
+  "-50": 972,
+  "0": 1231,
+  "50": 256,
+  "-100": 45,
+  "-150": 2,
+  "-1500": 4,
+  "-1450": 3,
+  "1500": 3,
+  "900": 1,
+  "550": 1,
+  "-250": 1,
+  "1450": 1,
+  "850": 1,
+  "1200": 1,
+  "1350": 1,
+  "-200": 3,
+  "-900": 1,
+  "-300": 1
+ },
+ "calibration_frac_eligible": {
+  "mean": 0.8134290704700924,
+  "median": 0.8325,
+  "q10": 0.6436781609195402,
+  "q90": 0.945987525987526,
+  "min": 0.5,
+  "max": 1.0
+ },
+ "gap_action_minus_control_s": {
+  "mean": 4.456379036527262,
+  "median": 2.8,
+  "q10": 2.0,
+  "q90": 9.4,
+  "min": 2.0,
+  "max": 38.4
+ },
+ "control_cursor_min_dist_px": {
+  "mean": 230.83220070358686,
+  "median": 178.1682912305105,
+  "q10": 106.57999145507813,
+  "q90": 432.6811411935649,
+  "min": 100.0,
+  "max": 876.1537422165131
+ },
+ "same_scroll_share": 0.5632609846479619,
+ "n_candidates_act": {
+  "mean": 13.323451561672842,
+  "median": 13.0,
+  "q10": 7.0,
+  "q90": 21.0,
+  "min": 3.0,
+  "max": 33.0
+ },
+ "n_candidates_ctl": {
+  "mean": 13.261514028586554,
+  "median": 13.0,
+  "q10": 7.0,
+  "q90": 21.0,
+  "min": 3.0,
+  "max": 33.0
+ },
+ "target_types": {
+  "organic_title_h3": 1562,
+  "shopping_card_title": 204,
+  "text_ad": 109,
+  "other": 14
+ },
+ "overlay_colour_found": 1889,
+ "recordings_in_zip": 2766
+}

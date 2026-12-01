@@ -257,6 +257,21 @@ per-sample outputs (`PYTHONPATH=src python scripts/<script>`; scripts 71 to 77 a
 | WebLINX probe variants and pair counts (6.1) | `76_probe_variant_counts.py` | `76_probe_variant_counts.json` |
 | Holm correction over the paired tests of Tables 4 and 5 (6.1, 6.2) | `77a_weblinx_probe_per_screen.py`, `77_holm_part1.py` | `77a_weblinx_probe_per_pair.json`, `77_holm_part1.json` |
 
+## Extensions and additional datasets
+
+Each of these analyses was registered before its results (paper, Section 5.8).
+
+| Analysis (paper section) | Scripts | Outputs in `results/` |
+|---|---|---|
+| AdSERP audit on Google result pages: probe, cursor, descriptives (5.2, 6.1) | `95_adserp_common.py`, `95_adserp_ocr.py`, `95_adserp_frames.py`, `95_adserp_probe.py`, `95_adserp_cursor.py`, `95_adserp_descriptives.py` | `adserp_probe.json`, `adserp_probe_per_pair.csv`, `adserp_cursor.json`, `adserp_cursor_per_pair.csv`, `adserp_descriptives.json` |
+| AgentNet extension, 200 Windows and macOS steps (5.4, 6.1) | `34b_agentnet_extension_sample_and_crop.py`, `35b_agentnet_extension_rater2.py`, `36_agentnet_extension_eval.py` | `leak_agentnet_extension.json`; steps in `selections/agentnet_winmac_steps_ext.json` |
+| WebLINX second extension, 500 demonstrations (5.3, 6.2) | `78a_weblinx_extension2_ids.py`, `78b_weblinx_extension2_infer.py`, `78c_weblinx_extension2_eval.py` | `weblinx_extension2_eval.json`, `e2_ext2_*.jsonl`; demos in `selections/weblinx_demos_extension2_500.txt` |
+| CUA-Suite frame-selection rules (5.5, 6.4) | `90_cuasuite_index.py`, `90_cuasuite_frames.py`, `90_cuasuite_rater2.py`, `90_cuasuite_eval.py`, `90_cuasuite_exploratory.py`, `91_cuasuite_rater1_eval.py` | `cuasuite_frame_rules.json`, `cuasuite_rater2_scores.json`, `cuasuite_rater1.json`, `cuasuite_exploratory.json` |
+| Fine-tuning on action-time versus earlier screens (6.5) | `80_build_train_pairs.py`, `81_finetune_lora.py`, `82_eval_finetuned.py`, `83_training_harm_analysis.py` | `training_harm_analysis.json`, `training_harm_train_summary.json`, `training_harm_preds_*.jsonl`; training demos in `selections/weblinx_demos_train_rest.txt` |
+
+Data for AdSERP (Zenodo record 15236546, CC BY 4.0) and CUA-Suite (Hugging Face `ServiceNow/VideoCUA`, MIT) go under
+`data/raw/adserp/` and `data/raw/cuasuite/`; the scripts download only the files they need.
+
 ## Citation
 
 ```bibtex

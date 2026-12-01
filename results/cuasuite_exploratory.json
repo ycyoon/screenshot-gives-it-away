@@ -1,0 +1,106 @@
+{
+ "note": "EXPLORATORY, not pre-registered. Distance = previous logged pointer action (the R3 anchor entry) to the click point, px. At the true movement start the cursor rests there, so for '>60' an ideal 25-px detector should give ~0 near at R4.",
+ "by_previous_pointer_distance": {
+  "<=25": {
+   "n": 5,
+   "R2_near": 4,
+   "R3_near": 4,
+   "R4_near": 3,
+   "R5_near": 4,
+   "R4s_near": 4,
+   "R5s_near": 4
+  },
+  "25-60": {
+   "n": 17,
+   "R2_near": 17,
+   "R3_near": 17,
+   "R4_near": 17,
+   "R5_near": 16,
+   "R4s_near": 17,
+   "R5s_near": 17
+  },
+  "60-130": {
+   "n": 37,
+   "R2_near": 37,
+   "R3_near": 33,
+   "R4_near": 33,
+   "R5_near": 34,
+   "R4s_near": 33,
+   "R5s_near": 35
+  },
+  ">130": {
+   "n": 175,
+   "R2_near": 163,
+   "R3_near": 37,
+   "R4_near": 14,
+   "R5_near": 41,
+   "R4s_near": 28,
+   "R5s_near": 61
+  },
+  "previous action without coordinates": {
+   "n": 66,
+   "R2_near": 58,
+   "R3_near": 14,
+   "R4_near": 12,
+   "R5_near": 15,
+   "R4s_near": 14,
+   "R5s_near": 24
+  }
+ },
+ "by_previous_action_type": {
+  "previous action = HOTKEY": {
+   "n": 17,
+   "R2_near": 14,
+   "R3_near": 3,
+   "R4_near": 3,
+   "R5_near": 5,
+   "R4s_near": 4,
+   "R5s_near": 6
+  },
+  "previous action = KEY_UP": {
+   "n": 1,
+   "R2_near": 1,
+   "R3_near": 1,
+   "R4_near": 0,
+   "R5_near": 0,
+   "R4s_near": 0,
+   "R5s_near": 0
+  },
+  "previous action = MOUSE_UP": {
+   "n": 13,
+   "R2_near": 12,
+   "R3_near": 4,
+   "R4_near": 2,
+   "R5_near": 2,
+   "R4s_near": 2,
+   "R5s_near": 3
+  },
+  "previous action = PRESS": {
+   "n": 10,
+   "R2_near": 8,
+   "R3_near": 1,
+   "R4_near": 1,
+   "R5_near": 2,
+   "R4s_near": 2,
+   "R5s_near": 4
+  },
+  "previous action = TYPING": {
+   "n": 25,
+   "R2_near": 23,
+   "R3_near": 5,
+   "R4_near": 6,
+   "R5_near": 6,
+   "R4s_near": 6,
+   "R5s_near": 11
+  },
+  "previous action = pointer": {
+   "n": 234,
+   "R2_near": 221,
+   "R3_near": 91,
+   "R4_near": 67,
+   "R5_near": 95,
+   "R4s_near": 82,
+   "R5s_near": 117
+  }
+ }
+}

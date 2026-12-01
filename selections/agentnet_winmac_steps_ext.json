@@ -1,0 +1,4602 @@
+[
+ {
+  "step_uid": "20241026003841_ff11a975-1298-4e3a-90ca-b000a0bfc33b#11",
+  "task_id": "20241026003841_ff11a975-1298-4e3a-90ca-b000a0bfc33b",
+  "system": "Windows",
+  "apps": [
+   "adobe photoshop"
+  ],
+  "websites": [],
+  "screen": [
+   2160,
+   1440
+  ],
+  "instruction": "In Photoshop, create a canvas with a resolution of 72 pixels and a size of 16×12 cm, fill it with black, use the custom shape tool, select a flower to draw, set the stroke color to white, draw the flower, set the fill to a color gradient, and fill the flower",
+  "index": 11,
+  "pos": 11,
+  "x": 0.893,
+  "y": 0.756,
+  "image": "7c871682-225d-4346-b643-4346c7817755.png",
+  "prev_image": "82dc183b-ba09-4dfc-b1c0-08f93a4accc8.png",
+  "code": "pyautogui.click(x=0.893, y=0.756)",
+  "action_desc": "Click on the shape layer thumbnail for \"形状 1\" in the Layers panel to access and edit the shape's fill properties."
+ },
+ {
+  "step_uid": "20241129181608_7568cd15-3846-4d1f-b0e6-a7d9b24db2ce#14",
+  "task_id": "20241129181608_7568cd15-3846-4d1f-b0e6-a7d9b24db2ce",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "costco"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Check online only items on Costco, browse items in category Grocery & Household Essentials, browse results in gallery view, add the USD 159.99 Roast Meal to cart, add the Sugar Plum chocolate gift box to cart, view the second page of the results, add the Godiva gift box to cart, add David's combo pack to cart, view items in the cart, remove the sofa set from cart and proceed to checkout.",
+  "index": 14,
+  "pos": 14,
+  "x": 0.865,
+  "y": 0.804,
+  "image": "8823c0ac-a41c-44a9-a9a4-518eed966773.png",
+  "prev_image": "6d68c697-c2e6-4ac2-a541-df3b5dfbb179.png",
+  "code": "pyautogui.click(x=0.865, y=0.804)",
+  "action_desc": "Click the \"Add\" button under the David's Cookies Brownie and Cookie Combo Pack to add it to the cart."
+ },
+ {
+  "step_uid": "20241019094624_a239b738-ac6e-44f5-b7d3-590ebb434bac#8",
+  "task_id": "20241019094624_a239b738-ac6e-44f5-b7d3-590ebb434bac",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "github"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Show me who gave the ever first star for Binder repo.",
+  "index": 8,
+  "pos": 8,
+  "x": 0.53,
+  "y": 0.743,
+  "image": "c821a244-9182-46de-ae41-5be2c809c312.png",
+  "prev_image": "9170ee0a-12d8-4748-ade6-51e04fa93855.png",
+  "code": "pyautogui.click(x=0.530, y=0.743)",
+  "action_desc": "Click the \"Next\" button in the pagination controls to navigate to page 4 of the stargazers list."
+ },
+ {
+  "step_uid": "20241105112241_1b904b3d-db74-444a-a159-17d27ab46cb9#12",
+  "task_id": "20241105112241_1b904b3d-db74-444a-a159-17d27ab46cb9",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "docs.google",
+   "google sheets"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Google Sheets, delete column B. Select B1 to G7, and insert Chart. Change to Series of 'Chinese', 'Math', and 'English' with no label. Then click on Add Series.",
+  "index": 12,
+  "pos": 12,
+  "x": 0.9513,
+  "y": 0.5113,
+  "image": "c0003deb-fd29-458d-8cbe-45b043878d12.png",
+  "prev_image": "77aecf74-650f-4ee5-922e-9ca9681c9417.png",
+  "code": "pyautogui.click(x=0.9513, y=0.5113)",
+  "action_desc": "Click the three-dots menu button next to the Serial Number series to access series management options."
+ },
+ {
+  "step_uid": "20241106105519_be7c02a2-b76b-4e25-b89a-58e10813c53b#1",
+  "task_id": "20241106105519_be7c02a2-b76b-4e25-b89a-58e10813c53b",
+  "system": "Windows",
+  "apps": [
+   "microsoft excel"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Use the sum function to calculate the total scores of Chinese, Mathematics, and English for each student, and then use AVERAGE to calculate the average total score",
+  "index": 1,
+  "pos": 1,
+  "x": 0.1052,
+  "y": 0.4704,
+  "image": "69e70607-38a8-430b-aaef-259684dd9aac.png",
+  "prev_image": "b20ed939-164f-45fc-9fa2-d8412eed547e.png",
+  "code": "pyautogui.click(x=0.1052, y=0.4704)",
+  "action_desc": "Click on the Excel icon (green square with X) in the Office applications group within the Start menu."
+ },
+ {
+  "step_uid": "20241025232724_a0491387-cd32-4382-930b-4b2cd632c412#3",
+  "task_id": "20241025232724_a0491387-cd32-4382-930b-4b2cd632c412",
+  "system": "Darwin",
+  "apps": [
+   "microsoft teams"
+  ],
+  "websites": [],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Reply to the Training Plan Oct 2024 post to ask Cindy to pay attention, attach a file15推荐信-数学专业.doc, and upload file New image to files, then hide the channel General",
+  "index": 3,
+  "pos": 3,
+  "x": 0.867,
+  "y": 0.5494,
+  "image": "f5f8333b-3ed5-4e23-97cd-7ee2b682a242.png",
+  "prev_image": "12662fd5-9dcd-4506-9aed-762b7c8c9fa2.png",
+  "code": "pyautogui.click(x=0.867, y=0.5494)",
+  "action_desc": "Click on the attachment button (paper clip/play icon) in the message composition toolbar to begin attaching files to the reply."
+ },
+ {
+  "step_uid": "20241111170755_992a6eaf-6b62-4eb8-b134-a3a2340d5d82#6",
+  "task_id": "20241111170755_992a6eaf-6b62-4eb8-b134-a3a2340d5d82",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google docs"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Add horizontal lines and separate articles using Google Docs",
+  "index": 6,
+  "pos": 6,
+  "x": 0.1062,
+  "y": 0.163,
+  "image": "257912ba-1de2-4422-a215-f8c352cc19b2.png",
+  "prev_image": "93f47b78-cca4-41f4-af3b-5e45a4753b92.png",
+  "code": "pyautogui.click(x=0.1062, y=0.163)",
+  "action_desc": "Click near the beginning of the title \"Soup for a Lifetime - Meiyou\" to position the cursor at the start of the title text."
+ },
+ {
+  "step_uid": "20241115174703_d7bdfaef-89e2-4dac-a787-24fd015e744d#18",
+  "task_id": "20241115174703_d7bdfaef-89e2-4dac-a787-24fd015e744d",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "google sites"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Google Sites, adjust the default color of the theme to green, the background color to blue, the text size to 15, bold, and the line spacing to 1.5 times. Check the settings of images, navigation, and components in turn, and change the Filled button to purple. Select show frame button in spacing.",
+  "index": 18,
+  "pos": 18,
+  "x": 0.888,
+  "y": 0.892,
+  "image": "b6163ff5-5c6d-45d5-97f6-a8a008d7ed85.png",
+  "prev_image": "690352d7-c1a6-4428-851e-08a540e99e96.png",
+  "code": "pyautogui.click(x=0.888, y=0.892)",
+  "action_desc": "Click on the \"Navigation\" section in the customization sidebar to expand it and view its settings."
+ },
+ {
+  "step_uid": "20241202171051_9a6bc15f-1ea4-4789-b13f-664a48a26b26#25",
+  "task_id": "20241202171051_9a6bc15f-1ea4-4789-b13f-664a48a26b26",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "ikea"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Explore Lighting on ikea.com, go to sub-category Lamps & light fixtures, check products under Desk lamps, view details of TERTIAL Work lamp, view the product in color light blue, check product details, check materials and care tips, add the product and the complied light bulb to shopping bag, continue shopping, search tablecloth, view details of NISSOGA, add the tablecloth in color blue to bag, search utensils, add DIREKT to bag, view shopping bag and continue to checkout.",
+  "index": 25,
+  "pos": 25,
+  "x": 0.719,
+  "y": 0.887,
+  "image": "28050ccd-ce00-4609-b7ba-a6ba7abda9c3.png",
+  "prev_image": "f7d18c25-567d-4b1a-903d-cb1531576a6c.png",
+  "code": "pyautogui.click(x=0.719, y=0.887)",
+  "action_desc": "Click on the \"Continue Shopping\" button to dismiss the confirmation popup and proceed with searching for utensils."
+ },
+ {
+  "step_uid": "20241012020830_89894f54-aeb8-4a6e-92bf-9964814b44f2#14",
+  "task_id": "20241012020830_89894f54-aeb8-4a6e-92bf-9964814b44f2",
+  "system": "Windows",
+  "apps": [
+   "microsoft edge",
+   "code::blocks",
+   "microsoft outlook"
+  ],
+  "websites": [
+   "leetcode"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Search for a question about bubble sort  on LeetCode, copy the official C++ solution, open CodeBlocks to create a C++ project to save the solution in a CPP file, take a screenshot of the sorting problem, and send the screenshot and CPP file to an email recipient.",
+  "index": 14,
+  "pos": 14,
+  "x": 0.9214,
+  "y": 0.0176,
+  "image": "5144b4a6-1131-46f3-991a-2352242a413d.png",
+  "prev_image": "df62dda3-88c3-49a2-9ca1-0fd2fe3a3f93.png",
+  "code": "pyautogui.click(x=0.9214, y=0.0176)",
+  "action_desc": "Click the close button (X) in the top-right corner of the browser window to close the current browser session."
+ },
+ {
+  "step_uid": "20241116133942_ad423cc8-8e12-4165-9799-62333cd5c0cd#3",
+  "task_id": "20241116133942_ad423cc8-8e12-4165-9799-62333cd5c0cd",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "trip"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Select destination Hong Kong Go View Hong Kong scenery pictures View more Right click View Exit Click on map View more Hotels View Hong Kong surrounding facilities, attractions, cuisine Hotels Exit",
+  "index": 3,
+  "pos": 3,
+  "x": 0.625,
+  "y": 0.7102,
+  "image": "83a50345-3c9a-44ca-bad2-fc697ad2e64a.png",
+  "prev_image": "bc977716-ab41-403f-84c3-e740e868eba6.png",
+  "code": "pyautogui.click(x=0.625, y=0.7102)",
+  "action_desc": "Click on the blue \"Go\" button next to \"Explore Hong Kong\" to proceed with viewing Hong Kong content."
+ },
+ {
+  "step_uid": "20241118005244_368f1b88-c163-48c3-8b5e-98f40d68e018#16",
+  "task_id": "20241118005244_368f1b88-c163-48c3-8b5e-98f40d68e018",
+  "system": "Windows",
+  "apps": [
+   "microsoft edge"
+  ],
+  "websites": [
+   "tiktok",
+   "bbc"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open the Microsoft Edge system, click on Settings, click on Screenshot, then print the image, click on Split Screen Settings, set the page to two columns, and then search for the websites \"tiktok\" and \"bbc\".",
+  "index": 16,
+  "pos": 16,
+  "x": 0.6214,
+  "y": 0.3,
+  "image": "9499f35b-cc26-4a23-bc22-761561753304.png",
+  "prev_image": "26159ba2-30a9-4004-b447-ac44c7b65150.png",
+  "code": "pyautogui.click(x=0.6214, y=0.3)",
+  "action_desc": "Click on the BBC website link at the top of the search results that shows the BBC logo, URL \"http://www.bbc.com/news\", and \"Home - BBC News\" text."
+ },
+ {
+  "step_uid": "20241008161336_506e5340-d269-4dfc-9a04-c0b0f640a9ac#6",
+  "task_id": "20241008161336_506e5340-d269-4dfc-9a04-c0b0f640a9ac",
+  "system": "Windows",
+  "apps": [
+   "steam",
+   "blender"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Open Steam, launch Blender from the library, create a new file, enter edit mode, select the top face of the cube, move the face upwards by 5 units, name the file 'cuboid3.blender', and save the file",
+  "index": 6,
+  "pos": 6,
+  "x": 0.3383,
+  "y": 0.2375,
+  "image": "f3d86ea2-d740-4cee-9837-8c2895ad45ec.png",
+  "prev_image": "e3374ac5-2be2-46f2-a036-a181a5bdadcd.png",
+  "code": "pyautogui.click(x=0.3383, y=0.2375)",
+  "action_desc": "Click on the top face of the cube to select it."
+ },
+ {
+  "step_uid": "20241225181116_730bda9e-282b-42b0-ab40-d5b8a2a57a33#9",
+  "task_id": "20241225181116_730bda9e-282b-42b0-ab40-d5b8a2a57a33",
+  "system": "Windows",
+  "apps": [
+   "microsoft word"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In 1Password, create a new item of type \"Password,\" change the title to \"one,\" and set the username to \"999.\" Open \"Create a new password\" in the password field, change the type to \"Memorable Password,\" and set the separator to \"Numbers and Symbols.\" Disable \"Full words\" and use it. Open \"Add more,\" select \"Sign in with,\" and choose \"Google.\" Save the item.",
+  "index": 9,
+  "pos": 9,
+  "x": 0.4979,
+  "y": 0.5556,
+  "image": "4186d111-7e55-4d3e-ab9e-5157e02679b7.png",
+  "prev_image": "f915e3a0-4992-445b-9b1b-d5c94d25bfab.png",
+  "code": "pyautogui.click(x=0.4979, y=0.5556)",
+  "action_desc": "Click on the \"Underscore\" dropdown menu in the Separator field to display the available separator options."
+ },
+ {
+  "step_uid": "20241022220639_a08d4c3a-b803-422c-a023-2a06c07b24a6#16",
+  "task_id": "20241022220639_a08d4c3a-b803-422c-a023-2a06c07b24a6",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "google",
+   "google drive",
+   "google docs"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Google Chrome, open Google Docs, create a new text document, enter the title My Cat, make the title bold, adjust the font size to 20, and center it. Start a new line, adjust the font size to 12, indent, and enter \"This is the photo of my cat.\" Then insert the picture named cat.jpeg on the desktop into the document, save the document, and star the document.",
+  "index": 16,
+  "pos": 16,
+  "x": 0.5814,
+  "y": 0.1961,
+  "image": "610c2fe8-01e7-4a9c-8d56-3abee65611e3.png",
+  "prev_image": "0dcc5d20-fc46-4aa7-be60-ee7fcb02fc24.png",
+  "code": "pyautogui.click(x=0.5814, y=0.1961)",
+  "action_desc": "Click on the Left Align button in the open alignment menu to change the text alignment from center to left-aligned for the paragraph text."
+ },
+ {
+  "step_uid": "20241024105054_58e94594-bff5-4bce-b2a1-04c1bc56d26c#7",
+  "task_id": "20241024105054_58e94594-bff5-4bce-b2a1-04c1bc56d26c",
+  "system": "Windows",
+  "apps": [
+   "intellij idea"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open the InspectionServiceImpl class diagram, copy diagram to clipboard and copy selection to clipboard, export to image file, save UML diagram and view.",
+  "index": 7,
+  "pos": 7,
+  "x": 0.626,
+  "y": 0.7935,
+  "image": "505d4eb4-ce4e-4aa4-8690-39ccb1c194d1.png",
+  "prev_image": "f6920000-8074-4a42-94f6-9833a491ebcc.png",
+  "code": "pyautogui.click(x=0.626, y=0.7935)",
+  "action_desc": "Click on the \"Export to Image File...\" option in the context menu to begin the process of exporting the UML diagram as an image file."
+ },
+ {
+  "step_uid": "20240906225338_976c9b08-5238-4fe9-ae6a-d8a30c77c6f9#5",
+  "task_id": "20240906225338_976c9b08-5238-4fe9-ae6a-d8a30c77c6f9",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "google",
+   "character.ai"
+  ],
+  "screen": [
+   1470,
+   956
+  ],
+  "instruction": "Log in character.ai use one google account\nsearch the character ai.\nclick log in.\nclick one account.\ntype in the birthday.\nclick continue.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.5506,
+  "y": 0.4398,
+  "image": "33b0ec89-81fc-426a-8c9a-504d1d9952a4.png",
+  "prev_image": "cf2bc6b7-5f56-4a50-ae49-1f5dc47118f0.png",
+  "code": "pyautogui.click(x=0.5506, y=0.4398)",
+  "action_desc": "Click on the \"Continue with Google\" button in the login modal to proceed with Google account authentication."
+ },
+ {
+  "step_uid": "20241001204258_483f9f0c-9d45-4df3-838d-2f429c1bd151#5",
+  "task_id": "20241001204258_483f9f0c-9d45-4df3-838d-2f429c1bd151",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "chrome web store"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Add Bing AI extension to Chrome",
+  "index": 5,
+  "pos": 5,
+  "x": 0.4321,
+  "y": 0.2607,
+  "image": "af909fca-f055-49bd-b61e-43d5da41b98f.png",
+  "prev_image": "7fa09826-33c4-48aa-adc0-efc0dfa80a40.png",
+  "code": "pyautogui.click(x=0.4321, y=0.2607)",
+  "action_desc": "Click on the \"Bing AI For Chrome Bing Unchained\" extension, which is the first search result with the purple icon featuring a right arrow/play symbol."
+ },
+ {
+  "step_uid": "20241205132242_09a8a8b3-af9b-4a05-a77f-8633b1e0752a#11",
+  "task_id": "20241205132242_09a8a8b3-af9b-4a05-a77f-8633b1e0752a",
+  "system": "Windows",
+  "apps": [
+   "qq music"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In QQ Music settings, turn off power on auto start, auto play songs, auto open lyrics, auto switch between lists, automatically control the computer to play songs with your phone, automatically adjust to the best volume, respond to multimedia keyboards, automatically play MV when there are MV resources for copyright free songs, synchronize the recently played list to the cloud, prioritize playing local download quality, and then check to clear the current playback queue. Add all songs in the list where the song is located to the playback queue.",
+  "index": 11,
+  "pos": 11,
+  "x": 0.5594,
+  "y": 0.5731,
+  "image": "2dcc078f-fcbe-42d1-b89d-e28df7d89b63.png",
+  "prev_image": "e639d3dc-205b-4820-8f9c-daf68aa8f600.png",
+  "code": "pyautogui.click(x=0.5594, y=0.5731)",
+  "action_desc": "Click on the green \"允许\" (Allow) toggle button to disable the \"优先播放本地下载品质\" (Prioritize playing local download quality) feature."
+ },
+ {
+  "step_uid": "20241016190121_6c48df91-bc08-442c-84c0-4f6212bee8d3#1",
+  "task_id": "20241016190121_6c48df91-bc08-442c-84c0-4f6212bee8d3",
+  "system": "Darwin",
+  "apps": [
+   "wps office"
+  ],
+  "websites": [],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Click the annotation to solve the annotation by adding the answer and then click solved for that annotation.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.6284,
+  "y": 0.4372,
+  "image": "f6974fdc-8169-4823-bc9a-f279576b83b1.png",
+  "prev_image": "89cdc310-16bb-46de-aa28-3101de9c2ece.png",
+  "code": "pyautogui.click(x=0.6284, y=0.4372)",
+  "action_desc": "Click on the reply button next to the timestamp in the annotation panel to begin responding to the selected \"second\" annotation."
+ },
+ {
+  "step_uid": "20241019170348_6718e249-2d21-4b5b-90f9-0ef2b093ab64#2",
+  "task_id": "20241019170348_6718e249-2d21-4b5b-90f9-0ef2b093ab64",
+  "system": "Windows",
+  "apps": [
+   "microsoft excel"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In Excel, uncheck the protection lock for cells B2 to D6. Then select the entire sheet and set Protect Sheet. Set the password as \"1\" and make the sheet unchangeable. Select cell C4 and change the content to 90. Save the changes.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.2755,
+  "y": 0.1676,
+  "image": "4e79069c-3c1b-4cde-8b5a-8a0ad3c4a754.png",
+  "prev_image": "9ff4f0fb-059c-44a5-b546-763a85bc484e.png",
+  "code": "pyautogui.click(x=0.2755, y=0.1676)",
+  "action_desc": "Click on cell E1 in the spreadsheet to position the cursor near the data range that needs to be modified."
+ },
+ {
+  "step_uid": "20241228112149_55e6cf86-901e-4767-97ba-e5b29b8fd620#1",
+  "task_id": "20241228112149_55e6cf86-901e-4767-97ba-e5b29b8fd620",
+  "system": "Windows",
+  "apps": [
+   "libreoffice writer"
+  ],
+  "websites": [],
+  "screen": [
+   3200,
+   2000
+  ],
+  "instruction": "writerOpen the character formatting dialog in LibreOffice Writer and set the '2' in 'H2O' as a subscript for a chemistry report you are writing.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.4462,
+  "y": 0.641,
+  "image": "0889c5f4-8772-42ef-876d-e6cce5405802.png",
+  "prev_image": "943ed5f1-9ca5-4275-a5bb-a3945a754060.png",
+  "code": "pyautogui.click(x=0.4462, y=0.641)",
+  "action_desc": "Click on the \"Subscript\" option located at the bottom of the Format menu to apply subscript formatting to the text."
+ },
+ {
+  "step_uid": "20241219180803_35bfc2ab-97a1-4e9a-91e6-c71cdcb77883#7",
+  "task_id": "20241219180803_35bfc2ab-97a1-4e9a-91e6-c71cdcb77883",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "linkedin"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Linkedin, click your own profile picture, click add photo, click on Upload photo, select the cat photo as your profile picture, drag the slider to tilt the photo, and save the photo. Click the background image to change the background image, select the whale image, drag the image to adjust the position, and click on Apply.",
+  "index": 7,
+  "pos": 7,
+  "x": 0.7791,
+  "y": 0.9265,
+  "image": "64d07e24-3bb3-4f63-b065-c75baa08bb1e.png",
+  "prev_image": "dcd716c1-b818-4287-9b7d-beada543afbc.png",
+  "code": "pyautogui.click(x=0.7791, y=0.9265)",
+  "action_desc": "Click the \"Save photo\" button located at the bottom right of the Edit photo dialog to save the tilted cat profile picture."
+ },
+ {
+  "step_uid": "20241220193258_d5e49116-405b-447a-b809-48a91bcfaf9a#12",
+  "task_id": "20241220193258_d5e49116-405b-447a-b809-48a91bcfaf9a",
+  "system": "Windows",
+  "apps": [
+   "microsoft edge"
+  ],
+  "websites": [
+   "freedom"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "From the Run window, open the Freedom homepage and go to \"Unlock Premium.\" Close the discount popup window, select \"￥8.99/mo\" and choose \"START MONTHLY.\" Set the coupon code to \"1234,\" input the card number \"1111111111,\" set the expiration year to \"01/20,\" and the CVV to \"4567,\" then click \"UPGRADE.\"",
+  "index": 12,
+  "pos": 12,
+  "x": 0.527,
+  "y": 0.67,
+  "image": "9bd9b807-aa85-41d4-82eb-be899796e06e.png",
+  "prev_image": "01f95fc1-ae62-4eaf-9fa2-fbef32a4c800.png",
+  "code": "pyautogui.click(x=0.527, y=0.670)",
+  "action_desc": "Click on the CVV security code input field next to the expiration date field to prepare for entering the CVV."
+ },
+ {
+  "step_uid": "20241015035232_9d4d9829-9e7c-46e9-b88c-778751b3fca1#16",
+  "task_id": "20241015035232_9d4d9829-9e7c-46e9-b88c-778751b3fca1",
+  "system": "Windows",
+  "apps": [
+   "adobe photoshop"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Select the rectangle tool in Photoshop, use the color picker to select color of dumplings as the fill color, the color of background as the stroke color, set the width of stroke to 20px, select the second stroke color, then draw a rectangle, center it. Set its width to 1000, height to 50.",
+  "index": 16,
+  "pos": 16,
+  "x": 0.0125,
+  "y": 0.1231,
+  "image": "a91c0f1f-8388-4fbd-80e4-c55ddd579697.png",
+  "prev_image": "42565d86-48a0-44ed-a1c3-92ac944f7a2d.png",
+  "code": "pyautogui.click(x=0.0125, y=0.1231)",
+  "action_desc": "Click on the Move tool (the arrow/cross icon) at the top of the left toolbar to select it for manipulating the rectangle's position and dimensions."
+ },
+ {
+  "step_uid": "20241018215653_f387b277-63e3-4946-9c09-1a1731f33490#2",
+  "task_id": "20241018215653_f387b277-63e3-4946-9c09-1a1731f33490",
+  "system": "Windows",
+  "apps": [
+   "microsoft powerpoint"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Using PowerPoint, insert WordArt \"Introduction\" and insert a ribbon shape.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.8,
+  "y": 0.364,
+  "image": "b554bb41-ac15-4d0d-b91c-1529acc5ee23.png",
+  "prev_image": "7d6fc983-c3a2-4313-8853-a7be386bc1a1.png",
+  "code": "pyautogui.click(x=0.800, y=0.364)",
+  "action_desc": "Click on the light blue WordArt style in the gallery to select it for creating the \"Introduction\" text."
+ },
+ {
+  "step_uid": "20241022072719_64923e7e-cecf-4662-b0de-d4e0f2cb4d47#3",
+  "task_id": "20241022072719_64923e7e-cecf-4662-b0de-d4e0f2cb4d47",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "google contacts",
+   "google drive"
+  ],
+  "screen": [
+   1512,
+   982
+  ],
+  "instruction": "Go to Google Drive, upload a recent file, and then download yesterday's paper sharing file.",
+  "index": 3,
+  "pos": 3,
+  "x": 0.9362,
+  "y": 0.3924,
+  "image": "85aa81a9-df4f-433f-8d37-80c6a6a1c7c2.png",
+  "prev_image": "4debd4e4-dd7b-4151-b2f4-0c1234f44254.png",
+  "code": "pyautogui.click(x=0.9362, y=0.3924)",
+  "action_desc": "Click on the Google Drive icon in the Google Apps menu to navigate to Google Drive."
+ },
+ {
+  "step_uid": "20241206115209_8258a5b8-ef08-4daa-b510-ec97ea73de7c#5",
+  "task_id": "20241206115209_8258a5b8-ef08-4daa-b510-ec97ea73de7c",
+  "system": "Darwin",
+  "apps": [
+   "spotify"
+  ],
+  "websites": [],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Spotify, drag the sidebar, expand My Library, and pull it to the maximum size. Click on Your Episodes, view Available offline, view unplayed, click the first audiobook, view all episodes. Click the artist DU Xuanda, drag the library to the minimum, like the first song, add it to the playlist Leisure, and add it to the play queue.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.7724,
+  "y": 0.3418,
+  "image": "09a44767-e803-400c-984f-d2c5d6462135.png",
+  "prev_image": "f4a7a9e5-73e2-4e5b-87ed-8aa19ef125ab.png",
+  "code": "pyautogui.click(x=0.7724, y=0.3418)",
+  "action_desc": "Click the X button next to the \"Available offline\" filter to clear the current filter."
+ },
+ {
+  "step_uid": "20241223103532_4857101b-fbe8-47f7-bdc9-fd6cec5520e3#2",
+  "task_id": "20241223103532_4857101b-fbe8-47f7-bdc9-fd6cec5520e3",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google",
+   "amazon"
+  ],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "Search for Amazon on Google and click on zby's Amazon. com， Remove the first and second items from the top picks for you list, select the third item, click see all option, choose rainbow and 80z, and click add to list.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.4348,
+  "y": 0.1778,
+  "image": "4e7e7581-c62f-4e43-8390-2a10a72a0b00.png",
+  "prev_image": "674658ec-40c3-4b6d-a9ce-4bd56135357f.png",
+  "code": "pyautogui.click(x=0.4348, y=0.1778)",
+  "action_desc": "Click on \"Today's Amazon.com\" in the top navigation menu to access personalized recommendations that likely include the \"top picks for you\" section."
+ },
+ {
+  "step_uid": "20241128213439_fb54ccb8-12f3-4753-ab1e-3e72b7d087d1#17",
+  "task_id": "20241128213439_fb54ccb8-12f3-4753-ab1e-3e72b7d087d1",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "gitlab"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Gitlab, click Create New Group, Click on Learn more about subgroups, select the first paragraph, translate it into Chinese, and turn on reading mode, Click on Get free trial, write BIT as company name, Select number of employees, select 500 - 1,999, select Canada as country, British Columbia as province, and write 123 as phone number.",
+  "index": 17,
+  "pos": 17,
+  "x": 0.2019,
+  "y": 0.3584,
+  "image": "c61b35a2-fd99-40bc-9193-741c126653c8.png",
+  "prev_image": "8bd3a89e-aca3-4da7-abe4-a42ac388b3c6.png",
+  "code": "pyautogui.click(x=0.2019, y=0.3584)",
+  "action_desc": "Click on the \"Canada\" option in the country dropdown list to select it as the country."
+ },
+ {
+  "step_uid": "20241227163519_9f300be8-2655-4c37-ab48-0e4c9e2aba31#9",
+  "task_id": "20241227163519_9f300be8-2655-4c37-ab48-0e4c9e2aba31",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "trip"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Trip, check insurance, Click on International Travel Insurance (One-Way Trip), Click on Benefits Guide, Scroll down, check Policy Provisions and Claims, set destination to India, departure on January 1, Click on I have read and agreed to the Declaration, Policy Wording, check Price details, Click on Buy.",
+  "index": 9,
+  "pos": 9,
+  "x": 0.231,
+  "y": 0.791,
+  "image": "e44e9c7c-6879-4af0-87ea-e1b4d9c2bc89.png",
+  "prev_image": "24ca20bd-83f5-4af0-8ad0-c82a19d14bec.png",
+  "code": "pyautogui.click(x=0.231, y=0.791)",
+  "action_desc": "Click on the \"Departure Date\" field to open the date picker."
+ },
+ {
+  "step_uid": "20241116181157_b70aadae-5e86-49d1-8669-9008a1485411#9",
+  "task_id": "20241116181157_b70aadae-5e86-49d1-8669-9008a1485411",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "microsoft bing"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Search for travel websites in MS Bing and buy a plane ticket for travel",
+  "index": 9,
+  "pos": 9,
+  "x": 0.6505,
+  "y": 0.3315,
+  "image": "8bc3da17-9210-445c-bae4-2abba16a2b1c.png",
+  "prev_image": "88e711d1-b6a1-40d6-ba39-613a83a20ce8.png",
+  "code": "pyautogui.click(x=0.6505, y=0.3315)",
+  "action_desc": "Click on December 2nd in the calendar to change the return date from December 3rd to December 2nd."
+ },
+ {
+  "step_uid": "20240920184658_88f3efb7-d0b9-4822-8afc-bcc1d91039cb#2",
+  "task_id": "20240920184658_88f3efb7-d0b9-4822-8afc-bcc1d91039cb",
+  "system": "Darwin",
+  "apps": [
+   "file explorer"
+  ],
+  "websites": [],
+  "screen": [
+   1024,
+   640
+  ],
+  "instruction": "Add tags to three file and use the Mac Finder's go-to-folder function to access all files with that color of tag ",
+  "index": 2,
+  "pos": 2,
+  "x": 0.3307,
+  "y": 0.7932,
+  "image": "8175d8a4-e545-4c33-9b3d-7c5fb764a5ed.png",
+  "prev_image": "c4c6fac6-9bfa-43ee-95c2-9300fea5dfbc.png",
+  "code": "pyautogui.click(x=0.3307, y=0.7932)",
+  "action_desc": "Click on the orange color tag (second circle from the left) in the context menu to apply this tag to the \"2024Fall\" folder."
+ },
+ {
+  "step_uid": "20241123173707_9f533c65-b78e-4bbf-8f87-27980fc0d9ef#3",
+  "task_id": "20241123173707_9f533c65-b78e-4bbf-8f87-27980fc0d9ef",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "163 mail"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In 163 mail, perform general settings such as folders and tags, multi tag windows, and select skins for setting skin changes",
+  "index": 3,
+  "pos": 3,
+  "x": 0.0552,
+  "y": 0.4815,
+  "image": "a0c53df9-2445-4530-9e82-5e90ad83c7b3.png",
+  "prev_image": "d8127368-896f-416f-b443-a2992f8e4137.png",
+  "code": "pyautogui.click(x=0.0552, y=0.4815)",
+  "action_desc": "Click on the \"Skin change\" option in the left sidebar menu to access the interface for selecting and changing the application's visual theme."
+ },
+ {
+  "step_uid": "20241006115616_7f36d54c-aa22-4b38-845c-6f5d881d0c59#11",
+  "task_id": "20241006115616_7f36d54c-aa22-4b38-845c-6f5d881d0c59",
+  "system": "Windows",
+  "apps": [],
+  "websites": [],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Delete all the non-application files on desktop, clear the recycle bin, then sort all the icon by name",
+  "index": 11,
+  "pos": 11,
+  "x": 0.5309,
+  "y": 0.5,
+  "image": "896e353e-95e9-46d1-8b3a-75be7fe0a32c.png",
+  "prev_image": "c9616d81-655f-4184-b608-06e5303a8d36.png",
+  "code": "pyautogui.click(x=0.5309, y=0.5)",
+  "action_desc": "Click the \"是(Y)\" (Yes) button on the confirmation dialog to permanently delete all items in the Recycle Bin."
+ },
+ {
+  "step_uid": "20241020224726_8881dd00-7c46-47d4-972b-0aa7df58527d#18",
+  "task_id": "20241020224726_8881dd00-7c46-47d4-972b-0aa7df58527d",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "amazon mturk"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Add 3 qualifications for AgentNet HIT in MTurk: add approved HIT rate > 90%, Number of HITs approved > 100, and my acustomed High quality worker is not granted, then preview and finish editing.",
+  "index": 18,
+  "pos": 18,
+  "x": 0.3328,
+  "y": 0.4681,
+  "image": "e4165b3d-68c0-480f-bb98-d3aceb61effc.png",
+  "prev_image": "a6cf6087-b3f2-42c3-adf0-f1e0a25e8eec.png",
+  "code": "pyautogui.click(x=0.3328, y=0.4681)",
+  "action_desc": "Click on the \"has not been granted\" option in the dropdown menu to set the comparison operator for the \"High quality worker\" qualification."
+ },
+ {
+  "step_uid": "20241119170129_b8c1a08d-7579-4fa6-8d89-c7e297cfec10#13",
+  "task_id": "20241119170129_b8c1a08d-7579-4fa6-8d89-c7e297cfec10",
+  "system": "Darwin",
+  "apps": [
+   "keynote"
+  ],
+  "websites": [],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Keynote, change the page setup to standard (4:3), select White theme in Basic category to create a blank presentation, and then go to full screen. In Slide sector of Format option, change the layout to Photo-Horizontal, the title to MCN Data Tracking, the subtitle to Cassie (line feed) Nov 19, 2024. Select the title, change the shape style to green style in Style sector, reduce its font size to 70pt in Text sector.",
+  "index": 13,
+  "pos": 13,
+  "x": 0.8965,
+  "y": 0.1432,
+  "image": "547ef6f3-1a30-4a87-a1aa-9996404f07ff.png",
+  "prev_image": "fa4dc096-46a7-4632-96dd-d5357f342bbb.png",
+  "code": "pyautogui.click(x=0.8965, y=0.1432)",
+  "action_desc": "Click on the green text style option in the Shape Styles grid of the Format panel to apply this style to the selected title text."
+ },
+ {
+  "step_uid": "20241008101154_9dea39db-a426-4fd5-8eed-98e4737fd23c#4",
+  "task_id": "20241008101154_9dea39db-a426-4fd5-8eed-98e4737fd23c",
+  "system": "Darwin",
+  "apps": [
+   "microsoft powerpoint",
+   "wps office"
+  ],
+  "websites": [
+   "overleaf"
+  ],
+  "screen": [
+   1512,
+   982
+  ],
+  "instruction": "Export a PPT file as a PDF, delete all pages except the last page, crop the last page, and upload the final PDF to an Overleaf project.",
+  "index": 4,
+  "pos": 4,
+  "x": 0.28,
+  "y": 0.3283,
+  "image": "3c4e4969-0b95-429b-a116-b7c6061bb247.png",
+  "prev_image": "39afc914-a7f3-46ac-baee-35cb973c8bcd.png",
+  "code": "pyautogui.click(x=0.28, y=0.3283)",
+  "action_desc": "Click on the Desktop folder in the sidebar of the Save As dialog to select it as the save location."
+ },
+ {
+  "step_uid": "20241017192504_83f17a00-1c6b-4401-a776-a0df083184ad#3",
+  "task_id": "20241017192504_83f17a00-1c6b-4401-a776-a0df083184ad",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "ctrip",
+   "baidu"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Book a second-class high-speed train ticket from Changchun to Dalian from 6:00 to 9:48 on October 15, 2024 on the Ctrip travel website",
+  "index": 3,
+  "pos": 3,
+  "x": 0.1828,
+  "y": 0.2917,
+  "image": "6a5b384d-8033-4d77-a75d-3727dd22ef59.png",
+  "prev_image": "9a7808b6-8296-42fd-9b81-4dfda5def79a.png",
+  "code": "pyautogui.click(x=0.1828, y=0.2917)",
+  "action_desc": "Click on the \"火车票\" (train ticket) text link in the first search result to access Ctrip's train ticket booking service."
+ },
+ {
+  "step_uid": "20241118195649_53df6cde-eb80-4355-832f-30a65c416f32#8",
+  "task_id": "20241118195649_53df6cde-eb80-4355-832f-30a65c416f32",
+  "system": "Windows",
+  "apps": [
+   "microsoft powerpoint"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Develop a “meet the team” slide with hover animations for profiles in PowerPoint.",
+  "index": 8,
+  "pos": 8,
+  "x": 0.4562,
+  "y": 0.187,
+  "image": "13cbbd1b-6eb4-414d-8c0f-d8416748df33.png",
+  "prev_image": "5f45ec4a-fc7e-478d-800d-28dc69ea9dc0.png",
+  "code": "pyautogui.click(x=0.4562, y=0.187)",
+  "action_desc": "Click on the dropdown arrow below the Split animation option to expand more animation choices."
+ },
+ {
+  "step_uid": "20241124231638_0c032cc5-da3b-4cb5-8498-a5cce011ac58#6",
+  "task_id": "20241124231638_0c032cc5-da3b-4cb5-8498-a5cce011ac58",
+  "system": "Darwin",
+  "apps": [
+   "numbers"
+  ],
+  "websites": [],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Numbers, select the table and enter Mon, Tues, Wed, Thur, and Fri in the first column. In the first row, name the two columns Am and Pm.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.0288,
+  "y": 0.5881,
+  "image": "63bb8f66-99f4-439e-a8a1-f337e9ae963d.png",
+  "prev_image": "13882f4e-4dd7-4e47-bdf0-16d72fe305b2.png",
+  "code": "pyautogui.click(x=0.0288, y=0.5881)",
+  "action_desc": "Click on the \"Item 3\" cell in the first column of the table to enter edit mode."
+ },
+ {
+  "step_uid": "20241206205931_03a07bd7-942f-4ed4-a056-93c1eed1a16e#1",
+  "task_id": "20241206205931_03a07bd7-942f-4ed4-a056-93c1eed1a16e",
+  "system": "Windows",
+  "apps": [
+   "microsoft edge"
+  ],
+  "websites": [
+   "budget"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open the Budget homepage from the run window, then in \"Meetings & Groups Car Rentals\" under \"Cars & Services,\" for the event \"Weddings,\" set the submission information. Set Address Line 1 to (New York), City to (New York), State to (New York), and add the postal code as (NY10001). Change the phone number from (153253641) to (18438096124).",
+  "index": 1,
+  "pos": 1,
+  "x": 0.4073,
+  "y": 0.7333,
+  "image": "44a7bee4-a3dd-4160-8212-0531d98a991f.png",
+  "prev_image": "032532f6-b093-4a34-8e10-e54694c036bd.png",
+  "code": "pyautogui.click(x=0.4073, y=0.7333)",
+  "action_desc": "Click on the Address Line 1 text field to position the cursor for typing."
+ },
+ {
+  "step_uid": "20241027114247_4c678bdf-7fb6-4b8e-b88a-524f4a85ee18#9",
+  "task_id": "20241027114247_4c678bdf-7fb6-4b8e-b88a-524f4a85ee18",
+  "system": "Darwin",
+  "apps": [
+   "iterm",
+   "visual studio code"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "open the iTerm terminal on mac, use spotlight to open vscode, comment out the line for response_format when call an llm via the openai completions api. run the script to see the result",
+  "index": 9,
+  "pos": 9,
+  "x": 0.5072,
+  "y": 0.9167,
+  "image": "b649ef7e-85e8-4bc8-92da-0cd4d5567146.png",
+  "prev_image": "e6d4c5c2-98ed-4dd3-9dc2-807983561773.png",
+  "code": "pyautogui.click(x=0.5072, y=0.9167)",
+  "action_desc": "Click on the \"Run Python File\" button in the terminal area at the bottom of the screen to execute the try_wesome.py script."
+ },
+ {
+  "step_uid": "20241012024616_d10a08a0-f3f2-4b72-a1fa-6465fb17834d#16",
+  "task_id": "20241012024616_d10a08a0-f3f2-4b72-a1fa-6465fb17834d",
+  "system": "Windows",
+  "apps": [
+   "windows settings"
+  ],
+  "websites": [],
+  "screen": [
+   1600,
+   900
+  ],
+  "instruction": "Adjust your device's screen brightness using the system settings menu, then ensure the clock app shows the correct time zone based on your location for better time management.",
+  "index": 16,
+  "pos": 16,
+  "x": 0.8812,
+  "y": 0.9322,
+  "image": "29113934-7472-40c6-950b-93f63c355166.png",
+  "prev_image": "9075ad1e-5476-4b6a-a266-ddc4844290c5.png",
+  "code": "pyautogui.click(x=0.8812, y=0.9322)",
+  "action_desc": "Click on the \"Date and time settings\" link at the bottom of the calendar panel to access the time zone settings."
+ },
+ {
+  "step_uid": "20240924024703_8d1690fa-d14a-438a-96d7-405fc5bcbb4c#2",
+  "task_id": "20240924024703_8d1690fa-d14a-438a-96d7-405fc5bcbb4c",
+  "system": "Darwin",
+  "apps": [
+   "file explorer"
+  ],
+  "websites": [],
+  "screen": [
+   1728,
+   1117
+  ],
+  "instruction": "Remove config.yml from Clash VPN and reload other configurations",
+  "index": 2,
+  "pos": 2,
+  "x": 0.626,
+  "y": 0.5147,
+  "image": "b4ca0b72-038b-4fb5-90ce-f9d6f5a43e15.png",
+  "prev_image": "09df1b6f-dd0b-4f02-a0fd-d7b7b96b4784.png",
+  "code": "pyautogui.click(x=0.626, y=0.5147)",
+  "action_desc": "Click on the \"config.yaml\" file in the middle column of the Finder window to select it for deletion."
+ },
+ {
+  "step_uid": "20241017221734_a2b20be6-3289-4c27-bd85-c8a151873419#10",
+  "task_id": "20241017221734_a2b20be6-3289-4c27-bd85-c8a151873419",
+  "system": "Darwin",
+  "apps": [
+   "tableau desktop"
+  ],
+  "websites": [
+   "tableau public"
+  ],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "save the assembled dashboard locally. publish the tableau dashboard from Tableau Desktop to Tableau Public, so that the dashboard can be viewed publicly. create a data extract as required and saved it locally",
+  "index": 10,
+  "pos": 10,
+  "x": 0.2572,
+  "y": 0.0049,
+  "image": "338a6826-df0e-4c37-91f5-29562e494f7a.png",
+  "prev_image": "ba3fbd8d-9a41-42d9-8097-c4e281ff333a.png",
+  "code": "pyautogui.click(x=0.2572, y=0.0049)",
+  "action_desc": "Click on the \"Server\" menu in the top menu bar to access server-related options for the Tableau Public publishing process."
+ },
+ {
+  "step_uid": "20241006225348_96f90a37-2b61-46d9-974e-1258e6c78104#11",
+  "task_id": "20241006225348_96f90a37-2b61-46d9-974e-1258e6c78104",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "github"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "In GitHub, create a new branch named 'my_branch' from 'master', upload a file, and merge the branch into 'master'",
+  "index": 11,
+  "pos": 11,
+  "x": 0.2273,
+  "y": 0.8456,
+  "image": "cfa4472e-aa4f-44ce-92be-94018ba92d8f.png",
+  "prev_image": "6a262656-6b1f-42e9-b53f-d41db341018c.png",
+  "code": "pyautogui.click(x=0.2273, y=0.8456)",
+  "action_desc": "Click the \"Commit changes\" button to finalize uploading test.docx to the my_branch branch."
+ },
+ {
+  "step_uid": "20241017204820_45d7d87a-cdf9-4a9f-a3f0-5c71a3b99d9a#6",
+  "task_id": "20241017204820_45d7d87a-cdf9-4a9f-a3f0-5c71a3b99d9a",
+  "system": "Darwin",
+  "apps": [
+   "safari"
+  ],
+  "websites": [
+   "google",
+   "ebay"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Search for eBay, open the official website, find tote bags, filter by brands Coach and Michael Kors, select style as tote, click on Coach City Tote Brown Leather Bag Handbag, sign in to your account, and add it to your watchlist.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.183,
+  "y": 0.476,
+  "image": "30e7b68c-9831-4b6c-85d5-46ce1b523872.png",
+  "prev_image": "0848b5a7-881f-482b-8956-fd94f737c52b.png",
+  "code": "pyautogui.click(x=0.183, y=0.476)",
+  "action_desc": "Click on the Brand filter section in the left sidebar to expand it and view the available brand options."
+ },
+ {
+  "step_uid": "20241119213607_b6a3892d-1996-444a-a553-f1ba432ca842#2",
+  "task_id": "20241119213607_b6a3892d-1996-444a-a553-f1ba432ca842",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "baidu"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In Baidu, click on \"More\", click on \"Orange Article\", click on \"New\", click on the search bar, paste a sentence, click on \"File\", \"History\", \"Community\", click on AKA_Orange Treasure, click on the comment bar, enter the comment, and click send.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.0297,
+  "y": 0.2602,
+  "image": "34acf671-53ea-423b-858e-1ce5fa03517d.png",
+  "prev_image": "38446fe4-f44b-43f2-bde5-ee1f28c41211.png",
+  "code": "pyautogui.click(x=0.0297, y=0.2602)",
+  "action_desc": "Click on the \"写篇\" (Write/New) button in the left navigation sidebar."
+ },
+ {
+  "step_uid": "20241116182638_a3dca4ad-bf42-44ca-903a-54b2e794e3c4#2",
+  "task_id": "20241116182638_a3dca4ad-bf42-44ca-903a-54b2e794e3c4",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "trip"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Find the flight ticket in Trip/trip and select the departure, destination, and personnel",
+  "index": 2,
+  "pos": 2,
+  "x": 0.291,
+  "y": 0.333,
+  "image": "28e300bb-8e1c-43fe-a30b-db64616c463e.png",
+  "prev_image": "62d54aa3-a93c-4683-9125-ecd158eba51f.png",
+  "code": "pyautogui.click(x=0.291, y=0.333)",
+  "action_desc": "Click on the \"Leaving from\" input field in the flight search form to begin entering departure location."
+ },
+ {
+  "step_uid": "20241004220217_8d043567-b9ca-408e-867a-67c3ceda00a0#15",
+  "task_id": "20241004220217_8d043567-b9ca-408e-867a-67c3ceda00a0",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google docs"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Rename the Google Doc to 'TEST', delete the inserted image, center the title as 'Agentnet', save the document as a PDF, and store it in the 'Documents' folder.",
+  "index": 15,
+  "pos": 15,
+  "x": 0.0578,
+  "y": 0.2426,
+  "image": "379a1902-d193-4ac0-ba8e-a3b396ca4b1d.png",
+  "prev_image": "9fd8252e-5533-4d53-b46c-1932409a4162.png",
+  "code": "pyautogui.click(x=0.0578, y=0.2426)",
+  "action_desc": "Click on the Documents folder in the left navigation pane of the Save As dialog to change the save location from Pictures to Documents."
+ },
+ {
+  "step_uid": "20240930210535_c6891959-4612-44f5-892d-4f63c5c4c044#6",
+  "task_id": "20240930210535_c6891959-4612-44f5-892d-4f63c5c4c044",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "bilibili"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Open Bilibili subscription list, locate LeMon--TV, and access his homepage",
+  "index": 6,
+  "pos": 6,
+  "x": 0.496,
+  "y": 0.946,
+  "image": "0867d51a-5a0f-4d8c-8734-0fe18ae748ae.png",
+  "prev_image": "718da483-ed40-44c1-bd5d-a4a50519653a.png",
+  "code": "pyautogui.click(x=0.496, y=0.946)",
+  "action_desc": "Click on the page number \"4\" in the pagination controls at the bottom of the subscription list to navigate to the fourth page of subscriptions."
+ },
+ {
+  "step_uid": "20241110104904_af456d35-75ba-4e06-a4c3-3d5241c74c0e#6",
+  "task_id": "20241110104904_af456d35-75ba-4e06-a4c3-3d5241c74c0e",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google slides"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open Google Slides, create a new blank presentation, set the background color to light orange 3, enter “title” in the text box above, set the font to new Roman, size 96, make the font tilt and add an underline, delete the text box below, download the ppt file to D: \\ Googledownload.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.4724,
+  "y": 0.538,
+  "image": "3b21e80f-1fe0-45ab-be62-ea50ccb64bbd.png",
+  "prev_image": "9a3009c6-2faf-4496-b433-c97c704ffff5.png",
+  "code": "pyautogui.click(x=0.4724, y=0.538)",
+  "action_desc": "Click on the title placeholder \"Click to add title\" to begin editing it."
+ },
+ {
+  "step_uid": "20241226000936_bba0fd02-7c40-4647-a22c-c83f7f4265c6#3",
+  "task_id": "20241226000936_bba0fd02-7c40-4647-a22c-c83f7f4265c6",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "google",
+   "airbnb"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Enter Airbnb through Google. Select Design on the homepage, open Ha Long, Vietnam. View the pictures, browse the reviews, and then browse the details. Select the date from January 21st to 25th, 2025. Share by copying the link. Finally, make the payment reservation.",
+  "index": 3,
+  "pos": 3,
+  "x": 0.064,
+  "y": 0.358,
+  "image": "130ac041-f3c5-42a1-b02a-ace14adcd0f2.png",
+  "prev_image": "cdc75d71-b90f-4158-8be7-c455a2c6ec17.png",
+  "code": "pyautogui.click(x=0.064, y=0.358)",
+  "action_desc": "Click on the \"Design\" category filter icon in the horizontal filter bar at the top of the listings section."
+ },
+ {
+  "step_uid": "20241127225156_49b897d7-9358-4752-8d98-43d7455791b1#1",
+  "task_id": "20241127225156_49b897d7-9358-4752-8d98-43d7455791b1",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "google drive"
+  ],
+  "screen": [
+   1512,
+   982
+  ],
+  "instruction": "search for “ICLR2025” in my Google Drive, open the target file, share it with lirunfei0422@gmail.com.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.3918,
+  "y": 0.4501,
+  "image": "ce64d3de-ae60-4e5b-b78e-cc13bc6c3eea.png",
+  "prev_image": "17b42933-64d7-4505-af1c-dd3ba6c0c909.png",
+  "code": "pyautogui.click(x=0.3918, y=0.4501)",
+  "action_desc": "Click on the Google search bar where it says \"Search Google or type a URL\" to begin entering the Google Drive URL."
+ },
+ {
+  "step_uid": "20241227153151_458e9b35-4d5f-4d2b-aa20-668a826a1f9e#2",
+  "task_id": "20241227153151_458e9b35-4d5f-4d2b-aa20-668a826a1f9e",
+  "system": "Darwin",
+  "apps": [
+   "libreoffice calc"
+  ],
+  "websites": [],
+  "screen": [
+   1512,
+   982
+  ],
+  "instruction": "In LibreOffice calc, bold the row belongs to ‘Jasmine Li’.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.1573,
+  "y": 0.2314,
+  "image": "23b39897-2d4c-4ff2-98bc-805bfd7cef8d.png",
+  "prev_image": "a2bdd080-a954-49c6-ade0-13ec482e3155.png",
+  "code": "pyautogui.click(x=0.1573, y=0.2314)",
+  "action_desc": "Click on row number 2 in the row selector on the left side of the spreadsheet to select John Smith's entire row."
+ },
+ {
+  "step_uid": "20241026140345_bb3ab8c2-71ec-4088-b015-0a278ff53a47#13",
+  "task_id": "20241026140345_bb3ab8c2-71ec-4088-b015-0a278ff53a47",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "google slides",
+   "google sheets"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Google Slides, open the chart’s source to customize it. In the customize panel of chart editor,  change the chart border color to None, the font to Georgia, the chart title to Medtronic Q1 Revenue, and the font color of the chart title to black with bold and center",
+  "index": 13,
+  "pos": 13,
+  "x": 0.9059,
+  "y": 0.5358,
+  "image": "87a3d334-1ef9-4238-ab45-adbc331dc8cb.png",
+  "prev_image": "cbe043cd-8651-4612-95b8-916d410ee4a5.png",
+  "code": "pyautogui.click(x=0.9059, y=0.5358)",
+  "action_desc": "Click on the text field containing \"Points scored\" to edit the chart title."
+ },
+ {
+  "step_uid": "20241209161244_ee933fb9-2096-44ed-ae07-8c5149bd9e72#10",
+  "task_id": "20241209161244_ee933fb9-2096-44ed-ae07-8c5149bd9e72",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "eventbrite"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Create a new event in EventBrite, select the type of event beauty and health, choose how many events to organize next year, 5 to 10 times, and choose a venue that can accommodate around 100 people.",
+  "index": 10,
+  "pos": 10,
+  "x": 0.3083,
+  "y": 0.8602,
+  "image": "4b30c21b-e977-4bf9-89a3-0a0febaad8a8.png",
+  "prev_image": "9e8024e2-f340-4050-87a4-3cbed4c599db.png",
+  "code": "pyautogui.click(x=0.3083, y=0.8602)",
+  "action_desc": "Click the \"Continue\" button at the bottom of the form to proceed to the next step of the event creation process."
+ },
+ {
+  "step_uid": "20241104165419_7deeb2c1-fd52-41e2-a9b2-77704557a770#5",
+  "task_id": "20241104165419_7deeb2c1-fd52-41e2-a9b2-77704557a770",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "google slides"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Google Slides, open the Your big idea template, click File, view Version history, See version history, adjust the page to 100%, view each page in turn, view each change in turn. View the previous version, filter out named versions, and return to the original file.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.0911,
+  "y": 0.1943,
+  "image": "f5494c9b-c6da-49c3-8f52-7d7a4864d1d5.png",
+  "prev_image": "998cc7cd-2ac8-42ee-9f85-763cd9e815c4.png",
+  "code": "pyautogui.click(x=0.0911, y=0.1943)",
+  "action_desc": "Click on the \"Fit\" dropdown menu in the toolbar to access zoom options for adjusting the presentation view."
+ },
+ {
+  "step_uid": "20240923141609_f3ef57e4-04de-4bdd-922b-10e59e0bb09e#6",
+  "task_id": "20240923141609_f3ef57e4-04de-4bdd-922b-10e59e0bb09e",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "google calendar"
+  ],
+  "screen": [
+   2048,
+   1152
+  ],
+  "instruction": "Add an event titled \"Test\" from 10-11am today, under calendar Chen Wu",
+  "index": 6,
+  "pos": 6,
+  "x": 0.441,
+  "y": 0.789,
+  "image": "818046a0-4059-4ab5-8e46-c6d4fb5ee9b1.png",
+  "prev_image": "647e4e09-1d68-410d-b68b-0799c1a2fe6e.png",
+  "code": "pyautogui.click(x=0.441, y=0.789)",
+  "action_desc": "Click on the \"Chen Wu\" option in the calendar dropdown menu to select it as the calendar for this event."
+ },
+ {
+  "step_uid": "20241119160244_c0862388-19c5-4e40-b48a-e5f72499e3f9#11",
+  "task_id": "20241119160244_c0862388-19c5-4e40-b48a-e5f72499e3f9",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "baidu",
+   "baidu tieba"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Click on Baidu Tieba, search for the desired post 'game', follow the Tieba and check in, click on one of the posts to save and send a gift, click on the 'share' and copy the link to share, reply to the post, fill in the information you want to reply to, and publish it ",
+  "index": 11,
+  "pos": 11,
+  "x": 0.6474,
+  "y": 0.1259,
+  "image": "e4b4914f-005c-4e82-9ea9-f683ddc0de7c.png",
+  "prev_image": "7f8617d0-8b45-4d2c-85ee-90747718d0ca.png",
+  "code": "pyautogui.click(x=0.6474, y=0.1259)",
+  "action_desc": "Click on the \"回复\" (Reply) button in the top navigation area of the post to begin creating a reply to the current forum post."
+ },
+ {
+  "step_uid": "20241116111952_c93b9d29-510e-40f5-99c3-acece3624093#11",
+  "task_id": "20241116111952_c93b9d29-510e-40f5-99c3-acece3624093",
+  "system": "Windows",
+  "apps": [
+   "figma"
+  ],
+  "websites": [
+   "photopea"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Use the photopea extension in Figma to replicate images in different modes using replication tools.",
+  "index": 11,
+  "pos": 11,
+  "x": 0.2656,
+  "y": 0.1954,
+  "image": "3ee2fd83-eef2-4c20-859a-ff3d9d4cf04c.png",
+  "prev_image": "ed490233-ba39-480d-8b3a-afed226bf746.png",
+  "code": "pyautogui.click(x=0.2656, y=0.1954)",
+  "action_desc": "Click on \"Screen\" in the blend mode dropdown to change the Clone Stamp tool's blend mode from Lighten to Screen."
+ },
+ {
+  "step_uid": "20241207183121_ceb4db3b-48e3-4874-9636-8af201d094d7#6",
+  "task_id": "20241207183121_ceb4db3b-48e3-4874-9636-8af201d094d7",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "autohome",
+   "家家金融"
+  ],
+  "screen": [
+   2736,
+   1824
+  ],
+  "instruction": "Select Autohome from the commonly used website of Cent Browse, click X in the car selection and then click on Xiaomi Car. After the price ranges from 200000 to 250000 yuan, click on Car. In the configuration parameters, click on Calculator to calculate the down payment amount of 50%, loan term of five years, loan interest rate of 5% installment amount, and view details of necessary expenses and commercial insurance",
+  "index": 6,
+  "pos": 6,
+  "x": 0.4909,
+  "y": 0.6535,
+  "image": "3bf9c464-d8a5-4b0b-80f8-c81a62186d90.png",
+  "prev_image": "673121e3-3bcd-411c-8d7e-9032e7a4f90e.png",
+  "code": "pyautogui.click(x=0.4909, y=0.6535)",
+  "action_desc": "Click on the \"20-25万\" (200,000-250,000 yuan) price range filter to narrow down the Xiaomi car selection to models within this price range."
+ },
+ {
+  "step_uid": "20241225200059_d37ec17b-10ad-40b8-b37e-fb702382fc91#4",
+  "task_id": "20241225200059_d37ec17b-10ad-40b8-b37e-fb702382fc91",
+  "system": "Windows",
+  "apps": [
+   "libreoffice calc"
+  ],
+  "websites": [],
+  "screen": [
+   2240,
+   1400
+  ],
+  "instruction": "Open your sales tracking sheet, add a column specifying 'Gross Profit', and perform calculations for profits during the second week of February by deducting the 'COGS' entries from 'Sales Figures'.",
+  "index": 4,
+  "pos": 4,
+  "x": 0.1754,
+  "y": 0.1921,
+  "image": "52db60c1-74a5-4a8e-acec-b161726073ff.png",
+  "prev_image": "76e0d599-39ab-4ef7-bab6-0d942179c425.png",
+  "code": "pyautogui.click(x=0.1754, y=0.1921)",
+  "action_desc": "Click on cell C2 (the cell containing the COGS value 9000) to add this cell reference to the formula being created in cell D2."
+ },
+ {
+  "step_uid": "20240922151100_b90e520c-0fc3-4518-a40b-b8890f8a0a04#3",
+  "task_id": "20240922151100_b90e520c-0fc3-4518-a40b-b8890f8a0a04",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "overleaf"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Create a new paper project in Overleaf, copy code from paper.txt in the Documents folder, and compile the project",
+  "index": 3,
+  "pos": 3,
+  "x": 0.6182,
+  "y": 0.2917,
+  "image": "a06f6ad2-93a4-49f9-b0ed-2da0845ce628.png",
+  "prev_image": "66e983f6-ef90-4757-a36c-20e4b367ef3b.png",
+  "code": "pyautogui.click(x=0.6182, y=0.2917)",
+  "action_desc": "Click the \"Create\" button to confirm the creation of the new project named \"paper\"."
+ },
+ {
+  "step_uid": "20240922185559_ca3aa470-e19e-49de-afdd-02c20252c6dd#1",
+  "task_id": "20240922185559_ca3aa470-e19e-49de-afdd-02c20252c6dd",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "hku student portal"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Access the HKU student portal, navigate to the transcript section, and save the transcript as a PDF",
+  "index": 1,
+  "pos": 1,
+  "x": 0.985,
+  "y": 0.061,
+  "image": "c432c17f-4cc9-4343-9be2-8a10d04888ba.png",
+  "prev_image": "db8f3fc8-cd7a-4110-b8be-fcd5c79e16d8.png",
+  "code": "pyautogui.click(x=0.985, y=0.061)",
+  "action_desc": "Click the browser menu button in the top-right corner of the window to access print and save options."
+ },
+ {
+  "step_uid": "20241010133502_8ced26dc-f215-4f6c-b90a-94e24dbaf646#11",
+  "task_id": "20241010133502_8ced26dc-f215-4f6c-b90a-94e24dbaf646",
+  "system": "Windows",
+  "apps": [
+   "google chrome",
+   "qq"
+  ],
+  "websites": [
+   "google"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open the interface of QQ. Change the personalized signature of QQ. Click to open the chat box. Send a message. Close the chat box. Open it again. Send an emoji. Close the chat box.",
+  "index": 11,
+  "pos": 11,
+  "x": 0.489,
+  "y": 0.476,
+  "image": "5dcaef98-1ffe-4e29-803c-6d580104835b.png",
+  "prev_image": "1af9747c-5b96-4cf6-a7c3-81f4cbff08be.png",
+  "code": "pyautogui.click(x=0.489, y=0.476)",
+  "action_desc": "Click on the smiling emoji in the middle of the emoji selection panel to send it in the chat."
+ },
+ {
+  "step_uid": "20241009230650_fa5d35d0-2b47-4efc-9d40-dbee535a0c23#10",
+  "task_id": "20241009230650_fa5d35d0-2b47-4efc-9d40-dbee535a0c23",
+  "system": "Windows",
+  "apps": [
+   "visual studio code"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "Search for and download the Luna Paint extension in VSCode, process pixel images, and save the changes",
+  "index": 10,
+  "pos": 10,
+  "x": 0.4457,
+  "y": 0.4674,
+  "image": "3bf6195a-7a54-44f0-acb7-c6a25a43a957.png",
+  "prev_image": "c55174f2-7421-4d5b-b42c-0805e5585871.png",
+  "code": "pyautogui.click(x=0.4457, y=0.4674)",
+  "action_desc": "Click on the checkerboard image to begin creating a rectangular selection area with the currently active selection tool."
+ },
+ {
+  "step_uid": "20241111170436_aece1130-85a9-41c6-b4fe-111f4d0108f2#10",
+  "task_id": "20241111170436_aece1130-85a9-41c6-b4fe-111f4d0108f2",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "yahoo mail"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Organize folders in Yahoo Mail by creating education and news folders for efficient inbox management.",
+  "index": 10,
+  "pos": 10,
+  "x": 0.0608,
+  "y": 0.7826,
+  "image": "503cc5b3-4ff6-4dac-b73b-92c313525045.png",
+  "prev_image": "c4621e87-227d-4847-9615-3413ad77c9a1.png",
+  "code": "pyautogui.click(x=0.0608, y=0.7826)",
+  "action_desc": "Click on the \"+ New Folder\" button in the left sidebar to create a new folder."
+ },
+ {
+  "step_uid": "20241118111818_28fb35d0-2f0b-467a-a625-ce48c4d12f45#18",
+  "task_id": "20241118111818_28fb35d0-2f0b-467a-a625-ce48c4d12f45",
+  "system": "Windows",
+  "apps": [
+   "microsoft word"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Add bold to the paragraph title of the article, change the font to \"Lishu\", and adjust the font size to \"smaller\". Then select the first paragraph, change the font color to \"red\", and adjust the font size to \"size one\". Then select the first paragraph and use the formatting brush tool on the second paragraph to underline the entire text.",
+  "index": 18,
+  "pos": 18,
+  "x": 0.652,
+  "y": 0.707,
+  "image": "a29fadf9-42f3-4e47-a560-62c943f1726b.png",
+  "prev_image": "6bbca8a6-d3c0-4e18-aa6b-74e9f854c299.png",
+  "code": "pyautogui.click(x=0.652, y=0.707)",
+  "action_desc": "Click at the end of the visible text after the words \"We grow old by\" to position the cursor at that point in the document."
+ },
+ {
+  "step_uid": "20241019233635_6ab01abe-a922-4e41-9750-ce993d1f40bd#11",
+  "task_id": "20241019233635_6ab01abe-a922-4e41-9750-ce993d1f40bd",
+  "system": "Darwin",
+  "apps": [
+   "microsoft excel"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "on excel, fill in the excel formulas in the cell instead of values. calculate payout date of the example investment following the end/end rule and modified following convention. Inspect the excel sheets 'investment' and 'holiday' VERY carefully, in particular the cells in green and the first and last cells in yellow. remember all the cell names used which will be referenced later in the formulas, in this example e.g. fpdate, investment, rate, Monthly1, LastMonthly1,  PayOutPeriod1, PayOutPeriod2, FirstPayOutDate etc.",
+  "index": 11,
+  "pos": 11,
+  "x": 0.216,
+  "y": 0.426,
+  "image": "3b80e63b-36a3-4e10-ac25-907cd819cf57.png",
+  "prev_image": "52c96052-8827-4e44-88ba-9e1fb180ae87.png",
+  "code": "pyautogui.click(x=0.216, y=0.426)",
+  "action_desc": "Click on the NPV2 cell containing \"$0.00\" to begin entering a formula to calculate the Net Present Value for Investment 2."
+ },
+ {
+  "step_uid": "20241012033615_f3e2a909-2f5a-49fd-837d-8dc19d9f1b6c#6",
+  "task_id": "20241012033615_f3e2a909-2f5a-49fd-837d-8dc19d9f1b6c",
+  "system": "Windows",
+  "apps": [
+   "microsoft word"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Using office Word to create a 3 by 6 table to input information about the severity of haemoglobinopathies and how to annotate them.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.4714,
+  "y": 0.4157,
+  "image": "23495f38-d986-4dcb-bf69-8ea26a39d6f0.png",
+  "prev_image": "676ce073-0dcc-4de3-8ed2-eb5eb5e7fb11.png",
+  "code": "pyautogui.click(x=0.4714, y=0.4157)",
+  "action_desc": "Click on the second cell in the first row of the table to position the cursor for entering the next column header."
+ },
+ {
+  "step_uid": "20241119190925_4c80ecf9-b573-45d2-830c-a01c199d0244#5",
+  "task_id": "20241119190925_4c80ecf9-b573-45d2-830c-a01c199d0244",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "expedia"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In Expedia, filter airline tickets, baggage check-in, departure time, and landing time.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.187,
+  "y": 0.5981,
+  "image": "f6459b71-4a58-42b3-8064-9e126e6ca8b8.png",
+  "prev_image": "90eeef56-7d04-42e3-a6d1-5ca7efb65e31.png",
+  "code": "pyautogui.click(x=0.187, y=0.5981)",
+  "action_desc": "Click on the \"Handbagage inbegrepen\" checkbox under the \"Reis en bagage\" section to filter for flights that include hand luggage in the price."
+ },
+ {
+  "step_uid": "20241125013351_2d53a981-82e7-4c1e-94e0-b835af489185#5",
+  "task_id": "20241125013351_2d53a981-82e7-4c1e-94e0-b835af489185",
+  "system": "Darwin",
+  "apps": [
+   "wps office"
+  ],
+  "websites": [
+   "wps office learning center"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "To convert a date string into a date value using the DATEVALUE function:  Select cell B2 and click on \"Insert Function.\" In the search box, find and select the DATEVALUE function, then click \"OK.\" In the \"Date_string\" field, enter \"1990/1/1\" (making sure to enclose the string in double quotes). Click \"OK\" to confirm, and cell B2 will display the corresponding date value.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.5085,
+  "y": 0.5058,
+  "image": "7d19b24b-eb15-4a25-9270-ff8bceb57a46.png",
+  "prev_image": "40bd7c69-7e9c-4ee2-9140-156145283493.png",
+  "code": "pyautogui.click(x=0.5085, y=0.5058)",
+  "action_desc": "Click the \"打开新文件(O)\" (Open new file) button to continue opening the Excel file."
+ },
+ {
+  "step_uid": "20241101135508_c282eb4d-2559-448d-9288-6386ea8c97ca#13",
+  "task_id": "20241101135508_c282eb4d-2559-448d-9288-6386ea8c97ca",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google",
+   "apple"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Discover Apple One subscription plans is icloud on apple.com",
+  "index": 13,
+  "pos": 13,
+  "x": 0.9883,
+  "y": 0.5586,
+  "image": "f694e94b-dfd3-480a-bc8e-8a39aa7fa189.png",
+  "prev_image": "1d9256f4-1e42-4f8b-976b-fbf9a42c22e9.png",
+  "code": "pyautogui.click(x=0.9883, y=0.5586)",
+  "action_desc": "Click on the scrollbar on the right edge of the browser window to scroll down further on the iCloud+ page."
+ },
+ {
+  "step_uid": "20241202150210_3f90ab6a-6f2b-48b3-9df9-6475bb41cd21#23",
+  "task_id": "20241202150210_3f90ab6a-6f2b-48b3-9df9-6475bb41cd21",
+  "system": "Windows",
+  "apps": [
+   "tableau"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In Tableau 10.5, open the instance data ‘示例超市’. Rename the ‘订单’ column to ‘production’ and hide the ‘类别’ column，show the hidden objects. Search for ‘销售额’ and move it to the ‘Rows’，Move ‘地区’ to the ‘Columns’, change the data type of the ‘子类别’ column to numeric.",
+  "index": 23,
+  "pos": 23,
+  "x": 0.0984,
+  "y": 0.3472,
+  "image": "117a4d52-94aa-4ca7-a8fc-4d072969aa05.png",
+  "prev_image": "f2527382-c399-4354-bf4f-0fb652498a4d.png",
+  "code": "pyautogui.click(x=0.0984, y=0.3472)",
+  "action_desc": "Click on the \"子类别\" (Sub-category) field in the production table to close the dropdown menu."
+ },
+ {
+  "step_uid": "20241025212027_a2c50ee8-f6ab-46a7-abe8-20e84b3e1aba#2",
+  "task_id": "20241025212027_a2c50ee8-f6ab-46a7-abe8-20e84b3e1aba",
+  "system": "Windows",
+  "apps": [
+   "pycharm"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "Open Pycharm, click on the file bar, enter the settings interface, select the MMS environment under the conda environment in the Python interpreter, then view the installed libraries and delete the numpy library",
+  "index": 2,
+  "pos": 2,
+  "x": 0.0285,
+  "y": 0.0132,
+  "image": "e1030678-d212-4d96-88ee-14cf7ce5927d.png",
+  "prev_image": "53dc0309-3ad0-4b6c-a5a4-e3791239cbf0.png",
+  "code": "pyautogui.click(x=0.0285, y=0.0132)",
+  "action_desc": "Click on the File menu button in the top-left corner of the PyCharm window."
+ },
+ {
+  "step_uid": "20241008114340_724c2765-344e-46e4-a945-6562402b7a66#5",
+  "task_id": "20241008114340_724c2765-344e-46e4-a945-6562402b7a66",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "sky sports"
+  ],
+  "screen": [
+   1512,
+   982
+  ],
+  "instruction": "Use Sky Sports to navigate to the football section and check the recent game results of the European Champions League in October",
+  "index": 5,
+  "pos": 5,
+  "x": 0.257,
+  "y": 0.291,
+  "image": "f2cbe067-ae35-4019-80ab-32503a225143.png",
+  "prev_image": "74fd23ac-01c1-47b9-b9b4-e33b7f440ccb.png",
+  "code": "pyautogui.click(x=0.257, y=0.291)",
+  "action_desc": "Click on the \"Sports\" dropdown menu in the top navigation bar to reveal sport categories."
+ },
+ {
+  "step_uid": "20241018163048_08f67feb-949f-4151-b435-11014b9c00f3#5",
+  "task_id": "20241018163048_08f67feb-949f-4151-b435-11014b9c00f3",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "kilimall"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Buying a phone on killimall.co.ke. on chrome browser type killimall.co.ke url, login, search for product to buy, add to cart then pay",
+  "index": 5,
+  "pos": 5,
+  "x": 0.3712,
+  "y": 0.3828,
+  "image": "3d7d1ed3-43a6-40f4-8f14-d350153c5d39.png",
+  "prev_image": "6d83a8f7-f25b-4caa-8cb8-ca371f8d2514.png",
+  "code": "pyautogui.click(x=0.3712, y=0.3828)",
+  "action_desc": "Click on the top area of the product information section, which may contain expandable details or additional product images for the Redmi Note 13."
+ },
+ {
+  "step_uid": "20241120140419_bf17bb94-5da1-4550-854b-6e09e2d852cd#17",
+  "task_id": "20241120140419_bf17bb94-5da1-4550-854b-6e09e2d852cd",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "quora"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Quora, click questions, go to Drafts, answer the first question, type pigs, click Add a credential, select topic, type animals, enter the description \"discussions about animals\", and add it. Click View 100+ other answers to this question and expand the different answers to view.",
+  "index": 17,
+  "pos": 17,
+  "x": 0.4458,
+  "y": 0.5823,
+  "image": "512e78b9-4bda-4b40-a573-45120961e889.png",
+  "prev_image": "ea13d1e1-f336-48a6-967f-beb196b17f1f.png",
+  "code": "pyautogui.click(x=0.4458, y=0.5823)",
+  "action_desc": "Click on the \"[more]\" link in the first answer to expand the full text about koalas."
+ },
+ {
+  "step_uid": "20241118074254_f02f17fd-4d87-4923-9d04-573c0f53e56d#12",
+  "task_id": "20241118074254_f02f17fd-4d87-4923-9d04-573c0f53e56d",
+  "system": "Windows",
+  "apps": [
+   "visual studio code"
+  ],
+  "websites": [],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Organize Files in the Explorer Panel for Better Project Structure in VS Code",
+  "index": 12,
+  "pos": 12,
+  "x": 0.247,
+  "y": 0.46,
+  "image": "10c8ebe4-7e84-4d8a-a5a8-ec34e7a7af36.png",
+  "prev_image": "5c657d4b-cb1b-4e87-9f93-199ce9600067.png",
+  "code": "pyautogui.click(x=0.247, y=0.460)",
+  "action_desc": "Click on the \"Cut\" option in the context menu to prepare to move the \"notes\" file to another location."
+ },
+ {
+  "step_uid": "20241122110350_5b3e5196-69a2-4239-be29-f04cfd20d108#1",
+  "task_id": "20241122110350_5b3e5196-69a2-4239-be29-f04cfd20d108",
+  "system": "Darwin",
+  "apps": [
+   "safari"
+  ],
+  "websites": [
+   "google play"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Google Play, Click on help button, allow it. Then Click on How to update the Play Store & apps on Android and view it in a new window. Click on Let's chat, Update Play Store app, maximize it, give it a 'helpful' and then close it to end the chart.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.9349,
+  "y": 0.6182,
+  "image": "dacb6176-6c53-488b-8a59-3fb818329872.png",
+  "prev_image": "be4856a3-d12c-444c-ac23-1de4804926bb.png",
+  "code": "pyautogui.click(x=0.9349, y=0.6182)",
+  "action_desc": "Click the \"Allow\" button in the help dialog to enable personalized help experience."
+ },
+ {
+  "step_uid": "20241205183639_6406559a-e955-4daf-b41b-8c290056435f#5",
+  "task_id": "20241205183639_6406559a-e955-4daf-b41b-8c290056435f",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "amazon"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Search for fitness trackers with heart rate monitoring features using Amazon website",
+  "index": 5,
+  "pos": 5,
+  "x": 0.019,
+  "y": 0.5143,
+  "image": "924794ad-1d70-49d7-8557-cc55fc4bc3f9.png",
+  "prev_image": "51ec50d1-8f55-4621-ad53-e330e10ea3a0.png",
+  "code": "pyautogui.click(x=0.019, y=0.5143)",
+  "action_desc": "Click on the Fitbit checkbox in the brands filter section to refine the search results to show only Fitbit fitness trackers."
+ },
+ {
+  "step_uid": "20241103180628_d91263ae-39e0-4fc2-9f19-079a6cd4bbdc#28",
+  "task_id": "20241103180628_d91263ae-39e0-4fc2-9f19-079a6cd4bbdc",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google sheets"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In Google Sheets, enter the title \"Full Name\" in cell D1. In cell D2, use CONCATENATE(A2, \" \", B2) to combine the first name and last name of each employee, and drag the formula down to D6. Then, enter the title \"Employee Info\" in cell E1. In cell E2, use =CONCATENATE(D2, \" is a \", C2) to generate the information description of each employee and drag it down to E6. After that, enter the address information of each employee in column F. In cell G1, enter the title \"Contact Info\". In cell G2, use =CONCATENATE(D2, \" - \", F2) to generate the contact information of each employee. Save.",
+  "index": 28,
+  "pos": 28,
+  "x": 0.574,
+  "y": 0.2694,
+  "image": "35b4a721-4039-44e6-b39c-e7cfe570392a.png",
+  "prev_image": "62855335-fb5f-4f95-b01b-e179c5523867.png",
+  "code": "pyautogui.click(x=0.574, y=0.2694)",
+  "action_desc": "Type \"Contact Info\" in the currently selected cell G1 to create the header for the contact information column."
+ },
+ {
+  "step_uid": "20241011165517_315e1967-3bee-4f7d-8576-77aec7232611#6",
+  "task_id": "20241011165517_315e1967-3bee-4f7d-8576-77aec7232611",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "youtube"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open YouTube in Google Chrome, search for 'play the song Senorita', select the video with the thumbnail 'Shawn Mendes, Camila Cabello - Senorita (Lyrics)', play the song, make it fullscreen, exit fullscreen, and close YouTube and Google Chrome.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.3271,
+  "y": 0.5222,
+  "image": "59a98524-82c4-432f-9fce-686709fc644a.png",
+  "prev_image": "18832e0f-99c4-48f1-928b-3ec133875b87.png",
+  "code": "pyautogui.click(x=0.3271, y=0.5222)",
+  "action_desc": "Click on the thumbnail for \"Shawn Mendes, Camila Cabello - Señorita (Lyrics) Letra\" video, specifically on the stylized text in the thumbnail that shows \"SEÑORITA\"."
+ },
+ {
+  "step_uid": "20241201133823_1b644ee3-2d03-428f-b21f-9c8e3c717b29#3",
+  "task_id": "20241201133823_1b644ee3-2d03-428f-b21f-9c8e3c717b29",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "skyscanner"
+  ],
+  "screen": [
+   1280,
+   1024
+  ],
+  "instruction": "Look for flights from Kuala Lumpur to Penang for June 2025 using Skyscanner website",
+  "index": 3,
+  "pos": 3,
+  "x": 0.2508,
+  "y": 0.5449,
+  "image": "4df0588d-9f50-4aa7-ba60-608c1ec8512b.png",
+  "prev_image": "d2b54655-4982-499b-821f-e16116e3ca51.png",
+  "code": "pyautogui.click(x=0.2508, y=0.5449)",
+  "action_desc": "Click on the \"One way\" option in the trip type dropdown menu to select a one-way flight."
+ },
+ {
+  "step_uid": "20241201215322_9be625a6-d69b-4c36-871a-676e31bb03bf#15",
+  "task_id": "20241201215322_9be625a6-d69b-4c36-871a-676e31bb03bf",
+  "system": "Darwin",
+  "apps": [
+   "keynote"
+  ],
+  "websites": [],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Keynote, give the text “Flavian emperors in 70 C.E.” a background of the lightest yellow, give “largest Roman theater ever built” and “house over 50,000 people” the same text background through format painter shortcut keys. Select the two images, change their border type to picture frame. Double click the image on the upper layer to edit it, adjust its frame size to fit it well. Double click the image on the layer below to edit it, adjust its frame size to fit it well.",
+  "index": 15,
+  "pos": 15,
+  "x": 0.707,
+  "y": 0.89,
+  "image": "eb63536f-c046-4ae1-8315-0420033caab7.png",
+  "prev_image": "593df08b-0718-4f8a-812a-3177f80527f6.png",
+  "code": "pyautogui.click(x=0.707, y=0.890)",
+  "action_desc": "Click on the lower Colosseum image showing the interior ruins to select it."
+ },
+ {
+  "step_uid": "20241102012541_b8e44ed9-d96d-4df1-8dc6-8092d87cd1eb#4",
+  "task_id": "20241102012541_b8e44ed9-d96d-4df1-8dc6-8092d87cd1eb",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Access Chrome’s settings to change your homepage.",
+  "index": 4,
+  "pos": 4,
+  "x": 0.2927,
+  "y": 0.3796,
+  "image": "fb556e6a-f3b4-4039-8c0b-6d777ef6dd07.png",
+  "prev_image": "e89bb678-2605-488b-8acb-5acf6dce32a4.png",
+  "code": "pyautogui.click(x=0.2927, y=0.3796)",
+  "action_desc": "Click on the radio button for \"Continue where you left off\" to change the Chrome startup behavior."
+ },
+ {
+  "step_uid": "20241028230018_2aa327bb-5e24-4d51-b604-d1a8614fa9ee#17",
+  "task_id": "20241028230018_2aa327bb-5e24-4d51-b604-d1a8614fa9ee",
+  "system": "Darwin",
+  "apps": [
+   "google chrome",
+   "microsoft teams"
+  ],
+  "websites": [
+   "stack overflow",
+   "office",
+   "geogebra"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Access Microsoft Teams, create a new folder 'Images' in the training channel, move the file 'New image.pdf' to the folder and open it in the folder.",
+  "index": 17,
+  "pos": 17,
+  "x": 0.0507,
+  "y": 0.0154,
+  "image": "cf07c5cb-9fc8-4cf0-ba33-947e399863b5.png",
+  "prev_image": "2fff3227-6f82-4d2a-bcce-f82d08a55604.png",
+  "code": "pyautogui.click(x=0.0507, y=0.0154)",
+  "action_desc": "Click on the Chrome icon in the top menu bar of the browser window."
+ },
+ {
+  "step_uid": "20241118162204_5ddefb4d-3f06-431f-afa0-3b745de70c84#3",
+  "task_id": "20241118162204_5ddefb4d-3f06-431f-afa0-3b745de70c84",
+  "system": "Windows",
+  "apps": [
+   "qq music"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "I searched for a song 'sugar' in QQ Music, played it, and opened a review. The review was very good and I liked it",
+  "index": 3,
+  "pos": 3,
+  "x": 0.2583,
+  "y": 0.5185,
+  "image": "6238fa9d-d524-4fc4-8620-99bb16253efa.png",
+  "prev_image": "7335793b-98b1-4b1d-896d-15d3f9c354c9.png",
+  "code": "pyautogui.click(x=0.2583, y=0.5185)",
+  "action_desc": "Click on the play button next to the \"Sugar 2015年\" entry by Maroon 5 in the search results list to start playing the song."
+ },
+ {
+  "step_uid": "20241102013310_aa533999-0617-4343-acf8-7e79b05d9072#5",
+  "task_id": "20241102013310_aa533999-0617-4343-acf8-7e79b05d9072",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google sheets"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Use the “Find and Replace” tool to quickly change specific words or numbers.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.6201,
+  "y": 0.8099,
+  "image": "f234ca01-8ca8-4905-865d-c3dd8cd981c3.png",
+  "prev_image": "5c549265-ed38-4fc1-a231-d3564b9911c8.png",
+  "code": "pyautogui.click(x=0.6201, y=0.8099)",
+  "action_desc": "Click the \"Done\" button to close the Find and Replace dialog and complete the replacement operation."
+ },
+ {
+  "step_uid": "20241028194141_1f2fdafe-99fd-40b3-9f31-5ef7bab61ba9#3",
+  "task_id": "20241028194141_1f2fdafe-99fd-40b3-9f31-5ef7bab61ba9",
+  "system": "Windows",
+  "apps": [
+   "microsoft excel"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Change the fill color of Selected Item with Data to Light green in slicer style 1, Add outline to Selected Item with Data, Change fill color of Selected Item with no Data to greenish-white, Add strikethrough to  Selected Item with no Data",
+  "index": 3,
+  "pos": 3,
+  "x": 0.2938,
+  "y": 0.537,
+  "image": "5a63923f-4916-410d-8451-36464851af2c.png",
+  "prev_image": "cbac95d7-c593-469e-ae23-852ae1e842f9.png",
+  "code": "pyautogui.click(x=0.2938, y=0.537)",
+  "action_desc": "Click the Format button in the Modify Slicer Style dialog to access formatting options for the selected \"Selected Item with Data\" element."
+ },
+ {
+  "step_uid": "20241020221354_1d45cf31-2b6d-47bf-9406-f7f21c5a90dc#9",
+  "task_id": "20241020221354_1d45cf31-2b6d-47bf-9406-f7f21c5a90dc",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "google",
+   "google slides"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Google Slides, right click on the left hand slide to add a new slide, apply the layout of section title and description. In Google search, search for medical image, select the second image on the Images page, save it in the Downloads folder and name it medical Image. In Google Slides, change the background of the second slide to this image called medical image.",
+  "index": 9,
+  "pos": 9,
+  "x": 0.3681,
+  "y": 0.6428,
+  "image": "da05e26e-d79e-4955-9a77-87d8a20bc6b9.png",
+  "prev_image": "2c6530c6-4684-4322-a68e-90bda9d2e910.png",
+  "code": "pyautogui.click(x=0.3681, y=0.6428)",
+  "action_desc": "Click on the \"Save Image As...\" option in the context menu to begin the process of saving the selected medical image to the Downloads folder."
+ },
+ {
+  "step_uid": "20241210170412_5162f345-c3b6-41cf-89d1-833ba1778099#8",
+  "task_id": "20241210170412_5162f345-c3b6-41cf-89d1-833ba1778099",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "amazon"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Look for sustainable kitchenware and compare reviews using Amazon website",
+  "index": 8,
+  "pos": 8,
+  "x": 0.4348,
+  "y": 0.6953,
+  "image": "de1a0f4c-f9ef-4237-a9a2-026a4f509df1.png",
+  "prev_image": "95bddbfd-cf73-4b9f-bb93-8afce7b04305.png",
+  "code": "pyautogui.click(x=0.4348, y=0.6953)",
+  "action_desc": "Click on the 4.7-star rating display with the dropdown arrow to view the detailed customer review breakdown for the compostable kitchenware product."
+ },
+ {
+  "step_uid": "20241025233737_b31d9ac1-a87b-4676-a408-606eca5b2bb6#17",
+  "task_id": "20241025233737_b31d9ac1-a87b-4676-a408-606eca5b2bb6",
+  "system": "Windows",
+  "apps": [
+   "terminal"
+  ],
+  "websites": [],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Create indexes to improve query performance.Create a trigger to enforce business rules on the admin table, and make partition",
+  "index": 17,
+  "pos": 17,
+  "x": 0.1596,
+  "y": 0.9388,
+  "image": "2c2c8074-ebc6-4e5b-923b-507f33e6c920.png",
+  "prev_image": "8352cb82-db13-4488-abab-0a4e5752f8f3.png",
+  "code": "pyautogui.click(x=0.1596, y=0.9388)",
+  "action_desc": "Click at the MariaDB command prompt after \"MariaDB [user_management]>\" to position the cursor for entering the next SQL command related to table partitioning."
+ },
+ {
+  "step_uid": "20240928111434_059281a3-d095-4cbd-8f1a-f1d019f3ff59#2",
+  "task_id": "20240928111434_059281a3-d095-4cbd-8f1a-f1d019f3ff59",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "wikipedia",
+   "baidu baike",
+   "bing"
+  ],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "Find today's featured article on Wikipedia, switch to the Chinese version, and then look up the same entry on Baidu Baike",
+  "index": 2,
+  "pos": 2,
+  "x": 0.4199,
+  "y": 0.1667,
+  "image": "4c78b01a-61f4-4579-99b6-a9c724504bac.png",
+  "prev_image": "a74d2641-8f45-48cb-a934-bff30fc5573f.png",
+  "code": "pyautogui.click(x=0.4199, y=0.1667)",
+  "action_desc": "Click on the \"Search\" button in the Wikipedia search bar to execute the search."
+ },
+ {
+  "step_uid": "20241029180845_75cdca52-ae57-405a-bf82-4b3e5f62cd34#77",
+  "task_id": "20241029180845_75cdca52-ae57-405a-bf82-4b3e5f62cd34",
+  "system": "Windows",
+  "apps": [
+   "zoom",
+   "trello"
+  ],
+  "websites": [
+   "zoom",
+   "google calendar",
+   "trello"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open Zoom via Chrome browser and schedule a meeting named Project Update Meeting and describe it as project milestone and assignment, invite attendees via their email and save and copy the meeting link, open Google Calendar and title it Project Update, invite members via email and paste the link of the Zoom meeting in the description, open Trello and create a board named Project, add a card titled Project Update, assign duties to the members then copy the link and share it in the Google Calendar description.",
+  "index": 77,
+  "pos": 77,
+  "x": 0.499,
+  "y": 0.1509,
+  "image": "79769e64-d427-49b5-8201-f1719f293212.png",
+  "prev_image": "89d32f9e-c970-490a-b9b0-f7619c73e1c4.png",
+  "code": "pyautogui.click(x=0.499, y=0.1509)",
+  "action_desc": "Click the blue \"Save\" button at the top of the Google Calendar event editing interface to save all the changes made to the PROJECT UPDATE event."
+ },
+ {
+  "step_uid": "20241029161242_3620c7be-34d3-4949-a776-bc906e904275#3",
+  "task_id": "20241029161242_3620c7be-34d3-4949-a776-bc906e904275",
+  "system": "Windows",
+  "apps": [
+   "file explorer"
+  ],
+  "websites": [
+   "bing",
+   "bing translate",
+   "bing travel"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Translate the pasted text to Catalan in Bing Translate, search the selected image in Visual Search, search for flights from New York to Seattle and hotels in Seattle in Bing Travel, view details of Silver Cloud Hotel - Seattle Broadway, and visit the official website of the hotel.",
+  "index": 3,
+  "pos": 3,
+  "x": 0.4945,
+  "y": 0.4106,
+  "image": "2eb9c793-ca95-4bf6-aa0b-67a14e3c1fbf.png",
+  "prev_image": "0ed9e1f5-3595-4d3b-87b6-7ca16e7007bc.png",
+  "code": "pyautogui.click(x=0.4945, y=0.4106)",
+  "action_desc": "Click on the English language selector dropdown button to change the target language."
+ },
+ {
+  "step_uid": "20240905214707_8f608f42-30d5-42a2-bdc3-c8e381ad7b6d#12",
+  "task_id": "20240905214707_8f608f42-30d5-42a2-bdc3-c8e381ad7b6d",
+  "system": "Darwin",
+  "apps": [
+   "baidu netdisk",
+   "google chrome"
+  ],
+  "websites": [
+   "gmail",
+   "500px"
+  ],
+  "screen": [
+   1024,
+   640
+  ],
+  "instruction": "Create a sharable link for a document saved in Baidu Netdisk and email the link to someone\n1. go to Baidu Netdisk;\n2. Open the file;\n3. generate the sharable link;\n4. paste the link to email and send it to someone;\n5. view the sent email",
+  "index": 12,
+  "pos": 12,
+  "x": 0.3436,
+  "y": 0.9721,
+  "image": "37130d66-9ca7-43b8-8e4b-c7b480d0e7be.png",
+  "prev_image": "50479e60-ea16-41b1-bc92-75c5fdcf24ed.png",
+  "code": "pyautogui.click(x=0.3436, y=0.9721)",
+  "action_desc": "Click on the Google Chrome browser icon in the dock at the bottom of the screen."
+ },
+ {
+  "step_uid": "20241114225306_efe56aa9-b01d-40c4-ad50-ddf824c67e29#14",
+  "task_id": "20241114225306_efe56aa9-b01d-40c4-ad50-ddf824c67e29",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "youtube",
+   "google"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Analyzing Audience Traffic Flow Using YouTube Analytics to Boost Video Reach",
+  "index": 14,
+  "pos": 14,
+  "x": 0.7443,
+  "y": 0.8315,
+  "image": "3a971908-acea-4645-8b29-3b8fc820e704.png",
+  "prev_image": "951df9c3-fdae-4f43-88c4-3bad9c83f821.png",
+  "code": "pyautogui.click(x=0.7443, y=0.8315)",
+  "action_desc": "Click on the \"Show in chart\" option in the dropdown menu under the Impressions column to visualize impression data in a chart format."
+ },
+ {
+  "step_uid": "20241120223621_e543b345-f1c5-40a2-9452-0fe21eeb37df#16",
+  "task_id": "20241120223621_e543b345-f1c5-40a2-9452-0fe21eeb37df",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "youtube",
+   "google"
+  ],
+  "screen": [
+   3840,
+   2160
+  ],
+  "instruction": "Open the 'Explore' tab on YouTube and navigate to 'Trending.' Save the top 3 videos in the field of 'music' to a new playlist titled 'My Music.'",
+  "index": 16,
+  "pos": 16,
+  "x": 0.6508,
+  "y": 0.6125,
+  "image": "8d2d8fca-1a8d-4642-8de0-a45500ff3b5d.png",
+  "prev_image": "4747e091-a8c0-4e65-bc16-7a9184daaa5c.png",
+  "code": "pyautogui.click(x=0.6508, y=0.6125)",
+  "action_desc": "Click on the three-dot menu button (vertical ellipsis) next to the \"진 (Jin) 'Running Wild' Official MV\" video to open the video options menu."
+ },
+ {
+  "step_uid": "20241015161304_517f92c8-f02f-4d11-a0a9-7c45e7b2d551#7",
+  "task_id": "20241015161304_517f92c8-f02f-4d11-a0a9-7c45e7b2d551",
+  "system": "Windows",
+  "apps": [
+   "google chrome",
+   "obs studio"
+  ],
+  "websites": [
+   "google",
+   "google photos"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "How to upload a photo from your computers desktop onto Google photos keeping the original quality",
+  "index": 7,
+  "pos": 7,
+  "x": 0.5984,
+  "y": 0.7333,
+  "image": "c8ed1f94-25fe-45d4-af76-b6e28b490bbc.png",
+  "prev_image": "e9ddbccb-f5bf-4fe7-afb8-6fe27f9788b9.png",
+  "code": "pyautogui.click(x=0.5984, y=0.7333)",
+  "action_desc": "Click the \"Continue\" button to confirm the Original quality setting for the uploaded photo."
+ },
+ {
+  "step_uid": "20241213220346_99d26930-1510-4bd1-8041-6f7a5ae8dcc2#14",
+  "task_id": "20241213220346_99d26930-1510-4bd1-8041-6f7a5ae8dcc2",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "airbnb"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "On Airbnb’s homepage, access the Main navigation menu, go to Account, and navigate to Go to profile. In Edit profile, select Languages I speak and choose English. Search for Chinese in the Search for a language field, select it, and save. In the About you section, add an introduction with I like cat, and save. Finally, under What are you into, select Food, save, and select Done.",
+  "index": 14,
+  "pos": 14,
+  "x": 0.6182,
+  "y": 0.7222,
+  "image": "003aecb0-9ffb-4380-babf-d0e8388d9c04.png",
+  "prev_image": "cde217f0-594f-4af6-9e7a-2045ea458e06.png",
+  "code": "pyautogui.click(x=0.6182, y=0.7222)",
+  "action_desc": "Click the \"Save\" button at the bottom right of the \"About you\" dialog to save the entered text."
+ },
+ {
+  "step_uid": "20241001054114_b8110218-5872-4e76-8d32-b663fc7b62de#3",
+  "task_id": "20241001054114_b8110218-5872-4e76-8d32-b663fc7b62de",
+  "system": "Darwin",
+  "apps": [
+   "microsoft power bi"
+  ],
+  "websites": [
+   "google chrome"
+  ],
+  "screen": [
+   1470,
+   956
+  ],
+  "instruction": "Set up an alert in the \"split_csv_1\" semantic model to send me an email whenever the sum of instructions steps by platform becomes less than or equal to 1000 in Microsoft Power BI",
+  "index": 3,
+  "pos": 3,
+  "x": 0.8857,
+  "y": 0.4098,
+  "image": "71e1e0a3-6fbf-4227-9604-ecbc9f825ce7.png",
+  "prev_image": "165c9e83-48c1-4e37-993a-e02a1cf2fda1.png",
+  "code": "pyautogui.click(x=0.8857, y=0.4098)",
+  "action_desc": "Click on the dropdown menu for \"Sum of instructions steps by platform\" in the Visual field of the Monitor section to verify the visualization selection for the alert."
+ },
+ {
+  "step_uid": "20241106170058_1a19209a-4e70-4cc8-b8a7-77f4710bb4a1#16",
+  "task_id": "20241106170058_1a19209a-4e70-4cc8-b8a7-77f4710bb4a1",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "notion"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Move page 'Table of Contents' to database 'AB' in Advanced Blocks in Notion, visit database 'AB' and move 'Table of Contents' to top of the database, create new page Buttons in 'AB' and open the page, create button 'Daily tasks' to insert to-do list blocks below button when button is clicked, test the button",
+  "index": 16,
+  "pos": 16,
+  "x": 0.6273,
+  "y": 0.3613,
+  "image": "e98fa28a-beff-427f-ad98-f00398e12a1e.png",
+  "prev_image": "d33d2bab-ab42-4bf4-ba19-18163e6ba5ba.png",
+  "code": "pyautogui.click(x=0.6273, y=0.3613)",
+  "action_desc": "Click on the text field containing \"New button\" to rename it to \"Daily tasks\"."
+ },
+ {
+  "step_uid": "20241113192503_bb8d33eb-0085-4cc6-8a8b-50da80a054c4#10",
+  "task_id": "20241113192503_bb8d33eb-0085-4cc6-8a8b-50da80a054c4",
+  "system": "Windows",
+  "apps": [
+   "pycharm"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Set the Python external document name in the tool options of the PyCharm plugin",
+  "index": 10,
+  "pos": 10,
+  "x": 0.435,
+  "y": 0.226,
+  "image": "2bd2d645-17d0-44d3-8409-2501579834ff.png",
+  "prev_image": "a6ca58bf-a120-410c-b6df-65edc97f8ca2.png",
+  "code": "pyautogui.click(x=0.435, y=0.226)",
+  "action_desc": "Click on the pencil (edit) icon at the top of the Python External Documentation list to edit the currently selected entry."
+ },
+ {
+  "step_uid": "20241028082951_b19e61f2-9a06-4258-8e26-19df5c89240e#15",
+  "task_id": "20241028082951_b19e61f2-9a06-4258-8e26-19df5c89240e",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "google docs"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Google Docs, insert an image into the document, select camera, take a photo and select Insert. After inserting, resize the photo. Insert a table, select product roadmap template, name the first project study, change the status to in progress, and enlarge the space of the last row.",
+  "index": 15,
+  "pos": 15,
+  "x": 0.3237,
+  "y": 0.7013,
+  "image": "4f1c4662-17d7-4170-b4c8-c124fa699591.png",
+  "prev_image": "2e5e5156-0540-4dd8-8113-79146a2a1f48.png",
+  "code": "pyautogui.click(x=0.3237, y=0.7013)",
+  "action_desc": "Click on the \"Not started\" status cell in the first row of the table to select it for editing."
+ },
+ {
+  "step_uid": "20241025123851_4eb8bbfe-c4f3-4a7d-8e96-2669711543bc#1",
+  "task_id": "20241025123851_4eb8bbfe-c4f3-4a7d-8e96-2669711543bc",
+  "system": "Windows",
+  "apps": [
+   "visual studio code"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Configured tasks in VSCode to automate project build by setting up a task using the 'Others' option in 'Tasks: Configure Task', copying the configuration from 'myTasks/tasks.json' to '.vscode/tasks.json', and then opening the 'Command Palette' to build project by 'Run Python Script'",
+  "index": 1,
+  "pos": 1,
+  "x": 0.1401,
+  "y": 0.0481,
+  "image": "258a75b8-84c5-446a-9c9a-f43ea41d4560.png",
+  "prev_image": "7924f9ab-58b6-4a8a-af64-ff18673e27c3.png",
+  "code": "pyautogui.click(x=0.1401, y=0.0481)",
+  "action_desc": "Click on the \"Command Palette...\" option in the View dropdown menu."
+ },
+ {
+  "step_uid": "20241227185915_f8eb8238-9e01-4215-80a1-1fe740b05ea3#16",
+  "task_id": "20241227185915_f8eb8238-9e01-4215-80a1-1fe740b05ea3",
+  "system": "Windows",
+  "apps": [
+   "microsoft edge"
+  ],
+  "websites": [
+   "python",
+   "pytorch"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Use the Run window to access the Python official website. Search for \"python\" in the top search bar, go to \"Download Python for Other Platforms,\" and explore \"Port of Python for z/OS\" under \"python for z/os.\" Return to the PyTorch homepage, navigate to \"Downloads,\" select \"Windows,\" and choose \"Windows installer (64-bit)\" under the section \"Note that Python 3.12.1 cannot be used on Windows 7 or earlier\" to download. Next, go to \"Downloads\" under \"macOS,\" select \"macOS 64-bit universal2 installer,\" download it, and open \"python-3.12.8-macos11.pkg.\"",
+  "index": 16,
+  "pos": 16,
+  "x": 0.775,
+  "y": 0.153,
+  "image": "7e67cc95-a533-4f8d-ab65-a91428ba1529.png",
+  "prev_image": "03b9b9eb-8694-46e3-ad58-0ab7a36291bd.png",
+  "code": "pyautogui.click(x=0.775, y=0.153)",
+  "action_desc": "Click on the \"打开文件\" (Open file) option next to the python-3.12.8-macos11.pkg file in the download panel."
+ },
+ {
+  "step_uid": "20241116231544_148fc9c0-0cdd-4d6a-9ab5-ef2191faad1a#1",
+  "task_id": "20241116231544_148fc9c0-0cdd-4d6a-9ab5-ef2191faad1a",
+  "system": "Darwin",
+  "apps": [
+   "numbers"
+  ],
+  "websites": [],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Numbers, hide row 14, make column E italic and Aqua blue in Text sector of Format panel, and then change the text color of E1 to white. Apply the same format as E1 to H1 and E2 to H2:H13. Rename the table title Operating Data in the first line and ear ended Dec 31, 2023 in the second line.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.0785,
+  "y": 0.7827,
+  "image": "a788026c-a1f9-4ed1-bb11-ae5553de6dce.png",
+  "prev_image": "e7ac67f9-59eb-44ca-ab11-6a9a55aedb1e.png",
+  "code": "pyautogui.click(x=0.0785, y=0.7827)",
+  "action_desc": "Click on the \"Hide Row\" option in the context menu to hide row 14."
+ },
+ {
+  "step_uid": "20241022130008_8c9924fa-a2b4-46c9-8fef-5e47029c183e#11",
+  "task_id": "20241022130008_8c9924fa-a2b4-46c9-8fef-5e47029c183e",
+  "system": "Darwin",
+  "apps": [
+   "safari"
+  ],
+  "websites": [
+   "naver",
+   "youtube"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Go to Youtube, find the recent three liked videos, quickly watch and save them to playlist",
+  "index": 11,
+  "pos": 11,
+  "x": 0.8996,
+  "y": 0.3713,
+  "image": "8cc9e58d-eea2-4e07-bc67-ece4bdd6a923.png",
+  "prev_image": "3a383af5-721f-43eb-91d7-ee554e89c495.png",
+  "code": "pyautogui.click(x=0.8996, y=0.3713)",
+  "action_desc": "Click on the three dots menu button next to the first video in the Liked videos playlist to access video options."
+ },
+ {
+  "step_uid": "20241128080607_78afd13b-45e7-42f4-a306-c560923c9119#11",
+  "task_id": "20241128080607_78afd13b-45e7-42f4-a306-c560923c9119",
+  "system": "Windows",
+  "apps": [
+   "pgadmin 4"
+  ],
+  "websites": [],
+  "screen": [
+   3840,
+   2160
+  ],
+  "instruction": " Open pgAdmin4. Use visual tools to create databases. Open SQL Shell (psql). Use psql to create the database. And delete the database in two ways.",
+  "index": 11,
+  "pos": 11,
+  "x": 0.4464,
+  "y": 0.4074,
+  "image": "53411642-54ba-4565-8dc1-3e5875ad9f08.png",
+  "prev_image": "f7099fd0-29e4-4142-9031-f1ffe066ff5c.png",
+  "code": "pyautogui.click(x=0.4464, y=0.4074)",
+  "action_desc": "Click on the UTF8 encoding option in the dropdown menu to change the database encoding from LATIN1 to UTF8."
+ },
+ {
+  "step_uid": "20241124051959_dac04783-d649-4e72-ad8b-6dcf80dc9796#6",
+  "task_id": "20241124051959_dac04783-d649-4e72-ad8b-6dcf80dc9796",
+  "system": "Windows",
+  "apps": [
+   "visual studio code"
+  ],
+  "websites": [],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Config VS Code Settings to resize the editor font-size with mouse wheel",
+  "index": 6,
+  "pos": 6,
+  "x": 0.2694,
+  "y": 0.181,
+  "image": "4fd857a4-7c8b-4d06-a24a-61b048064d16.png",
+  "prev_image": "c84a4802-fa9c-4be1-b96d-e7efa326a1e5.png",
+  "code": "pyautogui.click(x=0.2694, y=0.181)",
+  "action_desc": "Click on the \"Workspace\" tab in the Settings interface to switch from User settings to Workspace settings."
+ },
+ {
+  "step_uid": "20241020152502_64b40fc6-2901-4c6b-a65b-73fa65b10c7e#5",
+  "task_id": "20241020152502_64b40fc6-2901-4c6b-a65b-73fa65b10c7e",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "booking"
+  ],
+  "screen": [
+   2048,
+   1152
+  ],
+  "instruction": "Go to my account setting, set my displayed name as \"Chen Wu\" and birthdate as 1998 Jan 1",
+  "index": 5,
+  "pos": 5,
+  "x": 0.7719,
+  "y": 0.4119,
+  "image": "4bf7096c-fcc1-46c9-8614-449eff975266.png",
+  "prev_image": "9b22e593-7f2d-4711-b3f4-0499b4a32328.png",
+  "code": "pyautogui.click(x=0.7719, y=0.4119)",
+  "action_desc": "Click the \"Save\" button to confirm and save the entered display name \"CHEN WU\"."
+ },
+ {
+  "step_uid": "20241128002548_ad0444bb-1940-49f6-8a0d-ed9a7aee4dd4#2",
+  "task_id": "20241128002548_ad0444bb-1940-49f6-8a0d-ed9a7aee4dd4",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "google calendar"
+  ],
+  "screen": [
+   1512,
+   982
+  ],
+  "instruction": "In Google Calendar, make all events named “flying to Guangzhou” at 5AM on Nov 30. set the location as Beijing Daxing international airport.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.3436,
+  "y": 0.525,
+  "image": "74af0e3c-ef71-4059-be6e-218fccd8b7a1.png",
+  "prev_image": "35b26277-13d4-4b8b-8aa7-e7c27ce61364.png",
+  "code": "pyautogui.click(x=0.3436, y=0.525)",
+  "action_desc": "Click on the \"google calendar\" suggestion in the dropdown menu to navigate directly to Google Calendar."
+ },
+ {
+  "step_uid": "20241216105318_0f6b32d9-6d75-457a-bdd1-91805a5a6d01#4",
+  "task_id": "20241216105318_0f6b32d9-6d75-457a-bdd1-91805a5a6d01",
+  "system": "Windows",
+  "apps": [
+   "microsoft word"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Format the opening three paragraphs of the training proposal you saved today to have 1.5 line spacing for improved readability.",
+  "index": 4,
+  "pos": 4,
+  "x": 0.4437,
+  "y": 0.1269,
+  "image": "ed8d048b-f630-4e71-80f2-f9feda95a19c.png",
+  "prev_image": "ef74ad0f-530b-43b0-9f8a-f70e20af414c.png",
+  "code": "pyautogui.click(x=0.4437, y=0.1269)",
+  "action_desc": "Click on the line spacing button in the Paragraph section of the ribbon to access spacing options."
+ },
+ {
+  "step_uid": "20241105181012_4e249d52-0a58-46c6-baa6-025788a0df44#9",
+  "task_id": "20241105181012_4e249d52-0a58-46c6-baa6-025788a0df44",
+  "system": "Windows",
+  "apps": [
+   "trello"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Create button automation 'Send to Filming' in Trello Workplace 101, add robot icon to the automation, set the automation as 'move the card to the top of list Filming, add member yupc1 to the card, add card description Remember to stay upbeat and positive throughout the filming and don't forget to add your call to action', test the automation in card '5 notion tips you need to know'",
+  "index": 9,
+  "pos": 9,
+  "x": 0.6723,
+  "y": 0.8625,
+  "image": "b0f636b8-9719-4ee9-a793-51290cf6bff7.png",
+  "prev_image": "c1b4039a-9499-4c5f-b9a7-7a29b48255ba.png",
+  "code": "pyautogui.click(x=0.6723, y=0.8625)",
+  "action_desc": "Click on the \"Filming\" option in the dropdown menu to select it as the destination list for the move action."
+ },
+ {
+  "step_uid": "20241112155257_0fcb034f-5b5c-4afc-a283-335d1941a0a5#2",
+  "task_id": "20241112155257_0fcb034f-5b5c-4afc-a283-335d1941a0a5",
+  "system": "Windows",
+  "apps": [
+   "microsoft word"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Split a page into two pages, add gridlines, bold and enlarge fonts.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.2469,
+  "y": 0.1074,
+  "image": "1a10cb0d-5dcc-415b-8b87-10e23479fdb7.png",
+  "prev_image": "d7762a52-d4e1-4bcc-a5f2-71f3e6cf21ef.png",
+  "code": "pyautogui.click(x=0.2469, y=0.1074)",
+  "action_desc": "Click on the \"Gridlines\" checkbox in the Show group of the View tab to enable gridlines in the document."
+ },
+ {
+  "step_uid": "20241001173822_5711450e-b3c1-4daa-8b93-bd4e1d957d55#6",
+  "task_id": "20241001173822_5711450e-b3c1-4daa-8b93-bd4e1d957d55",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "reddit"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Explore reddit communities in datascience category, check the community guide and rules, and join the community",
+  "index": 6,
+  "pos": 6,
+  "x": 0.851,
+  "y": 0.458,
+  "image": "f31b2e0e-4c6a-4ae6-a36d-9fe6019e0648.png",
+  "prev_image": "bb9af089-4916-4ad9-b1d3-ed526e132d96.png",
+  "code": "pyautogui.click(x=0.851, y=0.458)",
+  "action_desc": "Click on the \"Community Guide\" button in the right sidebar of the Python subreddit page."
+ },
+ {
+  "step_uid": "20241226103150_91eb9d7e-95b2-42fe-880e-9d18e7a5d57a#13",
+  "task_id": "20241226103150_91eb9d7e-95b2-42fe-880e-9d18e7a5d57a",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "expedia"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Expedia, click on Direct flights only, click 'I only need recommendations for part of my trip', select the 28th to the 29th, click search, open the map, zoom out, drag to place yourself on the west coast, click the compass, zoom out, close the image.",
+  "index": 13,
+  "pos": 13,
+  "x": 0.9826,
+  "y": 0.8496,
+  "image": "007bae1d-89e0-4fac-9e0e-5f243f9c53e4.png",
+  "prev_image": "72ed872d-66ab-4b92-956a-d1a42c2e7aa2.png",
+  "code": "pyautogui.click(x=0.9826, y=0.8496)",
+  "action_desc": "Click the minus (-) zoom out button on the right side of the map interface to zoom out the map view."
+ },
+ {
+  "step_uid": "20241226141412_e3c6bafa-39bf-4065-8831-fdebc1c86d6f#17",
+  "task_id": "20241226141412_e3c6bafa-39bf-4065-8831-fdebc1c86d6f",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "target"
+  ],
+  "screen": [
+   2880,
+   1800
+  ],
+  "instruction": "Open target in Google browser, search for pencil, set the lead size to 0.3mm and 0.5mm under the filter condition, set the Occasion to Christmas and Thanksgiving, and select Colored Pencils as the type. Adjust the price to $50-$100, then view the eligible items and view their reviews, filter the reviews for 5 stars and with pictures",
+  "index": 17,
+  "pos": 17,
+  "x": 0.9146,
+  "y": 0.8911,
+  "image": "8c739c3d-8b07-4f57-bc3f-f00941d9387d.png",
+  "prev_image": "471b9ba3-02ca-460c-80a9-3278bb076535.png",
+  "code": "pyautogui.click(x=0.9146, y=0.8911)",
+  "action_desc": "Click the red \"Apply\" button at the bottom of the Type filter panel to confirm and apply the selected type filters."
+ },
+ {
+  "step_uid": "20241009221457_688bd093-99fd-4732-81fa-9c5bf761d191#12",
+  "task_id": "20241009221457_688bd093-99fd-4732-81fa-9c5bf761d191",
+  "system": "Windows",
+  "apps": [
+   "microsoft powerpoint"
+  ],
+  "websites": [],
+  "screen": [
+   2160,
+   1440
+  ],
+  "instruction": "Open my PPT, use the Reuse Slides tool, open another PPT, select the slides to be inserted, insert them while retaining the source format, add a new section before the newly inserted set of slides and rename it as 2, add a new section before the original set of slides and rename it as 2, save the PPT",
+  "index": 12,
+  "pos": 12,
+  "x": 0.994,
+  "y": 0.1938,
+  "image": "9eabd4cb-2326-4e1c-93c8-bd121932abbc.png",
+  "prev_image": "449fd372-232e-443f-bf15-3204756673cb.png",
+  "code": "pyautogui.click(x=0.994, y=0.1938)",
+  "action_desc": "Click the close (X) button in the upper-right corner of the Reuse Slides panel to close it."
+ },
+ {
+  "step_uid": "20241226213541_f1885a06-aeb5-4a73-8943-f6d318145035#13",
+  "task_id": "20241226213541_f1885a06-aeb5-4a73-8943-f6d318145035",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "bbc",
+   "nhs"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In BBC News, view the news in the Innovation category about Artificial Intelligence, see more information about \"Could AI help prevent diabetes-related sight loss?\", save it, and copy its link to share. Save the image of Dean Raper as a file named P7. See more information about the NHS invites and accept the analytics cookies.",
+  "index": 13,
+  "pos": 13,
+  "x": 0.823,
+  "y": 0.767,
+  "image": "18cd83ba-ee6c-4d74-ad4e-b6d542681f61.png",
+  "prev_image": "a09a3efc-5947-4385-bd84-8ab88c6be2e6.png",
+  "code": "pyautogui.click(x=0.823, y=0.767)",
+  "action_desc": "Click the \"Save\" button to complete saving the image with filename \"p7\""
+ },
+ {
+  "step_uid": "20241209192959_c77d686c-758c-4c6f-afb9-ee3b067a63e3#19",
+  "task_id": "20241209192959_c77d686c-758c-4c6f-afb9-ee3b067a63e3",
+  "system": "Windows",
+  "apps": [
+   "cent browser"
+  ],
+  "websites": [
+   "booking"
+  ],
+  "screen": [
+   2736,
+   1824
+  ],
+  "instruction": "Go to booking.com in the Cent browser, select \"flight\", choose \"one way\" in \"Discover your next dream destination\", enter Beijing in \"where from\", enter \"New York\" in the \"where to go\" field, select the date as January 12, 2015, click \"search\", check \"1 stop max\" in the \"stop\" field, click \"view details\" in \"fastest\", click \"select\", click \"continue\" in \"Flexible ticket\", enter your phone number in \"phone number\", and then click \"next\"“",
+  "index": 19,
+  "pos": 19,
+  "x": 0.7482,
+  "y": 0.8876,
+  "image": "6e98980a-2e3a-4fdc-aa8e-e58251e18de6.png",
+  "prev_image": "8b02c87d-4312-47af-a722-dabb2583a2f1.png",
+  "code": "pyautogui.click(x=0.7482, y=0.8876)",
+  "action_desc": "Click the blue \"Select\" button at the bottom of the flight details modal to confirm this flight choice and continue with the booking process."
+ },
+ {
+  "step_uid": "20241118141759_f96fd867-5b8a-4d02-91f6-952b74c66647#9",
+  "task_id": "20241118141759_f96fd867-5b8a-4d02-91f6-952b74c66647",
+  "system": "Darwin",
+  "apps": [
+   "numbers"
+  ],
+  "websites": [],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Numbers, click on Quick Add Column Button of table My portfolio to add a column on the right. In table My portfolio, enter Total Investment ($1,000) in E1, double click after column E to automatically adjust the width of column to fit the content, enter B2 multiplied by C2 divided by 1000 in E2, press on the yellow dot icon and then drag down to row 6 to fill E2:E6. Insert a 2D Bubble chart through Chart in Toolbar, and then edit its data reference as follows: delete series Total Investment, select column Share as series X, Execution Price as Y, E2:E6 as Size. Finish editing data reference.",
+  "index": 9,
+  "pos": 9,
+  "x": 0.8355,
+  "y": 0.2898,
+  "image": "e32733e1-bdd4-4538-8f5b-0e0a2634eddb.png",
+  "prev_image": "930ae8c1-c7db-4261-9eb1-79b2049acca0.png",
+  "code": "pyautogui.click(x=0.8355, y=0.2898)",
+  "action_desc": "Click the green checkmark button to confirm and apply the formula in cell E2."
+ },
+ {
+  "step_uid": "20241204184124_7eb4354a-51a4-4195-8bbf-b736c9bd861c#14",
+  "task_id": "20241204184124_7eb4354a-51a4-4195-8bbf-b736c9bd861c",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "uber"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Search for departure location shannoon and arrival time nov22 at 2:30pm in Uber to rent a car",
+  "index": 14,
+  "pos": 14,
+  "x": 0.237,
+  "y": 0.313,
+  "image": "98c3c6da-aec1-4816-83f0-f8fe60e0ef13.png",
+  "prev_image": "a5554b80-1955-4a1f-a87f-36a5936acfa5.png",
+  "code": "pyautogui.click(x=0.237, y=0.313)",
+  "action_desc": "Click the \"See prices\" button to proceed with viewing available vehicles and prices for the rental."
+ },
+ {
+  "step_uid": "20241027104111_ada5e71a-6733-46a6-aa5b-8bdadbafc2ee#10",
+  "task_id": "20241027104111_ada5e71a-6733-46a6-aa5b-8bdadbafc2ee",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "google calendar"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Google Calendar, click on the settings button, and go into the settings page. Select 'Desktop notifications' as Notifications, and 5 minutes before event. Turn on 'Notify me only if I have responded \"Yes\" or \"Maybe\"' ,' Show week numbers' and 'Display shorter events the same size as 30 minute ev'",
+  "index": 10,
+  "pos": 10,
+  "x": 0.298,
+  "y": 0.611,
+  "image": "446a7c86-794c-4618-8b53-a7ce084bc49b.png",
+  "prev_image": "65f1c24c-06db-42bc-b1a3-f4d974cb1b29.png",
+  "code": "pyautogui.click(x=0.298, y=0.611)",
+  "action_desc": "Click on the checkbox for \"Notify me only if I have responded 'Yes' or 'Maybe'\" to enable this notification setting."
+ },
+ {
+  "step_uid": "20241031114007_f0a740cd-1229-419e-bf9a-b5e655e68654#8",
+  "task_id": "20241031114007_f0a740cd-1229-419e-bf9a-b5e655e68654",
+  "system": "Darwin",
+  "apps": [
+   "microsoft excel"
+  ],
+  "websites": [],
+  "screen": [
+   1728,
+   1117
+  ],
+  "instruction": "Highlight the Top 3 scores with red and Bottom 3 scores with green using Conditional Formatting in Excel.",
+  "index": 8,
+  "pos": 8,
+  "x": 0.4921,
+  "y": 0.3271,
+  "image": "efea5fe8-f770-49cd-b284-c82e70854255.png",
+  "prev_image": "2a9dd681-a1ff-46d8-ba08-b5fc79c08313.png",
+  "code": "pyautogui.click(x=0.4921, y=0.3271)",
+  "action_desc": "Click on the dropdown menu showing \"Percent\" next to the value \"3\" to change the selection to \"Items\"."
+ },
+ {
+  "step_uid": "20241123025043_cea87f3d-7610-436a-9edd-b2e981c3779c#6",
+  "task_id": "20241123025043_cea87f3d-7610-436a-9edd-b2e981c3779c",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google",
+   "booking",
+   "trip"
+  ],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "Search for Booking on Google, select car rentals, destination is Los Angeles airport, pick-up time is 10:00 on December 3rd, return time is 10:00 on December 13th, click search to view different SUV prices, compare with Trip prices, and finally choose Chevrolet Bolt EUV on Trip.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.595,
+  "y": 0.785,
+  "image": "608e1f85-1053-43df-a105-17138d08bd5b.png",
+  "prev_image": "63c821b4-fa18-4148-8301-0649b78e68cd.png",
+  "code": "pyautogui.click(x=0.595, y=0.785)",
+  "action_desc": "Click on the pick-up time field showing \"09:00\" to open the time selection interface."
+ },
+ {
+  "step_uid": "20240930175210_c09f137a-3cf1-48da-b169-e91df240465c#6",
+  "task_id": "20240930175210_c09f137a-3cf1-48da-b169-e91df240465c",
+  "system": "Darwin",
+  "apps": [
+   "microsoft edge",
+   "spark desktop"
+  ],
+  "websites": [
+   "bing",
+   "spark mail"
+  ],
+  "screen": [
+   1728,
+   1117
+  ],
+  "instruction": "Use Spark to manage your email",
+  "index": 6,
+  "pos": 6,
+  "x": 0.5396,
+  "y": 0.4059,
+  "image": "26431284-c9e7-40f2-9f87-50871b6fd12d.png",
+  "prev_image": "aea59cec-4178-41ad-8d43-48216351153c.png",
+  "code": "pyautogui.click(x=0.5396, y=0.4059)",
+  "action_desc": "Click the blue \"Open\" button in the security dialog to launch the Spark Desktop application."
+ },
+ {
+  "step_uid": "20241118234517_b9e6263c-7876-4042-b3f9-af1369e8e23e#22",
+  "task_id": "20241118234517_b9e6263c-7876-4042-b3f9-af1369e8e23e",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "skyscanner"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Set up a flight price forecast from Miami to Sydney between July , 1 , 2025 and July , 15 , 2025 using skyscanner website",
+  "index": 22,
+  "pos": 22,
+  "x": 0.063,
+  "y": 0.4232,
+  "image": "d71d37f8-2ccb-4d4b-8e4d-be43623b21f4.png",
+  "prev_image": "e7c28a77-97f8-4b71-8f01-948a21c69047.png",
+  "code": "pyautogui.click(x=0.063, y=0.4232)",
+  "action_desc": "Click on the \"Show flights per month\" text link to display monthly price trends for the flights."
+ },
+ {
+  "step_uid": "20241121085548_ebb089ad-a005-4727-af78-7079b088a668#6",
+  "task_id": "20241121085548_ebb089ad-a005-4727-af78-7079b088a668",
+  "system": "Windows",
+  "apps": [
+   "mozilla firefox"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Measure 58Hours=3480Minute using Time in Windows Calculator and convert them to each other.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.6406,
+  "y": 0.5398,
+  "image": "bcc479e9-ab0f-4af5-967e-005c0500b17e.png",
+  "prev_image": "f3c82ecc-a62a-44e6-aeb3-9d28bb3ad24a.png",
+  "code": "pyautogui.click(x=0.6406, y=0.5398)",
+  "action_desc": "Click on the \"Days\" option in the dropdown menu to change the output unit from Minutes to Days."
+ },
+ {
+  "step_uid": "20241227183423_6433bf89-b908-4c78-afa4-595ecfde9a6e#4",
+  "task_id": "20241227183423_6433bf89-b908-4c78-afa4-595ecfde9a6e",
+  "system": "Windows",
+  "apps": [
+   "cent browser"
+  ],
+  "websites": [
+   "marriott",
+   "europe.shopedition"
+  ],
+  "screen": [
+   2880,
+   1800
+  ],
+  "instruction": "Open marriott.com in Cent Browser and select Shop EDITION in Special Offers. Click EXPLORE and scroll down to click SHOPARTIST SERIES and Ceramic Bowl + Plate for Tides, Reykjavik. Select bowl in options. After the quantity is 8, click ADD TO BAG and CHECKOUT. Enter jingxu in the first name and li in the last name and click PROCEED TO PAYMENT",
+  "index": 4,
+  "pos": 4,
+  "x": 0.3288,
+  "y": 0.3689,
+  "image": "fd46718b-aab3-4b4d-886e-45e690c9354f.png",
+  "prev_image": "b9aa6ab1-0c7b-4a28-8109-184bedd1ae6e.png",
+  "code": "pyautogui.click(x=0.3288, y=0.3689)",
+  "action_desc": "Click on the \"Shop EDITION\" link in the Special Offers dropdown menu to access the EDITION shop."
+ },
+ {
+  "step_uid": "20241219185832_048d9f73-064d-4a6b-a304-addae4a71db1#12",
+  "task_id": "20241219185832_048d9f73-064d-4a6b-a304-addae4a71db1",
+  "system": "Windows",
+  "apps": [
+   "microsoft edge"
+  ],
+  "websites": [
+   "bing maps"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open the Bing Maps homepage from the run window, enable \"Rotation Control,\" rotate the map twice to the left, and activate \"Pitch Control\" to increase the pitch twice. Access the \"Feedback\" section in the menu, select \"Dislike,\" enter \"one\" in the feedback field, uncheck \"I'd like to hear back about my feedback,\" send the feedback, and close the confirmation window.",
+  "index": 12,
+  "pos": 12,
+  "x": 0.8505,
+  "y": 0.9176,
+  "image": "5a749bb4-9f4d-48ce-a816-fb103b2f8413.png",
+  "prev_image": "0f4a4b90-bad0-41c8-b066-d4f30c544992.png",
+  "code": "pyautogui.click(x=0.8505, y=0.9176)",
+  "action_desc": "Click the \"Close\" button in the feedback confirmation dialog to dismiss the thank you message."
+ },
+ {
+  "step_uid": "20241219153240_82ba0986-ceb6-4736-b36a-5a61682edc19#4",
+  "task_id": "20241219153240_82ba0986-ceb6-4736-b36a-5a61682edc19",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "duolingo"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Launch Chrome and head over to the browser's security settings where the saved passwords are listed, check my login details for Duolingo without showing them publicly just yet.",
+  "index": 4,
+  "pos": 4,
+  "x": 0.4137,
+  "y": 0.3375,
+  "image": "4cbb3aa1-728a-40dc-aafc-4dfaa0a4ab4b.png",
+  "prev_image": "71aa47b6-3c0f-4762-8df6-a288a5e535ad.png",
+  "code": "pyautogui.click(x=0.4137, y=0.3375)",
+  "action_desc": "Click on the \"Google Password Manager\" option to access the list of saved passwords."
+ },
+ {
+  "step_uid": "20241008000122_3a038cd2-7645-430f-a8b1-551e19bae5fa#9",
+  "task_id": "20241008000122_3a038cd2-7645-430f-a8b1-551e19bae5fa",
+  "system": "Windows",
+  "apps": [
+   "microsoft word",
+   "google chrome"
+  ],
+  "websites": [
+   "baidu",
+   "bilibili"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Open \"吉他谱\" folder in Chrome, save the music score \"Blue\" as html in Desktop, then preview it in Chrome",
+  "index": 9,
+  "pos": 9,
+  "x": 0.9996,
+  "y": 0.9994,
+  "image": "913bce25-697f-45bf-bfc1-1e99165fe8d9.png",
+  "prev_image": "5bc271ce-90de-4933-83ae-97af4ce33265.png",
+  "code": "pyautogui.click(x=0.9996, y=0.9994)",
+  "action_desc": "Click on the notification or icon in the bottom-right corner of the Windows taskbar."
+ },
+ {
+  "step_uid": "20241007224829_21abaeeb-4477-41a6-a7c1-1bfa46ff270d#4",
+  "task_id": "20241007224829_21abaeeb-4477-41a6-a7c1-1bfa46ff270d",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "wikipedia",
+   "google",
+   "shorturl.at"
+  ],
+  "screen": [
+   1024,
+   640
+  ],
+  "instruction": "Search for URL shortener on google, copy a long link from Wikipedia and paste it in the shortener to shorten the URL, open the shortened URL to check if it's correct",
+  "index": 4,
+  "pos": 4,
+  "x": 0.7879,
+  "y": 0.0439,
+  "image": "ee279d33-1941-4a8a-badd-7c3a16f213f9.png",
+  "prev_image": "f1edd0f4-ff50-46d9-9a04-40b308e42457.png",
+  "code": "pyautogui.click(x=0.7879, y=0.0439)",
+  "action_desc": "Click on the Wikipedia tab in the browser tab bar to switch to Wikipedia."
+ },
+ {
+  "step_uid": "20241020174549_b6af2323-69d6-4594-8b45-a3a513efd21b#7",
+  "task_id": "20241020174549_b6af2323-69d6-4594-8b45-a3a513efd21b",
+  "system": "Windows",
+  "apps": [
+   "microsoft powerpoint"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Create a new blank presentation in PowerPoint, delete all the existing text boxes in the slide, select all the animal models from the 3D model library, insert the 3D model of a dog, set the background of the slide as a gradient color and the gradient type as radial, save the file to D:\\Googledownload and name it dog.",
+  "index": 7,
+  "pos": 7,
+  "x": 0.8031,
+  "y": 0.6194,
+  "image": "236e73be-9b93-4cc0-8605-d8c762d66002.png",
+  "prev_image": "2b249e9c-ca97-4823-a332-2c67156e6ab5.png",
+  "code": "pyautogui.click(x=0.8031, y=0.6194)",
+  "action_desc": "Click on the beagle/boxer mix dog model with the black, white and brown coloring and red collar in the bottom row of the 3D models grid to select it for insertion."
+ },
+ {
+  "step_uid": "20241121084549_c190d77f-9f2b-460e-a86c-245ca8453bca#6",
+  "task_id": "20241121084549_c190d77f-9f2b-460e-a86c-245ca8453bca",
+  "system": "Windows",
+  "apps": [
+   "windows calculator"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Measure 58Atmospheres=58.7685Bars using Pressure in Windows Calculator and convert them to each other.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.6484,
+  "y": 0.4843,
+  "image": "11edad3f-2b0b-4f4d-9d17-f6bbc91f633b.png",
+  "prev_image": "21148d54-6031-40cd-8efc-84f9bb2fa055.png",
+  "code": "pyautogui.click(x=0.6484, y=0.4843)",
+  "action_desc": "Click on the \"Kilopascals\" dropdown menu in the conversion result field to open the unit selection options."
+ },
+ {
+  "step_uid": "20241031110920_b580e247-591d-434e-84c4-e8fe8d387188#3",
+  "task_id": "20241031110920_b580e247-591d-434e-84c4-e8fe8d387188",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google",
+   "coca-cola"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Explore the information about the job  Advisor, Technical – Quality Assurance on website coca-cola.com",
+  "index": 3,
+  "pos": 3,
+  "x": 0.261,
+  "y": 0.566,
+  "image": "d225c826-927a-46bc-82d2-7571d5cfd5da.png",
+  "prev_image": "8e00180d-068f-442b-a249-c342cefcd1f0.png",
+  "code": "pyautogui.click(x=0.261, y=0.566)",
+  "action_desc": "Click on \"The Coca-Cola Company\" text in the search result description where the company is mentioned."
+ },
+ {
+  "step_uid": "20240923072145_dd1b5d47-2c5d-469b-9373-2f902c9ad421#3",
+  "task_id": "20240923072145_dd1b5d47-2c5d-469b-9373-2f902c9ad421",
+  "system": "Darwin",
+  "apps": [
+   "system preferences"
+  ],
+  "websites": [],
+  "screen": [
+   2048,
+   1152
+  ],
+  "instruction": "Remove all my vpn configurations",
+  "index": 3,
+  "pos": 3,
+  "x": 0.1523,
+  "y": 0.6449,
+  "image": "ff22a80a-8d5b-49b3-b5c1-9856f35ff20c.png",
+  "prev_image": "40919dd1-7294-4de3-8693-6a78b68cfd36.png",
+  "code": "pyautogui.click(x=0.1523, y=0.6449)",
+  "action_desc": "Click on the \"Remove Configuration...\" button to initiate the process of removing the Transocks VPN configuration."
+ },
+ {
+  "step_uid": "20241115202034_54e900a2-52f9-4194-a08e-a5e4252132e3#21",
+  "task_id": "20241115202034_54e900a2-52f9-4194-a08e-a5e4252132e3",
+  "system": "Windows",
+  "apps": [
+   "microsoft powerpoint"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open an existing PowerPoint presentation, select \"Title and Content\" from the Start menu to create a new slide, enter the title in the title text box, open the \"Insert Image\" icon in the content placeholder to insert an image, move the title position, select \"Picture Format\" to open the dropdown menu of image styles, select an outer in Shadow, adjust the size and distance to the maximum, open Slide Sorter to view and save",
+  "index": 21,
+  "pos": 21,
+  "x": 0.5339,
+  "y": 0.6111,
+  "image": "b46ec939-7470-4c25-8111-ce47b179a232.png",
+  "prev_image": "b7d762f3-4712-4945-86d5-3262049f190a.png",
+  "code": "pyautogui.click(x=0.5339, y=0.6111)",
+  "action_desc": "Click the \"Save\" button in the save dialog to complete saving the PowerPoint presentation."
+ },
+ {
+  "step_uid": "20241202220134_e1548a71-ca17-4b10-b0af-313d28ccc8bc#9",
+  "task_id": "20241202220134_e1548a71-ca17-4b10-b0af-313d28ccc8bc",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "united airlines"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open the United Airlines homepage in the Run window, go to the booking page, and select a vehicle. Set the pickup location to \"San Diego - Airport, US (SAN),\" pickup date to December 8, 2024, and drop-off date to December 10, 2024. Set the pickup time to 12:00 PM and drop-off time to the same as pickup. Then click \"Find cars.\"",
+  "index": 9,
+  "pos": 9,
+  "x": 0.2672,
+  "y": 0.6269,
+  "image": "eddecfef-e3c0-46e4-8bf7-8d09b502149e.png",
+  "prev_image": "0043b599-f21a-4da7-b5ce-c057019dd32f.png",
+  "code": "pyautogui.click(x=0.2672, y=0.6269)",
+  "action_desc": "Click on the pickup time dropdown menu showing \"7:00 a.m.\" to open the time selection options."
+ },
+ {
+  "step_uid": "20241116150712_91ab0d16-3011-4ac3-81f2-cd11b900a03e#1",
+  "task_id": "20241116150712_91ab0d16-3011-4ac3-81f2-cd11b900a03e",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "instacart"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Purchase a quantity of 5 new Belgian brewed Tripel Belgian El 6 packaging bottles in Instacart and collect them",
+  "index": 1,
+  "pos": 1,
+  "x": 0.0823,
+  "y": 0.1639,
+  "image": "1884127e-d569-44d4-8d18-6eac37ad6921.png",
+  "prev_image": "3451a3a7-5586-4f28-ad5e-d4c12e1713b3.png",
+  "code": "pyautogui.click(x=0.0823, y=0.1639)",
+  "action_desc": "Click on the \"Departments\" option in the left sidebar navigation menu."
+ },
+ {
+  "step_uid": "20241012021818_e289a17c-968f-4435-b1a3-e7e77d1af451#2",
+  "task_id": "20241012021818_e289a17c-968f-4435-b1a3-e7e77d1af451",
+  "system": "Windows",
+  "apps": [
+   "zoom",
+   "microsoft excel"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "Calculate the sum of all columns in Excel",
+  "index": 2,
+  "pos": 2,
+  "x": 0.0,
+  "y": 0.5646,
+  "image": "d14724d3-085d-4cdf-8ec3-67ebb8aaa832.png",
+  "prev_image": "dff9769c-c3e9-47c3-a792-cede777fdff8.png",
+  "code": "pyautogui.click(x=0.0, y=0.5646)",
+  "action_desc": "Click on the empty space of the desktop on the left side of the screen to close the Start menu."
+ },
+ {
+  "step_uid": "20241016081926_08c55853-bb3b-4406-b809-083190839fb9#5",
+  "task_id": "20241016081926_08c55853-bb3b-4406-b809-083190839fb9",
+  "system": "Windows",
+  "apps": [
+   "pycharm"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open pycharm software, create a new project named \"PY\", and in the project create a new python file named \"py\", write a program to make the program run and output “hello world”.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.3516,
+  "y": 0.2806,
+  "image": "5618a7ed-3ce2-44ed-80a2-a3984b181375.png",
+  "prev_image": "63e35c9f-9a94-47c7-a21e-0d804c2d68bd.png",
+  "code": "pyautogui.click(x=0.3516, y=0.2806)",
+  "action_desc": "Click on the \"Python File\" option in the submenu to create a new Python file."
+ },
+ {
+  "step_uid": "20240928175538_0d733d14-be45-4465-ae65-b0700a8d7340#1",
+  "task_id": "20240928175538_0d733d14-be45-4465-ae65-b0700a8d7340",
+  "system": "Windows",
+  "apps": [
+   "qq",
+   "visual studio code"
+  ],
+  "websites": [
+   "developmental lab"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Use QQ's screen recognition tool to convert the 'sleep.c' example code from the webpage into text, then copy the text into the 'sleep.c' file in WSL and save it",
+  "index": 1,
+  "pos": 1,
+  "x": 0.5375,
+  "y": 0.8269,
+  "image": "c9b27884-98b3-4b2b-9a2a-91901f4204be.png",
+  "prev_image": "f8def8bf-14f1-45de-8f60-f9688e6afca0.png",
+  "code": "pyautogui.click(x=0.5375, y=0.8269)",
+  "action_desc": "Click on the QQ screenshot tool (scissors icon with a red dot) in the taskbar to activate the screen recognition feature."
+ },
+ {
+  "step_uid": "20241014170205_b9fb61b8-393d-4cef-b40f-4b7f4e8f1c85#10",
+  "task_id": "20241014170205_b9fb61b8-393d-4cef-b40f-4b7f4e8f1c85",
+  "system": "Darwin",
+  "apps": [
+   "qq music"
+  ],
+  "websites": [],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "Check the music radar in QQ Music, play the deep sleep section, switch the playback mode to sequential playback, increase the volume, adjust the sound quality to high quality, turn on smart sound effects and desktop lyrics, switch to the song \"Look, the stars are asleep\", and browse the comments area",
+  "index": 10,
+  "pos": 10,
+  "x": 0.9329,
+  "y": 0.9654,
+  "image": "b2ad46e7-7d42-4adc-a16f-443c7e9f34e3.png",
+  "prev_image": "64621f2e-4085-40fb-ab6a-8789971fb1a6.png",
+  "code": "pyautogui.click(x=0.9329, y=0.9654)",
+  "action_desc": "Click on the sound effects button located in the bottom right corner of the player interface to access the smart sound effects settings."
+ },
+ {
+  "step_uid": "20241020233703_e7c5190e-8010-422d-8104-7efafa842378#12",
+  "task_id": "20241020233703_e7c5190e-8010-422d-8104-7efafa842378",
+  "system": "Windows",
+  "apps": [
+   "pgadmin 4",
+   "visual studio code"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Find the test recording(with task_name click test)'s recording_id in the latest 100 rows using PgAdmin and use Python script in VSCode to delete this recording",
+  "index": 12,
+  "pos": 12,
+  "x": 0.3508,
+  "y": 0.9719,
+  "image": "3cb37378-903f-42b6-a1d9-545211e65cc5.png",
+  "prev_image": "8aa91de1-4616-4357-afeb-671c41e66c10.png",
+  "code": "pyautogui.click(x=0.3508, y=0.9719)",
+  "action_desc": "Click on the Visual Studio Code icon in the taskbar (the blue icon with the \"<>\" symbol)."
+ },
+ {
+  "step_uid": "20241119201732_65c53d1a-1b08-486a-bff6-9fd44c1e5b0d#16",
+  "task_id": "20241119201732_65c53d1a-1b08-486a-bff6-9fd44c1e5b0d",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google forms",
+   "google sheets"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Find the form in Google Forms and enter the form. Enter the text and bold the numbers, modify the color and font size",
+  "index": 16,
+  "pos": 16,
+  "x": 0.3443,
+  "y": 0.1593,
+  "image": "70aea98b-b4c9-44d8-a7f5-073932876709.png",
+  "prev_image": "ec701914-092e-43ec-ad72-71a746b1d732.png",
+  "code": "pyautogui.click(x=0.3443, y=0.1593)",
+  "action_desc": "Click on the \"Google Forms: Online Form\" browser tab at the top left of the screen to switch from Google Sheets to Google Forms."
+ },
+ {
+  "step_uid": "20241109094301_06cf59c8-23e3-4a74-a949-c7a99aff12cf#8",
+  "task_id": "20241109094301_06cf59c8-23e3-4a74-a949-c7a99aff12cf",
+  "system": "Windows",
+  "apps": [
+   "microsoft excel"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Filter employees with an amount of money less than 5000 in Excel, mark the amount in red, and finally uncheck.",
+  "index": 8,
+  "pos": 8,
+  "x": 0.4583,
+  "y": 0.5824,
+  "image": "ac9ebda0-b875-4179-9858-341766fcf518.png",
+  "prev_image": "35672fba-f884-4abe-905a-ecf9c8544a17.png",
+  "code": "pyautogui.click(x=0.4583, y=0.5824)",
+  "action_desc": "Click on the \"Number Filters\" option in the dropdown menu to access additional filtering criteria for the \"amount of money\" column."
+ },
+ {
+  "step_uid": "20241104183813_5388966e-5942-4c8a-af5a-7642e9e12b44#6",
+  "task_id": "20241104183813_5388966e-5942-4c8a-af5a-7642e9e12b44",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google calendar"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Open Google Calendar, cancel email notifications for event responses of Calendar Yup C, subscribe to daily agenda email, import mycal.ics to calendar 'Tennis Games'.",
+  "index": 6,
+  "pos": 6,
+  "x": 0.7535,
+  "y": 0.6356,
+  "image": "e2f93f3b-a93c-4316-b3f5-1ad2dbe79d46.png",
+  "prev_image": "80f8c5aa-9e4d-4e30-bd93-134be01b104e.png",
+  "code": "pyautogui.click(x=0.7535, y=0.6356)",
+  "action_desc": "Click on the dropdown menu next to the \"Daily agenda\" option to open the notification settings options for daily agenda emails."
+ },
+ {
+  "step_uid": "20241020214450_4189f690-b20b-4282-bd2e-bacd6e0726db#1",
+  "task_id": "20241020214450_4189f690-b20b-4282-bd2e-bacd6e0726db",
+  "system": "Darwin",
+  "apps": [
+   "microsoft excel"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "on excel calculate the PV values of investment 1, paste the excel formula copied earlier into the right cell, in here it is C25, drag with the dark cross symbol all the way down to the bottom yellow cell in the same column to apply the formula across the cells in range.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.2266,
+  "y": 0.1174,
+  "image": "fcc7af03-e55b-4277-96f5-0e636cb3dbe9.png",
+  "prev_image": "d81a1895-5fe7-4d69-ac3f-7f7026622e69.png",
+  "code": "pyautogui.click(x=0.2266, y=0.1174)",
+  "action_desc": "Click on the formula bar to prepare for pasting the Excel formula into the currently selected cell C25."
+ },
+ {
+  "step_uid": "20241101213727_26888d93-035d-4176-87b2-491b84f3549e#11",
+  "task_id": "20241101213727_26888d93-035d-4176-87b2-491b84f3549e",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "google",
+   "ibox"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "find and order 13-inch MacBook Air: Apple M1 chip with 8-core CPU, 7-core GPU, 256GB, Space Grey",
+  "index": 11,
+  "pos": 11,
+  "x": 0.0981,
+  "y": 0.6966,
+  "image": "d35abc92-c5e6-4bb2-83b8-98c51125c660.png",
+  "prev_image": "22981e9a-1c42-4b36-89ea-75594bab86ef.png",
+  "code": "pyautogui.click(x=0.0981, y=0.6966)",
+  "action_desc": "Click on the radio button next to \"iBox Gajah Mada Mall\" to select it as the pickup location."
+ },
+ {
+  "step_uid": "20241008134240_f0ffda71-8899-4e71-9a97-169f05115e54#2",
+  "task_id": "20241008134240_f0ffda71-8899-4e71-9a97-169f05115e54",
+  "system": "Windows",
+  "apps": [
+   "obs studio",
+   "google chrome"
+  ],
+  "websites": [
+   "google sheets",
+   "gmail"
+  ],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "Create a new to-do list in Google Sheets, add a task, delete default tasks, and share the link via Gmail",
+  "index": 2,
+  "pos": 2,
+  "x": 0.3426,
+  "y": 0.2424,
+  "image": "b819039e-0738-41cc-b8d2-6e7c4616e38e.png",
+  "prev_image": "d9220758-08d8-4f66-816f-a8ce4695aa1b.png",
+  "code": "pyautogui.click(x=0.3426, y=0.2424)",
+  "action_desc": "Click on the \"To-do list\" template in the template gallery to create a new to-do list spreadsheet."
+ },
+ {
+  "step_uid": "20241024194227_32881cee-9476-490d-adf8-8d951a73eb1f#9",
+  "task_id": "20241024194227_32881cee-9476-490d-adf8-8d951a73eb1f",
+  "system": "Windows",
+  "apps": [
+   "microsoft outlook"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Open Outlook, open calendar, show calendar in split, work week view, create a recurring new event 'Web Agent Task' for every workday from 9am to 5pm, add mboss1909c@gmail.com to attendees and send",
+  "index": 9,
+  "pos": 9,
+  "x": 0.3047,
+  "y": 0.405,
+  "image": "9648b533-e936-4579-b09d-0df7d7f78581.png",
+  "prev_image": "913eb717-4f22-4fbd-836a-74ec3077b4d2.png",
+  "code": "pyautogui.click(x=0.3047, y=0.405)",
+  "action_desc": "Click on the start time field (5:00 AM) to open the time selection dropdown and begin changing the event start time."
+ },
+ {
+  "step_uid": "20241121185021_562b4fcd-db77-48df-a55e-c6f49b2ad1a1#12",
+  "task_id": "20241121185021_562b4fcd-db77-48df-a55e-c6f49b2ad1a1",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google drive",
+   "google slides"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In Google Drive, create a new Google slide, print the Google slide, set the print color, paper size, and number of copies.",
+  "index": 12,
+  "pos": 12,
+  "x": 0.7635,
+  "y": 0.8407,
+  "image": "8f829bf5-4061-46e8-92d1-e8a82ec2a06b.png",
+  "prev_image": "bfb7bedb-9841-44b4-a190-72261f3e3bf1.png",
+  "code": "pyautogui.click(x=0.7635, y=0.8407)",
+  "action_desc": "Click on the blue \"Print\" button at the bottom of the print dialog to proceed with printing or to access the system print dialog."
+ },
+ {
+  "step_uid": "20241119184901_d89078bd-99cf-4154-9ef1-910ca25e6c8f#8",
+  "task_id": "20241119184901_d89078bd-99cf-4154-9ef1-910ca25e6c8f",
+  "system": "Windows",
+  "apps": [
+   "spotify"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Check album 'The Berlin Recital' in Spotify, add the album to my library, filter albums in my library, play Prelude in G Minor, create new playlist 'Classical Music', add Prelude in G Minor by Yuja Wang and Unaccompanied Cello Suite No.1 in G major by Yo-Yo Ma to the playlist",
+  "index": 8,
+  "pos": 8,
+  "x": 0.175,
+  "y": 0.1069,
+  "image": "fbc72edf-45cf-4b69-99a8-352a72884f7f.png",
+  "prev_image": "71386869-6794-429d-a08a-8a0946ed663f.png",
+  "code": "pyautogui.click(x=0.175, y=0.1069)",
+  "action_desc": "Click on the \"Create playlist or folder\" button in the left sidebar next to \"Your Library\" to begin creating a new playlist."
+ },
+ {
+  "step_uid": "20240928230330_7567f902-b1be-491d-9a55-dbfb5242bd35#12",
+  "task_id": "20240928230330_7567f902-b1be-491d-9a55-dbfb5242bd35",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "linkedin"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Edit my Linkedin profile, add a new profile language - English, enter my information, change my primary profile language as English, then edit my contact info and save",
+  "index": 12,
+  "pos": 12,
+  "x": 0.7203,
+  "y": 0.7612,
+  "image": "384a5535-3635-45f6-9d1b-12ab5dec134b.png",
+  "prev_image": "0ad56e38-c58f-439b-8cfb-d9cfb7d3fa07.png",
+  "code": "pyautogui.click(x=0.7203, y=0.7612)",
+  "action_desc": "Click on the \"Create Profile\" button to save the English version of the profile."
+ },
+ {
+  "step_uid": "20241011200441_561652f3-c7a8-4353-b3fd-8e6929849e0d#1",
+  "task_id": "20241011200441_561652f3-c7a8-4353-b3fd-8e6929849e0d",
+  "system": "Windows",
+  "apps": [
+   "google chrome",
+   "git bash",
+   "file explorer"
+  ],
+  "websites": [
+   "github"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Open github, log in to the github account, search for orbstack project, copy the ssh code of orbstack project, open git bash in the folder, and enter git clone command to clone the project",
+  "index": 1,
+  "pos": 1,
+  "x": 0.3723,
+  "y": 0.0894,
+  "image": "0ceded9e-4b1e-4d25-b57f-b4b090052382.png",
+  "prev_image": "5a391740-da0d-4753-b1cc-7c43844bfdc2.png",
+  "code": "pyautogui.click(x=0.3723, y=0.0894)",
+  "action_desc": "Click on the GitHub bookmark in the Chrome bookmarks bar to navigate directly to GitHub."
+ },
+ {
+  "step_uid": "20241009145230_f00c4556-6299-4086-a15b-6d4dd7a58005#6",
+  "task_id": "20241009145230_f00c4556-6299-4086-a15b-6d4dd7a58005",
+  "system": "Windows",
+  "apps": [
+   "microsoft edge",
+   "microsoft excel"
+  ],
+  "websites": [
+   "google",
+   "taylor swift"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Open Google to search Taylor Swift's peripheral mall, collect the first three peripheral stores, copy the information, open excel, paste the information of the first three peripheral stores in excel and save it",
+  "index": 6,
+  "pos": 6,
+  "x": 0.1941,
+  "y": 0.5981,
+  "image": "a618a7d8-35b5-4014-b425-9ee0a548a0ce.png",
+  "prev_image": "4d279190-54bb-4d14-8923-6f0242b4101f.png",
+  "code": "pyautogui.click(x=0.1941, y=0.5981)",
+  "action_desc": "Click on the \"Taylor Swift: Home\" link to navigate to Taylor Swift's official website."
+ },
+ {
+  "step_uid": "20241218140620_1f7578cf-8867-431d-8dde-6abd319c0c82#13",
+  "task_id": "20241218140620_1f7578cf-8867-431d-8dde-6abd319c0c82",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Chrome Settings, Click on Appearance, Click on Theme, select light, select the purple appearance, Click on Customize your toolbar, turn on the home button, turn off the history and Create QR Code buttons, turn off Developer Tools, open New Incognito Window, set mode to device.",
+  "index": 13,
+  "pos": 13,
+  "x": 0.5119,
+  "y": 0.4127,
+  "image": "9c9fd8c6-9ffb-42b0-af33-45d8c6875e2c.png",
+  "prev_image": "4ceacd6c-eba7-4833-80e9-a288120d5a76.png",
+  "code": "pyautogui.click(x=0.5119, y=0.4127)",
+  "action_desc": "Click on the \"Device\" option in the Mode dropdown menu to switch the Chrome theme from Light to Device mode."
+ },
+ {
+  "step_uid": "20241128170628_20d6943b-f93e-4248-95ed-251c4e2d7297#1",
+  "task_id": "20241128170628_20d6943b-f93e-4248-95ed-251c4e2d7297",
+  "system": "Darwin",
+  "apps": [
+   "docker desktop"
+  ],
+  "websites": [],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In docker desktop, find the oldest build log, and preview it.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.676,
+  "y": 0.928,
+  "image": "329d0c92-4a2c-43f6-a4db-71c4a12073ba.png",
+  "prev_image": "840e4c45-c8a8-42b1-a0b1-d81c741fddc4.png",
+  "code": "pyautogui.click(x=0.676, y=0.928)",
+  "action_desc": "Click on the page indicator showing \"21-26 of 26\" to navigate to or select the last page of build logs, which contains the oldest build log entry."
+ },
+ {
+  "step_uid": "20241127162252_331bbfe6-759b-479d-aab5-00d9ac3e151f#6",
+  "task_id": "20241127162252_331bbfe6-759b-479d-aab5-00d9ac3e151f",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "baidu"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Click on 百度新闻, click on the news \"芬兰和德国之间-海底电缆出现故障，目前原因位置\", like and comment on the news, like and comment on  兰乃心的 comment",
+  "index": 6,
+  "pos": 6,
+  "x": 0.263,
+  "y": 0.5111,
+  "image": "b27f3e0e-14eb-41b9-b855-5870c3e7c473.png",
+  "prev_image": "9b4bd94d-4049-484c-9097-28d250a14ecf.png",
+  "code": "pyautogui.click(x=0.263, y=0.5111)",
+  "action_desc": "Click on the comment input field next to the user avatar to begin typing a comment on the news article."
+ },
+ {
+  "step_uid": "20241028162051_d327d5b1-b807-4b0e-8445-e446488b241a#13",
+  "task_id": "20241028162051_d327d5b1-b807-4b0e-8445-e446488b241a",
+  "system": "Darwin",
+  "apps": [
+   "google chrome",
+   "notion"
+  ],
+  "websites": [
+   "emoji.gg"
+  ],
+  "screen": [
+   1440,
+   932
+  ],
+  "instruction": "[notion]using emoji.gg to search an emoji for halloween, download the emoji, open setting in notion, click on emoji to upload the emoji in notion, then back to the pages, try to add the emoji in pages",
+  "index": 13,
+  "pos": 13,
+  "x": 0.7491,
+  "y": 0.7283,
+  "image": "3702d52d-c8ca-4c60-9a8a-8c928cf3edc0.png",
+  "prev_image": "ff148779-2080-431c-a3e9-874e6633c34e.png",
+  "code": "pyautogui.click(x=0.7491, y=0.7283)",
+  "action_desc": "Click the green \"Open\" button in the bottom right corner of the file dialog to confirm the selection of the GhostFaceMurder.gif file and proceed with uploading it to Notion."
+ },
+ {
+  "step_uid": "20241009150155_660faadf-6484-42d1-a918-6a27016acc7e#7",
+  "task_id": "20241009150155_660faadf-6484-42d1-a918-6a27016acc7e",
+  "system": "Windows",
+  "apps": [
+   "watt toolkit",
+   "steam"
+  ],
+  "websites": [],
+  "screen": [
+   1600,
+   1000
+  ],
+  "instruction": "Open Watt Toolkit to accelerate Steam, then open the Steam Store and search for the game: \"unrailed\". Add the game to my cart.",
+  "index": 7,
+  "pos": 7,
+  "x": 0.0206,
+  "y": 0.094,
+  "image": "9d1b9e88-32e6-456a-8e10-1f83fc146f89.png",
+  "prev_image": "6c12c72d-50c7-4713-a0f9-4f5115e7f653.png",
+  "code": "pyautogui.click(x=0.0206, y=0.094)",
+  "action_desc": "Click the back button (left arrow) in the top-left corner of the Steam browser interface to return to the previous page."
+ },
+ {
+  "step_uid": "20241217170044_1b69589e-638e-4eb1-8def-ec49a6facf8f#12",
+  "task_id": "20241217170044_1b69589e-638e-4eb1-8def-ec49a6facf8f",
+  "system": "Windows",
+  "apps": [
+   "visual studio code"
+  ],
+  "websites": [],
+  "screen": [
+   2160,
+   1440
+  ],
+  "instruction": "In VS Code, open the folder D:\\HIT\\ML\\2-VAE, navigate to the configuration settings in VS Code and set up a rule that automatically hides '__pycache__' folders from the explorer view when you open projects involving Python files",
+  "index": 12,
+  "pos": 12,
+  "x": 0.8977,
+  "y": 0.484,
+  "image": "5de9597a-8f18-4d63-b84c-9ed91333bd89.png",
+  "prev_image": "d4a84d55-7317-40c5-b0c9-7d62f888218a.png",
+  "code": "pyautogui.click(x=0.8977, y=0.484)",
+  "action_desc": "Click the \"OK\" button to confirm adding the \"**/__pycache__\" exclusion pattern to the Files: Exclude settings."
+ },
+ {
+  "step_uid": "20241015093558_85de0b29-154c-4636-9902-95e91c0e2ece#3",
+  "task_id": "20241015093558_85de0b29-154c-4636-9902-95e91c0e2ece",
+  "system": "Darwin",
+  "apps": [
+   "safari"
+  ],
+  "websites": [
+   "google",
+   "github",
+   "google translate"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Google GitHub, open the official GitHub page, navigate to Software Development under the Resources menu, click on the article 'What is Open Source Software (OSS)?', copy the first paragraph, translate it into Chinese using Google Translate, and copy the translation.",
+  "index": 3,
+  "pos": 3,
+  "x": 0.2761,
+  "y": 0.3618,
+  "image": "0f7662df-7b7f-4b4e-9036-9ea7bbebd1fc.png",
+  "prev_image": "06ca367a-68f9-4eb0-8881-8403ea61a152.png",
+  "code": "pyautogui.click(x=0.2761, y=0.3618)",
+  "action_desc": "Click on the main GitHub search result titled \"GitHub: Let's build from here · GitHub\" to navigate to the official GitHub website."
+ },
+ {
+  "step_uid": "20241221142333_74938879-a8b4-417f-a57f-bdc8b5b9c9d1#15",
+  "task_id": "20241221142333_74938879-a8b4-417f-a57f-bdc8b5b9c9d1",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "500px"
+  ],
+  "screen": [
+   2160,
+   1440
+  ],
+  "instruction": "On 500px.com, create a new gallery named Animals, enter the description, make the gallery private, add the 4th photo featuring a whale-shaped fountain in the profile to it",
+  "index": 15,
+  "pos": 15,
+  "x": 0.785,
+  "y": 0.875,
+  "image": "892ad838-e030-4799-9e43-be4225d4b209.png",
+  "prev_image": "9680c9cb-1c0a-454a-9b12-b9f382eb250f.png",
+  "code": "pyautogui.click(x=0.785, y=0.875)",
+  "action_desc": "Click the \"Add 1 photo to Gallery\" button to confirm adding the whale fountain photo to the Animals gallery."
+ },
+ {
+  "step_uid": "20241225224949_2e9072f8-c3ee-470f-9867-51ae3de74f20#16",
+  "task_id": "20241225224949_2e9072f8-c3ee-470f-9867-51ae3de74f20",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google",
+   "airbnb"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Enter Airbnb through Google. Select Casas particles on the homepage, open Havana, Cuba. View the image, browse the reviews in the order of the lowest rating, then browse the details, copy the link to share, and make the payment and reservation.",
+  "index": 16,
+  "pos": 16,
+  "x": 0.175,
+  "y": 0.65,
+  "image": "cddec7b0-8bfa-4f00-9332-fc9bdf13a51e.png",
+  "prev_image": "941767a1-964d-43cb-a77f-bf896a5907e1.png",
+  "code": "pyautogui.click(x=0.175, y=0.65)",
+  "action_desc": "Click on the \"Show more\" link to expand and view the complete property description."
+ },
+ {
+  "step_uid": "20241029194628_5540afc9-51ef-4cf9-b579-c50ee430c8c1#5",
+  "task_id": "20241029194628_5540afc9-51ef-4cf9-b579-c50ee430c8c1",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "google sheets"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Add sales number with autofill in column A in Google Sheets, randomize the range from cell A3 to A13, change column format to number, decrease decimal places by 2, add a Note column in C1, add notes in C2 and C13, and auto adjust the column width.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.4699,
+  "y": 0.8225,
+  "image": "2005602b-c208-4114-97d1-8f0cb70665b6.png",
+  "prev_image": "ba0653e5-edab-40f1-885c-314c27dfbeaf.png",
+  "code": "pyautogui.click(x=0.4699, y=0.8225)",
+  "action_desc": "Click on the \"Randomize range\" option in the context menu to shuffle the values in the selected range of cells."
+ },
+ {
+  "step_uid": "20241126164111_8f3caf9e-cd5d-4458-86e7-184d61b6efdf#26",
+  "task_id": "20241126164111_8f3caf9e-cd5d-4458-86e7-184d61b6efdf",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "yahoo mail"
+  ],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Open Calendar in full view from Yahoo Mail, create new recurring event 'Agent Net', set event location as Online, set the event to start at 9am, end at 5pm starting Nov 27, set the event to repeat from Monday to Friday until Jan 15, 2015. Appoint Yup C to the event, close reminder on the event, save the event.",
+  "index": 26,
+  "pos": 26,
+  "x": 0.6234,
+  "y": 0.6338,
+  "image": "808cba4d-a31e-412c-bfa8-c826e6cb70d6.png",
+  "prev_image": "fdbc639e-5de0-4a83-b1a8-15a16f9a2599.png",
+  "code": "pyautogui.click(x=0.6234, y=0.6338)",
+  "action_desc": "Click the X button next to the \"Related contacts:\" field to close the contacts dropdown."
+ },
+ {
+  "step_uid": "20241021121503_845cc77f-0ace-478a-be91-09e4c77cdc51#7",
+  "task_id": "20241021121503_845cc77f-0ace-478a-be91-09e4c77cdc51",
+  "system": "Darwin",
+  "apps": [
+   "microsoft stream",
+   "google chrome"
+  ],
+  "websites": [],
+  "screen": [
+   1470,
+   956
+  ],
+  "instruction": "Add a new comment named \"Great job!\" in the only project in my MS Stream",
+  "index": 7,
+  "pos": 7,
+  "x": 0.8935,
+  "y": 0.368,
+  "image": "3f4ad938-b9ab-4c19-a3f0-cdc885e0ec57.png",
+  "prev_image": "95813c03-7b57-4010-9543-cbc1a34ae0d1.png",
+  "code": "pyautogui.click(x=0.8935, y=0.368)",
+  "action_desc": "Click on the three dots menu button next to the posted \"Great Job!\" comment to access comment options."
+ },
+ {
+  "step_uid": "20241205183017_831b2443-1dc0-47f1-a6a7-54ee783a6134#1",
+  "task_id": "20241205183017_831b2443-1dc0-47f1-a6a7-54ee783a6134",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "budget"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "On the Budget website homepage, open Business Rentals. In the Register Today section, set the First Name to \"wen\" and the Job Title (optional) to \"work.\" Add the email \"clannad293660@gmail.com\" in the field below, then select Continue.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.6719,
+  "y": 0.6481,
+  "image": "2359538e-6f70-4505-bb9e-cea7bc6f77ae.png",
+  "prev_image": "956a118a-a04a-4c31-a213-d8df7b65de76.png",
+  "code": "pyautogui.click(x=0.6719, y=0.6481)",
+  "action_desc": "Click in the First Name field to begin entering the name \"wen\"."
+ },
+ {
+  "step_uid": "20241209185057_04aabcd4-c3e3-4da9-a4ea-6a2959fbaf4e#15",
+  "task_id": "20241209185057_04aabcd4-c3e3-4da9-a4ea-6a2959fbaf4e",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "shopee"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In Shopee, click on Singapore, click on Jewellery&Accessories, scroll down to select the link to enter the product page, choose 4 # Black, quantity 2, scroll down to view comments, videos, and pictures in the comment section, return to the top, click on Add to Cart, purchase directly, and click Check Out.",
+  "index": 15,
+  "pos": 15,
+  "x": 0.744,
+  "y": 0.931,
+  "image": "3c41c7c9-c67a-4bd3-81c7-762899c4296d.png",
+  "prev_image": "4ad0ab51-02c8-4570-b9f9-ffd9982aaf6a.png",
+  "code": "pyautogui.click(x=0.744, y=0.931)",
+  "action_desc": "Click the \"Check Out\" button at the bottom right of the cart page to proceed with the purchase."
+ },
+ {
+  "step_uid": "20241031031044_88bf1bf0-1bcc-4a07-aaca-a1b4b29fc3fa#1",
+  "task_id": "20241031031044_88bf1bf0-1bcc-4a07-aaca-a1b4b29fc3fa",
+  "system": "Windows",
+  "apps": [
+   "microsoft word"
+  ],
+  "websites": [
+   "google sheets"
+  ],
+  "screen": [
+   1366,
+   768
+  ],
+  "instruction": "Insert a hyperlink",
+  "index": 1,
+  "pos": 1,
+  "x": 0.3741,
+  "y": 0.9102,
+  "image": "94daa838-5d45-4846-969a-0064cd612491.png",
+  "prev_image": "3c4e8f34-b67d-4c40-a8c3-95aedd8a3fc2.png",
+  "code": "pyautogui.click(x=0.3741, y=0.9102)",
+  "action_desc": "Click on the MS Word icon in the taskbar at the bottom of the screen to open or activate Microsoft Word."
+ },
+ {
+  "step_uid": "20241129154028_5bc4ba83-b9ea-44c0-9977-5c6e6b59e859#13",
+  "task_id": "20241129154028_5bc4ba83-b9ea-44c0-9977-5c6e6b59e859",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "gitlab"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Gitlab, click on Environments, View documentation, select the three items, translate them into Chinese, select Add Project, search for project, and add the first project. Enter Operations, select Add Project, search for project, and add the first project.",
+  "index": 13,
+  "pos": 13,
+  "x": 0.0631,
+  "y": 0.5892,
+  "image": "cb8c67d3-2349-498c-93ac-cd814d17a1db.png",
+  "prev_image": "1bbddb89-17cb-4aa9-be48-6d9e05dcd428.png",
+  "code": "pyautogui.click(x=0.0631, y=0.5892)",
+  "action_desc": "Click on the \"Operations\" menu item in the left sidebar of the GitLab interface to navigate to the Operations section."
+ },
+ {
+  "step_uid": "20241031221122_64d18bed-f642-4485-92b6-7e0acb298a8f#8",
+  "task_id": "20241031221122_64d18bed-f642-4485-92b6-7e0acb298a8f",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "canva"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Visit Canva web then pick a project, add a line then bend it to form a U letter.",
+  "index": 8,
+  "pos": 8,
+  "x": 0.6109,
+  "y": 0.1981,
+  "image": "835f5025-d819-4594-a4a5-661203fd1785.png",
+  "prev_image": "40cf922e-5786-4f30-b371-bf96fea9845b.png",
+  "code": "pyautogui.click(x=0.6109, y=0.1981)",
+  "action_desc": "Click on the pen/draw tool in the top toolbar to access the drawing functionality for creating or modifying shapes."
+ },
+ {
+  "step_uid": "20241024191428_1cff896a-9273-48db-a243-f7ec998f37f3#5",
+  "task_id": "20241024191428_1cff896a-9273-48db-a243-f7ec998f37f3",
+  "system": "Windows",
+  "apps": [
+   "microsoft outlook"
+  ],
+  "websites": [],
+  "screen": [
+   2560,
+   1600
+  ],
+  "instruction": "Group messages into conversations in Outlook, create subfolder 'Ads' in Inbox, move 3 conversations with Duolingo to subfolder 'Ads', check emails in subfolder 'Ads', search emails containing 'meeting', filter unread emails",
+  "index": 5,
+  "pos": 5,
+  "x": 0.1785,
+  "y": 0.2906,
+  "image": "cddb19db-ec95-479d-bf93-ee1526a8aa3c.png",
+  "prev_image": "fae02772-e806-449f-96a3-7e9db3b6d87f.png",
+  "code": "pyautogui.click(x=0.1785, y=0.2906)",
+  "action_desc": "Click on the \"Save\" button next to the text field to create the new subfolder."
+ },
+ {
+  "step_uid": "20241014005656_abc60a54-89a3-47c6-8310-409fdf50a6c1#2",
+  "task_id": "20241014005656_abc60a54-89a3-47c6-8310-409fdf50a6c1",
+  "system": "Windows",
+  "apps": [
+   "microsoft edge",
+   "vmware workstation"
+  ],
+  "websites": [
+   "shanghai jiao tong university",
+   "交大云盘"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Link to school VPN, log in to the school website, open the operating system course lab environment PDF, download the virtual machine disk, and open it in VMware.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.888,
+  "y": 0.35,
+  "image": "25d79f0b-b2ac-4788-b454-1972cd73b3e3.png",
+  "prev_image": "88a9b497-2e5f-4a01-91b8-c0e72424555c.png",
+  "code": "pyautogui.click(x=0.888, y=0.35)",
+  "action_desc": "Click on the \"大大学生VPN\" (University Student VPN) option at the top of the network menu to initiate a connection to the school VPN service."
+ },
+ {
+  "step_uid": "20241015032515_8b75d90f-3bc6-4101-9bc9-438c2b134d80#11",
+  "task_id": "20241015032515_8b75d90f-3bc6-4101-9bc9-438c2b134d80",
+  "system": "Windows",
+  "apps": [
+   "visual studio code"
+  ],
+  "websites": [
+   "github"
+  ],
+  "screen": [
+   1536,
+   864
+  ],
+  "instruction": "Creating a New Project on Visual Studio, Doing Some Changes, Adding Your Github Account, Choosing Git from Toolbar, Creating a Git Repository and Pushing",
+  "index": 11,
+  "pos": 11,
+  "x": 0.5931,
+  "y": 0.6123,
+  "image": "6c6408b4-f5fc-4682-b91b-765a47f8eae1.png",
+  "prev_image": "326ffcdd-2307-4409-bda0-f3e6f30d4dde.png",
+  "code": "pyautogui.click(x=0.5931, y=0.6123)",
+  "action_desc": "Click the \"Close\" button in the bottom right corner of the Personalization Account dialog."
+ },
+ {
+  "step_uid": "20241114150938_925e03a3-6341-41ce-8c5d-0176902a4be8#1",
+  "task_id": "20241114150938_925e03a3-6341-41ce-8c5d-0176902a4be8",
+  "system": "Windows",
+  "apps": [
+   "canva"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Create a Poster with Vertical Text for an Artistic Look in Canva",
+  "index": 1,
+  "pos": 1,
+  "x": 0.5302,
+  "y": 0.5306,
+  "image": "3cb4bc7a-1751-4e59-bc22-67b18a0d45a2.png",
+  "prev_image": "611e2d24-2865-4676-b4e3-019d473756ce.png",
+  "code": "pyautogui.click(x=0.5302, y=0.5306)",
+  "action_desc": "Click on the cursive \"simple text\" element in the canvas to select it for editing."
+ },
+ {
+  "step_uid": "20241206175726_efcd1ca3-a7b8-4a18-a1e2-8accaef61e2d#2",
+  "task_id": "20241206175726_efcd1ca3-a7b8-4a18-a1e2-8accaef61e2d",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "yahoo",
+   "substack"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Yahoo, click Creators in More, Click on Explore, Subscribe to this section, enter the email address ltw20010818@126.com, click Subscribe, return to the previous level, browse different creators, browse different popular reads, Click on My husband and I went to New Orleans in December. The cooler weather and holiday vibes made it unforgettable., Scroll down.",
+  "index": 2,
+  "pos": 2,
+  "x": 0.78,
+  "y": 0.479,
+  "image": "ebfb5cb9-2b7e-46de-8045-09c7110616dc.png",
+  "prev_image": "6b97c30d-223b-40e3-ac7a-d67aeec797c2.png",
+  "code": "pyautogui.click(x=0.780, y=0.479)",
+  "action_desc": "Click on the \"Creators\" option in the dropdown menu under the \"New on Yahoo\" section."
+ },
+ {
+  "step_uid": "20241118003338_3185c536-5338-4636-af53-d66079b66d10#16",
+  "task_id": "20241118003338_3185c536-5338-4636-af53-d66079b66d10",
+  "system": "Windows",
+  "apps": [
+   "adobe photoshop"
+  ],
+  "websites": [],
+  "screen": [
+   1280,
+   1024
+  ],
+  "instruction": "Apply Cinematic Color Grade using Color Lookup Adjustment Layer on Image Layer",
+  "index": 16,
+  "pos": 16,
+  "x": 0.3227,
+  "y": 0.3008,
+  "image": "83ebfe6a-0f5d-466c-a019-6919ebf8288a.png",
+  "prev_image": "8b589842-5133-4af1-8f9b-c935795584f8.png",
+  "code": "pyautogui.click(x=0.3227, y=0.3008)",
+  "action_desc": "Click on \"Curves...\" in the adjustment layer submenu to create a new Curves adjustment layer that will enhance the cinematic color grade."
+ },
+ {
+  "step_uid": "20241213074450_f720ba8b-84d8-4753-b10b-2287ce6f39a6#12",
+  "task_id": "20241213074450_f720ba8b-84d8-4753-b10b-2287ce6f39a6",
+  "system": "Windows",
+  "apps": [
+   "cent browser"
+  ],
+  "websites": [
+   "trip"
+  ],
+  "screen": [
+   2880,
+   1800
+  ],
+  "instruction": "Open Trip.com in the Cent browser, click on \"trains\", select Tianjin as the departure point, Shanghai as the destination, and choose the time. After December 19th, click on \"search\" and select \"Seat Type\" Soft sleeper， Select Tianjin and Tianjin South at the Departure Station, click select, then click book under Soft sleeper, and finally click book",
+  "index": 12,
+  "pos": 12,
+  "x": 0.1274,
+  "y": 0.7344,
+  "image": "091b2c36-2104-42bb-984f-a6e2bf4e41ee.png",
+  "prev_image": "ded74913-f6f2-4672-ae78-66a066564c96.png",
+  "code": "pyautogui.click(x=0.1274, y=0.7344)",
+  "action_desc": "Click on the \"Tianjin\" checkbox in the Departure Station section to include trains departing from Tianjin station in the search results."
+ },
+ {
+  "step_uid": "20241202192524_fc9b8292-2c22-4f89-86ff-a51f8e843c94#9",
+  "task_id": "20241202192524_fc9b8292-2c22-4f89-86ff-a51f8e843c94",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "baidu"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "In the Baidu web version, click Baidu, click More, click Aifanfan, click Video Introduction, click to turn off the sound, click More Media Controls, click Download, click Pause and Close, click View More, click All Products, Click to view Lead Manager + Agent",
+  "index": 9,
+  "pos": 9,
+  "x": 0.2099,
+  "y": 0.3926,
+  "image": "b5041e6b-dfaf-4fca-aa7c-2ed8715dac28.png",
+  "prev_image": "2db88ab2-fcb9-4dda-af2d-e5fa63f44b73.png",
+  "code": "pyautogui.click(x=0.2099, y=0.3926)",
+  "action_desc": "Click on the \"查看更多\" (View More) blue button on the left side of the screen."
+ },
+ {
+  "step_uid": "20241015162719_0f246734-1d38-4ff6-af2c-07ef335f0c2a#2",
+  "task_id": "20241015162719_0f246734-1d38-4ff6-af2c-07ef335f0c2a",
+  "system": "Windows",
+  "apps": [
+   "google chrome",
+   "steam"
+  ],
+  "websites": [
+   "google",
+   "steam"
+  ],
+  "screen": [
+   1920,
+   1200
+  ],
+  "instruction": "Open google chrome type steam to download and install",
+  "index": 2,
+  "pos": 2,
+  "x": 0.3906,
+  "y": 0.0458,
+  "image": "738a4c00-1099-49dd-9a3d-34529b479034.png",
+  "prev_image": "2c0136d8-2788-4ae5-a591-ed149a8aceea.png",
+  "code": "pyautogui.click(x=0.3906, y=0.0458)",
+  "action_desc": "Click on the bookmark star icon in the address bar to bookmark the current page."
+ },
+ {
+  "step_uid": "20241028230351_419cee31-bd0b-4c93-81da-c52db33d27e6#11",
+  "task_id": "20241028230351_419cee31-bd0b-4c93-81da-c52db33d27e6",
+  "system": "Darwin",
+  "apps": [],
+  "websites": [
+   "google calendar"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "In Google Calendar, click on the settings button. Click on Appearance, choose Device default, and change Information density to 'Compact', then click on Done. Then go into the Trash through the settings button, click on Empty trash. Enter into the work calendar and restore the first one.",
+  "index": 11,
+  "pos": 11,
+  "x": 0.0548,
+  "y": 0.3192,
+  "image": "a3b1d8d9-8c1a-4405-8fc1-e42832d784d5.png",
+  "prev_image": "6a03e919-a170-49b1-aec2-d331f1be115b.png",
+  "code": "pyautogui.click(x=0.0548, y=0.3192)",
+  "action_desc": "Click on the \"Work\" calendar option in the left panel of the Trash view."
+ },
+ {
+  "step_uid": "20241119102836_ac00edf9-0439-4d75-bc67-2a6d07cb20c3#5",
+  "task_id": "20241119102836_ac00edf9-0439-4d75-bc67-2a6d07cb20c3",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "quora"
+  ],
+  "screen": [
+   1710,
+   1107
+  ],
+  "instruction": "In Quora, select edit views of my space, change the color to blue, upload the cat.jpeg picture on your desktop as the icon, change the cover photo to the cat.jpeg picture, select add first piece of content, view suggestions, and click add topic.",
+  "index": 5,
+  "pos": 5,
+  "x": 0.3492,
+  "y": 0.5655,
+  "image": "00af5894-00e9-4704-8823-255c985db89b.png",
+  "prev_image": "0118c4e8-942f-4c89-a2ee-7fa9b7510eb5.png",
+  "code": "pyautogui.click(x=0.3492, y=0.5655)",
+  "action_desc": "Click on the blue edit/pencil button in the top-right corner of the current icon to begin uploading a new icon image."
+ },
+ {
+  "step_uid": "20241219162740_85e07afa-0012-49c0-86c0-6cac3a2959cc#6",
+  "task_id": "20241219162740_85e07afa-0012-49c0-86c0-6cac3a2959cc",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "skyscanner"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Search Skyscanner for filtered flight times from Amritsar (ATO) to Chicago (Any) from November 26, 2024 to December 24, 2024, business class, 2 adults, add nearby airports",
+  "index": 6,
+  "pos": 6,
+  "x": 0.5911,
+  "y": 0.2185,
+  "image": "14634d32-9c96-4bcd-a67d-ffb0ac078186.png",
+  "prev_image": "26ebb068-c0a6-43f3-9ef5-ac347bda350a.png",
+  "code": "pyautogui.click(x=0.5911, y=0.2185)",
+  "action_desc": "Click on the \"Return: Add date\" field to begin selecting a return date for the flight."
+ },
+ {
+  "step_uid": "20241026190431_4c2ed4b2-fb49-49e1-a729-add4a532c206#10",
+  "task_id": "20241026190431_4c2ed4b2-fb49-49e1-a729-add4a532c206",
+  "system": "Darwin",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "google",
+   "gmail",
+   "ircc"
+  ],
+  "screen": [
+   1512,
+   982
+  ],
+  "instruction": "Login in to the Canada IRCC portal new version system to check my recent visa application state. During the login, use my gmail to obtain and input the verification code.",
+  "index": 10,
+  "pos": 10,
+  "x": 0.8114,
+  "y": 0.0575,
+  "image": "cfef1d03-4b50-43e6-8ed0-768948b858ae.png",
+  "prev_image": "2e16f344-13f3-4aea-9944-56eeb46eabeb.png",
+  "code": "pyautogui.click(x=0.8114, y=0.0575)",
+  "action_desc": "Click on the browser tab with the Canadian maple leaf icon to switch back to the IRCC Portal page."
+ },
+ {
+  "step_uid": "20241130235232_4568d474-598d-4963-9ffe-009c3792da96#14",
+  "task_id": "20241130235232_4568d474-598d-4963-9ffe-009c3792da96",
+  "system": "Windows",
+  "apps": [
+   "google chrome"
+  ],
+  "websites": [
+   "amazon"
+  ],
+  "screen": [
+   2560,
+   1440
+  ],
+  "instruction": "Search for Amazon on Google Chrome, click on Customer Service, click on Payment, Charges or Gift Cards, click on Update Payment Methods, click on Updating Shipping Addresses, click on Update Order, return to the Customer Service interface, click on Kindle, Fire or Alexa device, fire tablet, Wi Fi connectivity, click I need more help.",
+  "index": 14,
+  "pos": 14,
+  "x": 0.4906,
+  "y": 0.6069,
+  "image": "670d7b94-4613-4511-8db3-1e936eeb432e.png",
+  "prev_image": "e0bf67cd-fb69-4a08-8a44-6a788a8c427c.png",
+  "code": "pyautogui.click(x=0.4906, y=0.6069)",
+  "action_desc": "Click on the \"I need more help\" button at the bottom of the Fire Tablet Wi-Fi connectivity troubleshooting section."
+ },
+ {
+  "step_uid": "20241025134614_66178493-ed88-44d6-9907-63c12b078ec5#17",
+  "task_id": "20241025134614_66178493-ed88-44d6-9907-63c12b078ec5",
+  "system": "Windows",
+  "apps": [
+   "rstudio"
+  ],
+  "websites": [],
+  "screen": [
+   2160,
+   1440
+  ],
+  "instruction": "In R studio environment, load the R packages: datasets and tidyverse, and then import the dataset of \"metcars\", finally add a new column that equal to row name of data, and the new column's name is Car_type.",
+  "index": 17,
+  "pos": 17,
+  "x": 0.4995,
+  "y": 0.1215,
+  "image": "068321e4-47af-4f18-b0ce-3fe357ba679f.png",
+  "prev_image": "d9cbfc53-4a63-47b6-9e6e-f7401b1bff75.png",
+  "code": "pyautogui.click(x=0.4995, y=0.1215)",
+  "action_desc": "Click on the Car_type column header in the data viewer to sort the data by car type."
+ },
+ {
+  "step_uid": "20241031224949_7ca4edd7-cdf9-4cbe-b940-33bc850e440f#4",
+  "task_id": "20241031224949_7ca4edd7-cdf9-4cbe-b940-33bc850e440f",
+  "system": "Windows",
+  "apps": [],
+  "websites": [
+   "baidu",
+   "qianqian music"
+  ],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Search for popular songs and music on Baidu Music.",
+  "index": 4,
+  "pos": 4,
+  "x": 0.6677,
+  "y": 0.1796,
+  "image": "bc318963-e6f7-40c1-9096-9b2d582fc6fe.png",
+  "prev_image": "7d9f331f-02c4-4187-a6ee-be6e6f98acb0.png",
+  "code": "pyautogui.click(x=0.6677, y=0.1796)",
+  "action_desc": "Click on the search field containing \"mandopp hits\" in the top navigation bar to potentially refine the search query."
+ },
+ {
+  "step_uid": "20241220144422_451bf16c-3ece-4371-aa92-2239a699e293#1",
+  "task_id": "20241220144422_451bf16c-3ece-4371-aa92-2239a699e293",
+  "system": "Windows",
+  "apps": [
+   "visual studio code"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "While working on your project in VS Code, navigate to the settings and check for the 'Python' extension under 'Recommended Extensions'. Click on 'Install' to integrate Python support seamlessly.",
+  "index": 1,
+  "pos": 1,
+  "x": 0.0109,
+  "y": 0.9083,
+  "image": "959f2778-0502-4bb0-8f81-fa73f55e4995.png",
+  "prev_image": "43133668-7f70-4ed3-981a-1954b0423898.png",
+  "code": "pyautogui.click(x=0.0109, y=0.9083)",
+  "action_desc": "Click on the settings/gear icon located in the bottom left corner of the VS Code window."
+ },
+ {
+  "step_uid": "20241112164312_3f6de75a-cc21-45ce-90f1-a0cb6a2f6b96#10",
+  "task_id": "20241112164312_3f6de75a-cc21-45ce-90f1-a0cb6a2f6b96",
+  "system": "Windows",
+  "apps": [
+   "windows settings"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Set default applications for email, music player, and photo viewer based on personal preferences in the Windows system",
+  "index": 10,
+  "pos": 10,
+  "x": 0.1938,
+  "y": 0.5167,
+  "image": "cb64c156-62ea-4d35-866e-a690202f8504.png",
+  "prev_image": "ce4adf5f-4093-44eb-a5aa-5d06ecde742c.png",
+  "code": "pyautogui.click(x=0.1938, y=0.5167)",
+  "action_desc": "Click on the Paint icon under the Photo viewer category to open the dropdown menu for selecting a different default photo viewer application."
+ },
+ {
+  "step_uid": "20241009011628_d4671d6a-1cfa-482d-aeee-c0c4fb3dd2d3#9",
+  "task_id": "20241009011628_d4671d6a-1cfa-482d-aeee-c0c4fb3dd2d3",
+  "system": "Darwin",
+  "apps": [
+   "safari"
+  ],
+  "websites": [
+   "google",
+   "youtube",
+   "instagram"
+  ],
+  "screen": [
+   1440,
+   900
+  ],
+  "instruction": "Go to Seventeen's official store website, check the albums they are selling, subscribe to their youtube channel, follow them on instagram, watch their stories then check and like their latest post",
+  "index": 9,
+  "pos": 9,
+  "x": 0.2705,
+  "y": 0.5265,
+  "image": "7f16b8f4-89f3-441c-8617-3b0b32e34863.png",
+  "prev_image": "ea2efa20-4e87-4530-8b7e-7163aae54ca6.png",
+  "code": "pyautogui.click(x=0.2705, y=0.5265)",
+  "action_desc": "Click on the Instagram icon in the social media links section at the bottom left of the page to access SEVENTEEN's Instagram profile."
+ },
+ {
+  "step_uid": "20241204180615_5079148b-a301-46dc-a0f5-351e7a41d638#1",
+  "task_id": "20241204180615_5079148b-a301-46dc-a0f5-351e7a41d638",
+  "system": "Windows",
+  "apps": [
+   "windows settings"
+  ],
+  "websites": [],
+  "screen": [
+   1920,
+   1080
+  ],
+  "instruction": "Open advanced slideshow settings, turn off local photos, only use images that are most suitable for my screen, display a lock screen when inactive, choose not to turn off the screen when slideshow playback returns, add quick apps, select Dev Home to add, turn on background image when logging in, set screen timeout to 20 minutes, turn off after 30 minutes of sleep and return",
+  "index": 1,
+  "pos": 1,
+  "x": 0.0276,
+  "y": 0.1509,
+  "image": "f1eb7228-7244-4fab-b2b2-b627074c78b9.png",
+  "prev_image": "b674f6f2-62e6-404c-b0f4-26af82993673.png",
+  "code": "pyautogui.click(x=0.0276, y=0.1509)",
+  "action_desc": "Click on the toggle switch for \"Include Camera Roll folders from this PC and OneDrive\" to turn it off."
+ },
+ {
+  "step_uid": "20241216184647_cf61cee9-58e6-444f-9d2e-4ba7a03d0bd8#10",
+  "task_id": "20241216184647_cf61cee9-58e6-444f-9d2e-4ba7a03d0bd8",
+  "system": "Windows",
+  "apps": [
+   "intellij idea"
+  ],
+  "websites": [],
+  "screen": [
+   2880,
+   1800
+  ],
+  "instruction": "Open IDEA and enter project demo. Select plug-in under Settings. Search for String Manipulation in the Marketplace and install it. After the installation is complete, press ctrl+shift+A to search Reverse. Click Reverse direction of for loop, uncheck JavaScript, and apply",
+  "index": 10,
+  "pos": 10,
+  "x": 0.679,
+  "y": 0.771,
+  "image": "18c50910-bef0-4862-8421-7e8703f69eb4.png",
+  "prev_image": "5e6eeb28-2787-497c-9542-6b179ebf3450.png",
+  "code": "pyautogui.click(x=0.679, y=0.771)",
+  "action_desc": "Click the \"OK\" button to close the Settings dialog and return to the main IntelliJ IDEA interface."
+ },
+ {
+  "step_uid": "20241216171003_0c67d0e0-46ff-43e5-a80f-6aee8e90bd82#5",
+  "task_id": "20241216171003_0c67d0e0-46ff-43e5-a80f-6aee8e90bd82",
+  "system": "Windows",
+  "apps": [
+   "cent browser"
+  ],
+  "websites": [
+   "airbnb"
+  ],
+  "screen": [
+   2880,
+   1800
+  ],
+  "instruction": "Open Airbnb in the Cent browser, click on the Main navigation menu, select Help Center, scroll down to careers and Explore open roles, select Ambassadeur du support CS Labs to view, and then click Apply Now and Soumettre ma candy",
+  "index": 5,
+  "pos": 5,
+  "x": 0.663,
+  "y": 0.654,
+  "image": "f17b44bd-ac8c-4047-a065-1e3c3a9ea088.png",
+  "prev_image": "daf29390-5b37-4615-b951-e53f3326a602.png",
+  "code": "pyautogui.click(x=0.663, y=0.654)",
+  "action_desc": "Click on the \"Careers\" link in the Airbnb footer section"
+ }
+]

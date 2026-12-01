@@ -8,6 +8,13 @@
    "sample": "orig"
   },
   {
+   "label": "OPeRA, geometry (control)",
+   "estimate": 0.03900464189214726,
+   "ci_low": -0.016038623282668137,
+   "ci_high": 0.08770666864154444,
+   "sample": "orig"
+  },
+  {
    "label": "WebLINX, appearance",
    "estimate": 0.026926893042851955,
    "ci_low": 0.009182683542132794,
@@ -34,13 +41,6 @@
    "ci_low": 0.008354059293984703,
    "ci_high": 0.034504206325468786,
    "sample": "rep"
-  },
-  {
-   "label": "OPeRA, geometry (control)",
-   "estimate": 0.03900464189214726,
-   "ci_low": -0.016038623282668137,
-   "ci_high": 0.08770666864154444,
-   "sample": "orig"
   },
   {
    "label": "WebLINX, geometry (control)",
@@ -100,6 +100,13 @@
    "estimate": 0.0052290717538395586,
    "ci_low": -0.06540577496749857,
    "ci_high": 0.06388999236058054,
+   "sample": "orig"
+  },
+  {
+   "label": "difference (click-time minus pre-action)",
+   "estimate": 0.10894174195257787,
+   "ci_low": 0.04300877961564612,
+   "ci_high": 0.1797788772706052,
    "sample": "orig"
   }
  ]
