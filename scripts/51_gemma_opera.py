@@ -18,11 +18,13 @@ import torch
 from PIL import Image
 
 sys.path.insert(0, "src")
+from sightrec.models import REVISIONS
 from sightrec.paths import PROCESSED, RESULTS, ROOT
 from sightrec.screen import resize_max_width
 from sightrec.task import visible_candidates
 
-MODEL, REV = "google/gemma-3-12b-it", "96b6f1eccf38110c56df3a15bffe176da04bfd80"
+MODEL = "google/gemma-3-12b-it"
+REV = REVISIONS[MODEL]
 
 
 def load_module(name, path):

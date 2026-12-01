@@ -1,8 +1,12 @@
 """Synthetic-cursor test: does a GUI model trained on cursor-leaking frames follow a cursor drawn on a clean frame?
 
-AgentNet Ubuntu action frames (no cursor rendered) x conditions {clean, cursor_gt, cursor_far}; same instruction
-(step low-level instruction). Models: OpenCUA-7B (trained on AgentNet) and Qwen2.5-VL-7B-Instruct (its base, not
-trained on AgentNet), same prompt, greedy. Output pyautogui.click(x, y) on the smart-resized image -> original pixels.
+AgentNet Ubuntu action frames (no cursor rendered; data/raw/agentnet/sample_click_steps.json and images/ from
+scripts/34_agentnet_sample_and_crop.py) x conditions {clean, cursor_gt, cursor_far}; same instruction in all three
+(--instr step: the step's low-level instruction; --instr task: the task description).
+cursor_far: the distractor is the click point of another sampled step (any of the 119 Ubuntu steps, which can include
+the other sampled step of the same task) at least 250 px from the target.
+Models: OpenCUA-7B (trained on AgentNet) and Qwen2.5-VL-7B-Instruct (its base, not trained on AgentNet), same
+prompt, greedy. Output pyautogui.click(x, y) on the smart-resized image -> original pixels.
 """
 import argparse
 import json
@@ -16,9 +20,10 @@ import torch
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, "src")
+from sightrec.models import REVISIONS
 from sightrec.paths import RESULTS
 
-MODELS = {"opencua7b": ("xlangai/OpenCUA-7B", "a2efb7d2b104d477a4a2666a357e79550a28aafc"), "qwen25vl7b": ("Qwen/Qwen2.5-VL-7B-Instruct", "cc594898137f460bfe9f0759e9844b3ce807cfb5")}
+MODELS = {k: (m, REVISIONS[m]) for k, m in [("opencua7b", "xlangai/OpenCUA-7B"), ("qwen25vl7b", "Qwen/Qwen2.5-VL-7B-Instruct")]}
 SYSTEM = ("You are a GUI agent. You are given a task and a screenshot of the screen. "
           "You need to perform a series of pyautogui actions to complete the task.")
 SUFFIX = "\nRespond with a single pyautogui.click(x=..., y=...) call."
@@ -28,7 +33,7 @@ IMG = Path("data/raw/agentnet/images")
 
 def draw_cursor(img, x, y):
     im = img.copy()
-    s = im.size[1] / 1080 * 1.25  # ~22 px tall at 1080p
+    s = im.size[1] / 1080 * 1.25  # arrow polygon 20 units tall -> 25 px at 1080p (plus the white outline)
     pts = [(x + px * s, y + py * s) for px, py in ARROW]
     d = ImageDraw.Draw(im)
     d.polygon(pts, fill=(0, 0, 0), outline=(255, 255, 255), width=max(1, round(1.5 * s)))
@@ -102,7 +107,7 @@ def main():
     ap.add_argument("--model", required=True, choices=list(MODELS))
     ap.add_argument("--n", type=int, default=60)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--instr", default="step", choices=["step", "task"], help="step: low-level action_desc (E1); task: task-level instruction (E1b)")
+    ap.add_argument("--instr", default="step", choices=["step", "task"], help="step: the step's low-level instruction (pre-registered pilot); task: the task-level instruction")
     args = ap.parse_args()
     run = load(args.model)
     out_path = RESULTS / args.out

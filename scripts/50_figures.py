@@ -1,8 +1,12 @@
-"""Paper figures (paper/figures/): fig1 examples, fig2 audit design, fig3 paired differences.
+"""Paper figures (written to figures/): fig1 examples, fig2 audit design, fig3 paired differences.
 
 Colors: reference categorical slots 1-2 (#2a78d6 blue, #eb6834 orange), validated with the dataviz palette validator
 (light surface: CVD dE 24.7, normal-vision dE 33.6). Identity is also carried by marker shape and a legend.
-Example crops: OPeRA (CC BY 4.0) and AgentNet (MIT); no WebLINX screenshots (CC BY-NC-SA, see VERIFY_NOTES 2d).
+Example crops: OPeRA (CC BY 4.0) and AgentNet (MIT); no WebLINX screenshots (CC BY-NC-SA 4.0).
+Figure 1 needs data/processed/ (OPeRA pipeline) and the AgentNet crops (scripts/34_agentnet_sample_and_crop.py).
+Figure 3 reads its values from results/ (leak_probe_*.json, e2_*_metrics.json, e1b_e2b_metrics.json and, for panel c,
+the per-decision results vlm_per_sample_holdout_users[_prehover].csv) and writes them to results/fig3_values.json.
+Usage: python scripts/50_figures.py [fig1] [fig2] [fig3]   (default: all three)
 """
 import json
 import sys
@@ -15,8 +19,9 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from PIL import Image
 
 sys.path.insert(0, "src")
+from sightrec.paths import RESULTS, ROOT  # noqa: E402
 
-OUT = "paper/figures"
+OUT = ROOT / "figures"
 BLUE, ORANGE = "#2a78d6", "#eb6834"
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#d9d8d4"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.edgecolor": INK2, "axes.labelcolor": INK,
@@ -24,6 +29,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.edgecol
 
 
 def save(fig, name):
+    OUT.mkdir(parents=True, exist_ok=True)
     for ext in ["pdf", "png"]:
         fig.savefig(f"{OUT}/{name}.{ext}", dpi=300 if ext == "png" else None, bbox_inches="tight")
     plt.close(fig)
@@ -98,16 +104,42 @@ def fig2():
 
 
 # ---------------- Figure 3: paired differences ----------------
+def fig3_values():
+    """(label, estimate, lo, hi, sample) per panel; sample: "orig" (pre-registered/initial) or "rep" (replication)."""
+    import pandas as pd
+
+    from sightrec.task import user_bootstrap
+
+    load = lambda f: json.load(open(RESULTS / f))
+    op = load("leak_probe_opera.json")["paired_diff_clicktime_minus_prehover"]
+    wl = {"orig": load("leak_probe_weblinx.json")["all_candidates"]["paired_diff_action_minus_control"],
+          "rep": load("leak_probe_weblinx_ext.json")["all_candidates"]["paired_diff_action_minus_control"]}
+    row = lambda lab, v, smp, k="d_MRR": (lab, v[k], v[k + "_CI95"][0], v[k + "_CI95"][1], smp)
+    A = [row("OPeRA, appearance", op["appearance"], "orig")]
+    for fam, lab in [("appearance", "WebLINX, appearance"), ("app+ring", "WebLINX, appearance + ring")]:
+        A += [row(lab, wl["orig"][fam], "orig"), row(lab, wl["rep"][fam], "rep")]
+    A += [row("OPeRA, geometry (control)", op["geometry"], "orig"),
+          row("WebLINX, geometry (control)", wl["orig"]["geometry"], "orig"), row("WebLINX, geometry (control)", wl["rep"]["geometry"], "rep")]
+    B = [row(lab, load(f)["E2"], smp, "d") for lab, f, smp in [
+        ("Qwen3-VL-8B", "e2_full_metrics.json", "orig"), ("Qwen3-VL-8B", "e2_ext_qwen3vl8b_metrics.json", "rep"),
+        ("Qwen2.5-VL-7B", "e1b_e2b_metrics.json", "orig"), ("Qwen2.5-VL-7B", "e2_ext_qwen25vl7b_metrics.json", "rep")]]
+
+    def gain(f, ids=None):  # Text + screenshot minus Text (B3_raw - B1), held-out users, cluster bootstrap over users
+        d = pd.read_csv(RESULTS / f).pivot_table(index=["sample_id", "user_id"], columns="condition", values="rr").reset_index()
+        d = d if ids is None else d[d.sample_id.isin(ids)]
+        x = d[["user_id"]].assign(d=d.B3_raw - d.B1).reset_index(drop=True)
+        return float(x.d.mean()), *user_bootstrap(x, ["d"])["d"]
+
+    pre_ids = set(pd.read_csv(RESULTS / "vlm_per_sample_holdout_users_prehover.csv").sample_id)
+    C = [("click-time screens", *gain("vlm_per_sample_holdout_users.csv", pre_ids), "orig"),
+         ("pre-action screens", *gain("vlm_per_sample_holdout_users_prehover.csv"), "orig")]
+    return A, B, C
+
+
 def fig3():
-    # (label, estimate, lo, hi, sample) ; sample: "orig" (pre-registered/initial) or "rep" (independent replication)
-    A = [("OPeRA, appearance", 0.264, 0.181, 0.331, "orig"),
-         ("WebLINX, appearance", 0.027, 0.009, 0.045, "orig"), ("WebLINX, appearance", 0.011, -0.003, 0.025, "rep"),
-         ("WebLINX, appearance + ring", 0.038, 0.015, 0.063, "orig"), ("WebLINX, appearance + ring", 0.021, 0.008, 0.035, "rep"),
-         ("OPeRA, geometry (control)", 0.039, -0.016, 0.088, "orig"),
-         ("WebLINX, geometry (control)", -0.003, -0.011, 0.003, "orig"), ("WebLINX, geometry (control)", -0.001, -0.003, 0.002, "rep")]
-    B = [("Qwen3-VL-8B", 0.076, 0.037, 0.118, "orig"), ("Qwen3-VL-8B", 0.095, 0.077, 0.113, "rep"),
-         ("Qwen2.5-VL-7B", 0.058, 0.026, 0.092, "orig"), ("Qwen2.5-VL-7B", 0.057, 0.041, 0.074, "rep")]
-    C = [("click-time screens", 0.114, 0.036, 0.185, "orig"), ("pre-action screens", 0.005, -0.065, 0.064, "orig")]
+    A, B, C = fig3_values()
+    keys = ["label", "estimate", "ci_low", "ci_high", "sample"]
+    json.dump({p: [dict(zip(keys, r)) for r in rows] for p, rows in zip("abc", [A, B, C])}, open(RESULTS / "fig3_values.json", "w"), indent=1)
     panels = [(A, "(a) Leak probe, ΔMRR (action-time − earlier screen)"),
               (B, "(b) WebLINX next-click accuracy, Δ (action-time − earlier)"),
               (C, "(c) OPeRA: screenshot gain over text (ΔMRR), held-out")]
@@ -142,5 +174,6 @@ def fig3():
 
 
 if __name__ == "__main__":
-    fig1(), fig2(), fig3()
+    for name in sys.argv[1:] or ["fig1", "fig2", "fig3"]:
+        globals()[name]()
     print("done")

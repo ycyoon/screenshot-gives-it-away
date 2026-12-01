@@ -2,8 +2,8 @@
 
 Conditions (same model, persona, history, candidate list in page order; only screen information differs):
   P1      text: persona + history + query + every card's attributes + page rank
-  P1_vis  P1 + per card: visible on the pre-hover screen or not, and OCR title anchor (text form of layout)
-  P3_raw  P1_vis + raw pre-hover screenshot
+  P1_vis  P1 + per card: visible on the pre-action screen or not, and OCR title anchor (text form of layout)
+  P3_raw  P1_vis + raw pre-action screenshot
   T1_ocr, T1_scroll, T3_traj  trajectory exposure conditions
 Cards are numbered 1..N. Score = constrained-decoding log-probability of the number's digit tokens followed by
 the end-of-turn token, renormalized at each step over the tokens that continue a valid label.
@@ -18,6 +18,7 @@ import torch
 from PIL import Image
 
 sys.path.insert(0, "src")
+from sightrec.models import revision
 from sightrec.paths import PROCESSED, RESULTS, ROOT
 from sightrec.screen import resize_max_width
 from sightrec.task import history_text, persona_text
@@ -30,7 +31,7 @@ INSTR = (
 
 
 def page_candidates(s):
-    """All cards in page (DOM) order with pre-hover visibility from OCR."""
+    """All cards in page (DOM) order with pre-action visibility from OCR."""
     vis = {f["slug"]: f for f in s["screen"]["candidates"] if f["visible"]}
     w, h = s["screen"]["image_size"]
     out = []
@@ -132,7 +133,7 @@ def main():
     ap.add_argument("--conditions", default="P1,P1_vis,P3_raw")
     ap.add_argument("--model", default="Qwen/Qwen3-VL-2B-Instruct")
     ap.add_argument("--max_memory", default="", help="split one model over GPUs, e.g. '0:22GiB,1:22GiB' (default: all on cuda:0)")
-    ap.add_argument("--revision", default="89644892e4d85e24eaac8bacfd4f463576704203")
+    ap.add_argument("--revision", default=None, help="default: the pinned revision in sightrec.models.REVISIONS")
     ap.add_argument("--max_width", type=int, default=1568)
     ap.add_argument("--max_cands", type=int, default=99)
     ap.add_argument("--limit", type=int, default=0)
@@ -141,6 +142,7 @@ def main():
     ap.add_argument("--traj_screens", default="opera_traj_screens_input.jsonl")
     ap.add_argument("--traj_k", type=int, default=4)
     args = ap.parse_args()
+    args.revision = revision(args.model, args.revision)
 
     torch.set_num_threads(int(os.environ.get("TORCH_THREADS", "4")))
     from transformers import AutoProcessor, Qwen3VLForConditionalGeneration

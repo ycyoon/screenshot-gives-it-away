@@ -2,9 +2,11 @@
 
 Conditions (same model, same persona/history/candidates; only the input modality differs):
   B1          text: persona + history + query + visible candidate attributes + layout (title anchor, page rank)
-  B3_neutral  B1 + full screenshot; hover styling neutralized in same-size regions at every title (main B3)
-  B3_raw      B1 + raw screenshot (leakage probe on click-time screens; main B3 on pre-hover screens)
-  B1_ocr      B1 + OCR text of the same screenshot (text-only control: does B3 gain come from screen text?)
+              (the paper's Text condition; B1_ocr = Text + OCR)
+  B3_neutral  B1 + screenshot with hover styling neutralized in same-size regions at every title (click-time
+              screens; sightrec.screen.neutralize_hover)
+  B3_raw      B1 + raw screenshot (on pre-action screens: the paper's Text + screenshot condition)
+  B1_ocr      B1 + OCR text of the same screenshot (text-only control: does a screenshot gain come from screen text?)
 Score = next-token log-probability of each candidate letter after the assistant prefix.
 """
 import argparse
@@ -17,12 +19,12 @@ import torch
 from PIL import Image
 
 sys.path.insert(0, "src")
+from sightrec.models import revision
 from sightrec.paths import PROCESSED, RESULTS, ROOT
 from sightrec.screen import neutralize_hover, resize_max_width
 from sightrec.task import candidate_text, history_text, persona_text, uniform_regions, visible_candidates
 
 MODEL_ID = "Qwen/Qwen3-VL-2B-Instruct"
-MODEL_REV = "89644892e4d85e24eaac8bacfd4f463576704203"
 
 INSTR = (
     "You are predicting the behavior of a specific real Amazon shopper. "
@@ -61,10 +63,11 @@ def main():
     ap.add_argument("--out", default="vlm_scores.jsonl")
     ap.add_argument("--model", default=MODEL_ID)
     ap.add_argument("--max_memory", default="", help="split one model over GPUs, e.g. '0:22GiB,1:22GiB' (default: all on cuda:0)")
-    ap.add_argument("--revision", default=MODEL_REV)
+    ap.add_argument("--revision", default=None, help="default: the pinned revision in sightrec.models.REVISIONS")
     args = ap.parse_args()
+    args.revision = revision(args.model, args.revision)
 
-    torch.set_num_threads(int(os.environ.get("TORCH_THREADS", "4")))  # shared host: avoid oversubscription
+    torch.set_num_threads(int(os.environ.get("TORCH_THREADS", "4")))  # avoid CPU thread oversubscription
     from transformers import AutoProcessor, Qwen3VLForConditionalGeneration
 
     processor = AutoProcessor.from_pretrained(args.model, revision=args.revision)

@@ -1,0 +1,88 @@
+{
+ "decisions": {
+  "product_link_clicks": 537,
+  "excluded_by_reason": {
+   "non_search_region": 142,
+   "target_not_product_card": 27
+  },
+  "search_result_decisions": 368,
+  "excluded_on_click_time_screen": {
+   "target_not_detected_visible": 12,
+   "fewer_than_2_visible_candidates": 3
+  },
+  "valid": 353,
+  "users": 45,
+  "split": {
+   "dev_pilot": {
+    "decisions": 169,
+    "users": 26
+   },
+   "holdout_users": {
+    "decisions": 184,
+    "users": 19
+   }
+  }
+ },
+ "preaction": {
+  "with_earlier_screen": 316,
+  "excluded_by_reason": {
+   "target_not_visible_on_prehover_screen": 174,
+   "no_prior_same_url_screen": 37,
+   "fewer_than_2_visible_candidates": 5
+  },
+  "visible_candidate_task": {
+   "decisions": 137,
+   "users": 38,
+   "split": {
+    "dev_pilot": 61,
+    "holdout_users": 76
+   }
+  },
+  "groups": {
+   "visible_candidate_task": {
+    "n": 137,
+    "median_gap_s": 11.064,
+    "median_dom_rank_of_clicked_card": 2.0
+   },
+   "target_not_visible": {
+    "n": 174,
+    "median_gap_s": 17.721,
+    "median_dom_rank_of_clicked_card": 5.0
+   },
+   "excluded_with_earlier_screen": {
+    "n": 179,
+    "median_gap_s": 17.015,
+    "median_dom_rank_of_clicked_card": 5.0
+   },
+   "all_with_earlier_screen": {
+    "n": 316,
+    "median_gap_s": 14.6935,
+    "median_dom_rank_of_clicked_card": 4.0
+   }
+  }
+ },
+ "ocr_box_height": {
+  "split": "dev_pilot",
+  "screens": "click-time",
+  "hovered_clicked_title": {
+   "n": 107,
+   "mean": 0.07980373831775703
+  },
+  "other_titles_same_screens": {
+   "n": 895,
+   "mean": 0.041131843575419
+  }
+ },
+ "visible_candidates": {
+  "mean_all_137": 8.832116788321168,
+  "mean_dev_pilot": 9.262295081967213,
+  "mean_holdout_users": 8.486842105263158
+ },
+ "exposure": {
+  "decisions": 316,
+  "clicked_card_on_preaction_screen": 0.44936708860759494,
+  "clicked_card_on_any_earlier_screen": 0.47151898734177217,
+  "screens_per_decision_median": 1.0,
+  "screens_per_decision_max": 8
+ }
+}

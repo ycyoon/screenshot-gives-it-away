@@ -1,7 +1,10 @@
-"""Attach pre-hover OCR features and apply the same validity rules as 05_make_split.py.
+"""Attach pre-action OCR features and apply the same validity rules as 05_make_split.py.
 
 The user-level split is inherited from opera_choice_valid.jsonl (no re-splitting).
-Output: data/processed/opera_choice_prehover_valid.jsonl, opera_exclusions_prehover.csv
+Output: data/processed/opera_choice_prehover_valid.jsonl, opera_exclusions_prehover.csv, and
+opera_preaction_screens.csv = opera_prehover_selection.csv plus the column visible_candidate_task (True for the 137
+decisions of the visible-candidate task, which are also the 137 pairs of the OPeRA leak audit). The released
+selections/opera_preaction_screens.csv is this file.
 """
 import json
 import sys
@@ -32,6 +35,7 @@ with open(PROCESSED / "opera_choice_prehover_valid.jsonl", "w") as fo:
         fo.write(json.dumps(s) + "\n")
 ex = pd.DataFrame(excl)
 ex.to_csv(PROCESSED / "opera_exclusions_prehover.csv", index=False)
+sel.assign(visible_candidate_task=sel.sample_id.isin({s["sample_id"] for s in rows})).to_csv(PROCESSED / "opera_preaction_screens.csv", index=False)
 d = pd.DataFrame([{"split": s["split"], "session_id": s["session_id"], "user_id": s["user_id"], "gap": s["prehover_gap_s"]} for s in rows])
 print("valid", len(rows))
 print(ex.groupby(["split", "reason"]).size().unstack(fill_value=0))

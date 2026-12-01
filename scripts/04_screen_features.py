@@ -137,7 +137,7 @@ if __name__ == "__main__":
     ap.add_argument("--out", default="opera_screen_features.jsonl")
     args = ap.parse_args()
     samples = [json.loads(l) for l in open(PROCESSED / args.samples)]
-    n_proc = int(os.environ.get("OCR_PROCS", "4"))  # shared host: keep CPU use modest
+    n_proc = int(os.environ.get("OCR_PROCS", "4"))  # number of OCR worker processes
     with Pool(n_proc) as pool:
         out = pool.map(process, samples, chunksize=2)
     with open(PROCESSED / args.out, "w") as f:

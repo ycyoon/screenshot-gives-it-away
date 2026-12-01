@@ -1,4 +1,4 @@
-"""Build the pre-hover screen condition from OPeRA full.
+"""Build the pre-action screen condition from OPeRA full.
 
 For every valid decision (opera_choice_valid.jsonl) find, in the OPeRA full log of the same
 session, the most recent earlier action on the same URL that has a screenshot (mostly scroll

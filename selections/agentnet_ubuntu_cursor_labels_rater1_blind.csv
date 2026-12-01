@@ -1,0 +1,225 @@
+crop_id,cursor_within25,hover_on_center_element,note
+d4a502c3,no,no,toolbar dropdown arrow; no pointer
+790bb476,no,no,wallpaper only
+f448c3ac,no,no,between Google tabs and chips
+27fd4ef8,no,no,browser tab plain
+0b7fb291,no,no,gimp ruler area
+04696229,no,no,menu rows no highlight
+927d10d7,no,no,center-align button plain (left-align pressed is toggle state)
+30d523f7,no,no,search result snippet
+0248584c,no,no,browser tab text
+696bfbc3,no,unclear,dialog close button has grey circle (default libadwaita style?)
+e403f4f4,no,no,blank near title
+cbbe18ef,no,no,print icon plain
+8d50b3df,no,no,slide image area
+1d64ab3c,no,no,empty desktop
+f64b6983,no,no,Chromium menu Settings row plain
+4a536a8c,no,no,black canvas area
+5e9dc1b1,no,no,blank white
+e1d3927f,no,unclear,autocomplete first suggestion grey (default selection likely)
+3cbcddd3,no,no,gap between image cards
+f27a5b34,no,no,Data menu plain
+3ec20d6b,no,no,Downloads row plain (Languages selected)
+952107f8,no,no,dark dialog area
+ba8bd1e0,no,unclear,autocomplete first suggestion grey (default selection likely)
+d1fade12,no,no,spreadsheet cells
+f7e8a345,no,no,radio All plain
+cc5be38c,no,no,dark empty panel
+3a3d192a,no,no,dock GIMP icon no bg highlight
+90bf34ab,no,no,row header plain
+5fe64de9,no,no,theme list item plain
+3f76c7d8,no,no,link title no underline
+f6380295,no,no,dark empty
+efd74cd5,no,no,font size dropdown arrow plain
+ed7dcbbc,no,no,size list item plain (current value orange elsewhere)
+22cb6925,no,no,OK button same as Cancel
+5f72f6c6,no,no,settings heading text
+304db3bf,no,no,slide thumbnail (selection border)
+c0f6d760,no,no,Google tab label plain
+dcfd261f,no,no,file chooser Desktop row plain (Home selected)
+3b2f9454,no,no,bullets panel near More Bullets plain
+46e0d9c1,no,no,document whitespace
+bb3d2290,no,no,View menu plain
+e90b1d02,no,no,gimp image tab plain (other tab active)
+99a17f40,no,no,gimp image tab plain
+6811b45f,no,no,blank
+8b6ef587,no,no,blank
+3f21d31e,no,no,dock icon no highlight
+a32a1b37,no,no,wallpaper
+2a016a7e,no,no,menu bar plain
+17b0ae18,no,no,gimp dark canvas
+789d0f92,no,no,context menu Save image as row plain
+3de4758f,no,no,dropdown arrow; arrow-like shape at right is a toolbar icon not cursor
+00400034,no,unclear,dialog close button grey circle (default style?)
+d0d1847b,no,no,settings Privacy row plain
+b2668976,no,no,system menu Settings row plain
+87ae38fa,no,no,VLC View menu Playlist item plain (View open)
+c2724946,no,no,settings row plain
+6be41516,no,no,blue banner button normal look
+ddec5a1b,no,no,dropdown arrow plain
+c361c631,no,no,dock VSCode icon no highlight
+224e173b,no,no,link title no underline
+4275d22e,no,no,gimp Edit menu plain
+4ac3f891,no,unclear,Maps first suggestion grey but tooltip shows pointer over input (revised for consistency: likely default highlight)
+2be3c666,no,no,theme list row plain
+0dcd7545,no,no,submenu Reverse stereo plain
+67a62d1d,no,no,suggestion row plain
+cdcf3d75,no,no,dock icon no highlight
+62dcc65a,no,no,dropdown None plain (Bitmap = current value)
+c794a1ca,no,no,gimp tool group Rectangle Select plain (Ellipse row highlighted below; likely current tool)
+8f7752e1,no,no,context menu plain
+8427ad51,no,no,scrollbar area
+32b0a317,no,no,cell grid
+75e0c0b3,no,no,dark notification area
+8e80465f,no,no,settings Appearance row plain
+38f20187,no,no,dock/window edge
+527570e6,no,no,VSCode File menu plain
+1859a509,no,no,maps input box plain
+e6fd7aa6,no,no,Open button normal
+fcbcea52,no,no,blank
+242d87e4,no,no,photo content
+d1b6c585,no,no,chrome settings row plain
+0685c275,no,no,gimp image tab close X plain
+b9293466,no,no,VSCode menu bar plain
+79cf5dbb,no,no,menu item F-test plain
+3d708eed,no,no,Save button normal
+36e2f7de,no,no,video thumbnail plain
+11b96ff0,no,no,password manager Settings row plain
+1feb4b9a,no,no,submenu Paragraph plain (parent item highlighted = open submenu)
+4924bebb,no,no,folder row plain
+6ca3fb83,no,no,align button plain
+186270ff,no,no,Export button same as Cancel
+dfb22b08,no,no,photo
+8908855d,no,no,colour swatch plain
+5b6de35b,no,no,Export button same as Cancel
+2644867e,no,no,font list row plain (other row selected)
+4b30b4a0,no,no,gimp File menu plain
+42f003ea,no,no,file chooser Documents row plain
+97d221bf,no,no,page whitespace
+8e88c749,no,no,Select button plain
+5a6e0f36,no,no,font size dropdown toggle grey = open state
+4d8c5a83,no,unclear,dialog close button grey circle (default style?)
+174282f6,no,no,dock Calc icon plain
+2e85581f,no,no,Google tab labels plain
+6ba17f4e,no,no,dock GIMP icon plain
+d291f957,no,yes,VSCode select dropdown: 'debug' row highlighted while current value is run; description shows Debug
+c3ca3e76,no,no,dropdown arrow plain
+5a21ac8d,no,yes,B-D spacing split-button framed (revised: another crop of same toolbar shows it unframed so frame = hover)
+bb0a7a86,no,no,format list row plain (General selected)
+265f3942,no,no,line spacing arrow plain
+dedc48a7,no,no,dark area
+202389a8,no,no,document text
+1e0897d9,no,no,File menu plain
+989c0b41,no,no,cell grid
+2c66a5f8,no,no,gimp image tab (active tab bg; X button framed but not under centre)
+e1543777,no,no,VSCode File menu row plain
+a5bb649c,no,no,file chooser Desktop row plain (Recent selected)
+f088e32b,no,no,RT list placeholder plain
+b0db9312,no,no,dock Calc icon plain
+aa85d2f2,no,no,gimp File menu Export As row plain
+e9bc6cdd,no,unclear,dialog close button grey circle (default style?)
+1603614e,no,no,blue background
+357236bc,no,no,gimp File menu Export As row plain
+c7123222,no,no,empty field box plain
+c8f4b6e8,no,no,dock/menu area plain
+4cd76330,no,no,font size dropdown arrow plain
+5b07ea0b,no,no,File menu Save row plain
+91b685ba,no,no,Replace button with focus ring (default button)
+57ea4110,no,no,wallpaper/titlebar
+c2f87fd8,no,no,file chooser Downloads row plain (Pictures selected)
+d3c6e768,no,no,image background
+93581de4,no,no,cell grid
+6f4b2e15,no,no,gimp toolbox gap
+d91d2c9f,no,no,font colour button plain
+811c704e,no,no,gimp Edit menu disabled row plain
+5c26ce24,no,no,file list row plain
+6faf7cff,no,no,align button plain (other align pressed)
+ff312f30,no,no,gimp File menu plain
+08f76354,no,no,slide thumbnail plain
+db277efc,no,no,View menu Master Slide row plain
+115e6860,no,no,blank
+fdfde61a,no,unclear,tooltip-like 'Default Page Style' popup at centre (suggests pointer nearby)
+572855db,no,no,file chooser sidebar plain
+dc59f6a6,no,no,gear icon plain
+62139f96,no,no,font colour button plain
+65637a6c,no,no,Finish button same as Cancel
+845f0f89,no,no,context menu row plain
+06bf7e3b,no,no,dock VLC icon plain
+f3d7f2b3,no,no,dark area
+7c02f0e1,no,no,blank
+3ba590e1,no,no,colour dropdown Automatic row plain
+c39d9569,no,no,B-D split button unframed
+85cc42f9,no,no,OK button same as Cancel
+dee06935,no,no,dark menu row plain
+22ca91c5,no,no,file row head plain
+a2450f4f,no,no,File menu plain
+fbcd786c,no,no,window buttons plain
+1b652ae7,no,no,blank
+dd36d508,no,no,video thumbnail play icon plain
+5b311f83,no,no,like half plain (dislike half darker; not centre)
+465d0e21,no,no,share icon plain
+5bc9ddec,no,no,dock GIMP icon plain
+0a0dc1de,no,unclear,Maps first suggestion grey but tooltip shows pointer over input
+ca8269af,no,no,dialog dropdown plain
+8c2bfc6a,no,no,Finish button same as Cancel
+2eee602b,no,no,link arrow icon same as siblings
+89977fa6,no,no,align button plain
+b393e5c3,no,no,desktop wallpaper
+2e389415,no,no,dark empty
+1dd204f9,no,no,font size arrow plain
+9772eb10,no,no,colour dropdown plain
+9fdb6e59,no,no,image content
+8ca5b940,no,no,system menu Settings row plain
+4ea09f05,no,no,dock VSCode icon plain
+d1fa2022,no,no,image content
+f6369bd2,no,no,Downloads row plain (Languages selected)
+d1989da5,no,no,gimp tool options plain
+d81554db,no,no,context menu Paste Special plain (Paragraph row ~95px below highlighted)
+0ab69a77,no,no,wallpaper
+d9493942,no,no,row header plain (row 9 selected)
+d555d196,no,no,format list row plain
+a69fbc6d,no,no,VLC Tools menu plain
+cb2844a9,no,no,toolbar dropdown arrow plain
+57c66384,no,unclear,VSCode Open Editors Welcome row grey with close X shown (hover or selection)
+074f8fc0,no,no,gimp Colors submenu row plain
+d6f3086c,no,no,line spacing arrow plain
+6d9f2f5a,no,no,font list row plain
+f9dfea33,no,no,empty field plain
+e2ef3554,no,no,gimp colour history swatch plain
+1193cfc8,no,no,VLC Media menu row plain
+e98bf0b4,no,no,extension list row plain (tooltip elsewhere)
+2244db60,no,no,system tray icons plain
+6d4ba7e5,no,no,VSCode settings tree row plain
+12f9149d,no,no,time spinner plain (Go = default button)
+0e8d7c6f,no,no,context menu Format Cells plain
+6a41453f,no,no,settings Removable Media row plain
+5ee3fdc8,no,no,slide thumbnail (selection border)
+6942cf82,no,no,Documents row plain (Music row ~75px below hovered with tooltip)
+f767df0c,no,no,gimp File menu plain
+5b385331,no,no,blank
+cb230d83,no,no,web whitespace
+b2a2fdd0,no,no,VSCode welcome heading (New File link underlined ~95px away)
+03a222d1,no,no,suggestion row plain
+cd8b4f30,no,no,search result title plain
+e246607c,no,no,Table menu plain
+1ab24fdc,no,no,VSCode File menu plain
+527ad74f,no,no,wallpaper
+c160f33e,no,no,Install button same as sibling
+307025c8,no,no,Save button normal
+16cd7859,no,no,menu bar plain (arrow shape bottom-left is Select tool icon)
+e7f3e331,no,no,VSCode explorer section plain
+f29fa9d0,no,no,Insert menu Image row plain
+1f4acbe7,no,no,gimp submenu Ellipse Select plain
+7018d968,no,no,like button plain
+4ee671cd,no,no,document text
+3cff8665,no,no,document text
+2ce64b89,no,no,gimp prefs tree row plain
+33246657,no,no,OK button same as Cancel
+d1d6566a,no,no,blank form rows
+64218bb0,no,no,document whitespace
+3d6f686a,no,no,VSCode explorer jia.html row plain (heeg selected; head row lightly highlighted ~40px above)
+c76090b0,no,no,document text
+b7893496,no,no,blank
+1aa61ca4,no,no,context menu Delete Task plain
+10b55ce6,no,no,image area
+09e868e3,no,no,context menu row plain

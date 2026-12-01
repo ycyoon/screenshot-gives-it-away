@@ -1,9 +1,17 @@
-"""Locality check for the WebLINX next-click test (exploratory): is the action-time gain present when the two screens are nearly identical outside the target box?
-nearly identical outside the target box (i.e. the change is local to the target, as with hover styling)?
+"""Locality check for the WebLINX next-click test (exploratory): is the action-time gain present when the two screens
+are nearly identical outside the target box (i.e. the change is local to the target, as with hover styling)?
 
 Per pair: mean absolute pixel difference (grayscale, both screens resized to 480 px width) outside the target box and
-inside it. Pairs are split at the median outside-difference; the next-click test hit difference is reported per half.
+inside it. Pairs are split at the median outside-difference; the next-click hit difference is reported per subset:
+  all, outside_diff<=median, outside_diff>median,
+  target_same_position               target box within 3 px on both screens (measured after resizing to 480 px width),
+  same_position_and_outside<=median  both conditions (all 500 demonstrations: 1,254 pairs, +0.074; Section 6.2).
+Cluster bootstrap over demonstrations (2,000 replicates).
+
+  initial sample (default):  --demos selections/weblinx_demos_initial120.txt --scores e2_full_qwen3vl8b.jsonl --out e2_diagnostic.json
+  all 500 demonstrations:    --demos selections/weblinx_demos_all500.txt --scores e2_500_qwen3vl8b.jsonl --out e2_diagnostic_500.json
 """
+import argparse
 import json
 import sys
 
@@ -16,11 +24,14 @@ from sightrec.paths import RESULTS
 from sightrec.task import user_bootstrap
 from sightrec.weblinx import build
 
-DEMOS = sys.argv[1] if len(sys.argv) > 1 else None
-E2 = sys.argv[2] if len(sys.argv) > 2 else "e2_full_qwen3vl8b.jsonl"
-act, ctl, _ = build("data/raw/weblinx/demonstrations", False, demos=DEMOS)
+ap = argparse.ArgumentParser()
+ap.add_argument("--demos", default="selections/weblinx_demos_initial120.txt")
+ap.add_argument("--scores", default="e2_full_qwen3vl8b.jsonl", help="next-click predictions (results/) of 41_weblinx_next_click.py")
+ap.add_argument("--out", default="e2_diagnostic.json")
+args = ap.parse_args()
+act, ctl, _ = build("data/raw/weblinx/demonstrations", False, demos=args.demos)
 by = {a["screen_id"]: a for a in act}
-e2 = pd.DataFrame([json.loads(l) for l in open(RESULTS / E2)])
+e2 = pd.DataFrame([json.loads(l) for l in open(RESULTS / args.scores)])
 p = e2.pivot_table(index=["screen_id", "group"], columns="screen", values="hit", aggfunc="first").reset_index()
 rows = []
 for c in ctl:
@@ -46,5 +57,5 @@ for name, s in [("all", d), ("outside_diff<=median", d[d.outside <= med]), ("out
                 ("target_same_position", d[d.same_pos]), ("same_position_and_outside<=median", d[d.same_pos & (d.outside <= med)])]:
     ci = user_bootstrap(s, ["d"])
     res[name] = {"n": int(len(s)), "hit_action": float(s.action.mean()), "hit_control": float(s.control.mean()), "d": float(s.d.mean()), "d_CI95": ci["d"]}
-json.dump(res, open(RESULTS / "e2_diagnostic.json", "w"), indent=1)
+json.dump(res, open(RESULTS / args.out, "w"), indent=1)
 print(json.dumps(res, indent=1))

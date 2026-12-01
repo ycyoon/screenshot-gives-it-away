@@ -24,14 +24,14 @@ spec.loader.exec_module(e2)
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--demos", default="data/raw/weblinx/demo_ids_500.txt")
+    ap.add_argument("--demos", default="selections/weblinx_demos_all500.txt")
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--nshards", type=int, default=1)
     ap.add_argument("--out", default="e2_placebo_qwen3vl8b.jsonl")
     args = ap.parse_args()
     from transformers import AutoProcessor, Qwen3VLForConditionalGeneration
     mid, rev = e2.MODELS["qwen3vl8b"]
-    proc = AutoProcessor.from_pretrained(mid, revision=rev)  # load first: GPUs are shared and pair selection is slow
+    proc = AutoProcessor.from_pretrained(mid, revision=rev)  # load the model before the (slow) pair selection
     model = Qwen3VLForConditionalGeneration.from_pretrained(mid, revision=rev, dtype=torch.bfloat16, device_map="cuda:0").eval()
     act, ctl, stats = build(e2.ROOT, False, demos=args.demos, second_control=True)
     by = {a["screen_id"]: a for a in act}

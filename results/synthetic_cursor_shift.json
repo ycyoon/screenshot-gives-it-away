@@ -1,0 +1,26 @@
+{
+ "e1_pilot_opencua7b": {
+  "steps": 60,
+  "unchanged_within_5px_cursor_far_vs_clean": 57,
+  "unchanged_within_5px_cursor_gt_vs_clean": 48,
+  "distractor_from_same_task": 0
+ },
+ "e1_pilot_qwen25vl7b": {
+  "steps": 60,
+  "unchanged_within_5px_cursor_far_vs_clean": 48,
+  "unchanged_within_5px_cursor_gt_vs_clean": 25,
+  "distractor_from_same_task": 0
+ },
+ "e1b_opencua7b": {
+  "steps": 60,
+  "unchanged_within_5px_cursor_far_vs_clean": 51,
+  "unchanged_within_5px_cursor_gt_vs_clean": 37,
+  "distractor_from_same_task": 0
+ },
+ "e1b_qwen25vl7b": {
+  "steps": 60,
+  "unchanged_within_5px_cursor_far_vs_clean": 39,
+  "unchanged_within_5px_cursor_gt_vs_clean": 17,
+  "distractor_from_same_task": 0
+ }
+}

@@ -1,4 +1,4 @@
-"""Model-scale summary on pre-hover decisions: pooled dev_pilot + holdout_users and per split.
+"""Model-scale summary on pre-action decisions: pooled dev_pilot + holdout_users and per split.
 
 Reads results/vlm_per_sample_{split}_prehover[_{model}].csv written by 08_eval_vlm.py. Exploratory.
 """

@@ -1,0 +1,106 @@
+{
+ "a": [
+  {
+   "label": "OPeRA, appearance",
+   "estimate": 0.26425263066638405,
+   "ci_low": 0.1811925423918528,
+   "ci_high": 0.3310999070099239,
+   "sample": "orig"
+  },
+  {
+   "label": "WebLINX, appearance",
+   "estimate": 0.026926893042851955,
+   "ci_low": 0.009182683542132794,
+   "ci_high": 0.045432112749241534,
+   "sample": "orig"
+  },
+  {
+   "label": "WebLINX, appearance",
+   "estimate": 0.011326406755525174,
+   "ci_low": -0.002756375589914933,
+   "ci_high": 0.025038206086477263,
+   "sample": "rep"
+  },
+  {
+   "label": "WebLINX, appearance + ring",
+   "estimate": 0.03811003283113951,
+   "ci_low": 0.015348896609658373,
+   "ci_high": 0.06318645776389602,
+   "sample": "orig"
+  },
+  {
+   "label": "WebLINX, appearance + ring",
+   "estimate": 0.021487837869316333,
+   "ci_low": 0.008354059293984703,
+   "ci_high": 0.034504206325468786,
+   "sample": "rep"
+  },
+  {
+   "label": "OPeRA, geometry (control)",
+   "estimate": 0.03900464189214726,
+   "ci_low": -0.016038623282668137,
+   "ci_high": 0.08770666864154444,
+   "sample": "orig"
+  },
+  {
+   "label": "WebLINX, geometry (control)",
+   "estimate": -0.0032858697642539356,
+   "ci_low": -0.010750168007994566,
+   "ci_high": 0.0029679670166242356,
+   "sample": "orig"
+  },
+  {
+   "label": "WebLINX, geometry (control)",
+   "estimate": -0.0006873861748433035,
+   "ci_low": -0.00316088838653101,
+   "ci_high": 0.0016288518339477483,
+   "sample": "rep"
+  }
+ ],
+ "b": [
+  {
+   "label": "Qwen3-VL-8B",
+   "estimate": 0.07582938388625593,
+   "ci_low": 0.03709650597494654,
+   "ci_high": 0.11774767949985647,
+   "sample": "orig"
+  },
+  {
+   "label": "Qwen3-VL-8B",
+   "estimate": 0.09473684210526316,
+   "ci_low": 0.07688210534891142,
+   "ci_high": 0.11318023049479799,
+   "sample": "rep"
+  },
+  {
+   "label": "Qwen2.5-VL-7B",
+   "estimate": 0.05845181674565561,
+   "ci_low": 0.02598993335378266,
+   "ci_high": 0.09210787800184084,
+   "sample": "orig"
+  },
+  {
+   "label": "Qwen2.5-VL-7B",
+   "estimate": 0.05714285714285714,
+   "ci_low": 0.040653113945001325,
+   "ci_high": 0.07420202900477693,
+   "sample": "rep"
+  }
+ ],
+ "c": [
+  {
+   "label": "click-time screens",
+   "estimate": 0.11417081370641742,
+   "ci_low": 0.035960724043725384,
+   "ci_high": 0.18504947263993313,
+   "sample": "orig"
+  },
+  {
+   "label": "pre-action screens",
+   "estimate": 0.0052290717538395586,
+   "ci_low": -0.06540577496749857,
+   "ci_high": 0.06388999236058054,
+   "sample": "orig"
+  }
+ ]
+}

@@ -115,8 +115,11 @@ def summarize(per, prefix, n_cands):
     }
 
 
-def user_bootstrap(df, value_cols, n_boot=2000, seed=0):
-    """Cluster bootstrap over users. df has columns user_id and per-sample metric columns."""
+def user_bootstrap(df, value_cols, n_boot=2000, seed=0, level=0.95):
+    """Cluster bootstrap over users: percentile interval (default 95%) of the mean, n_boot replicates.
+
+    df has columns user_id and per-sample metric columns. Resamples users with replacement and recomputes the mean
+    over all samples of the drawn users (each user weighted by its number of samples)."""
     rng = np.random.default_rng(seed)
     users = df.user_id.unique()
     groups = {u: df[df.user_id == u][value_cols].to_numpy() for u in users}
@@ -126,7 +129,8 @@ def user_bootstrap(df, value_cols, n_boot=2000, seed=0):
         arr = np.concatenate([groups[u] for u in pick])
         stats.append(arr.mean(0))
     stats = np.array(stats)
-    return {c: (float(np.percentile(stats[:, i], 2.5)), float(np.percentile(stats[:, i], 97.5))) for i, c in enumerate(value_cols)}
+    lo, hi = (2.5, 97.5) if level == 0.95 else (50 * (1 - level), 100 - 50 * (1 - level))
+    return {c: (float(np.percentile(stats[:, i], lo)), float(np.percentile(stats[:, i], hi))) for i, c in enumerate(value_cols)}
 
 
 def tokenize(text):

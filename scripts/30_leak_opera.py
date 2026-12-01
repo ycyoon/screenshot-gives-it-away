@@ -1,7 +1,7 @@
-"""Sanity check of the generic leak probe (src/sightrec/leakprobe.py) on OPeRA: click-time vs pre-hover screens.
+"""Sanity check of the generic leak probe (src/sightrec/leakprobe.py) on OPeRA: click-time vs pre-action screens.
 
 Candidates = visible search-result titles (OCR boxes), target = clicked card, group = user.
-Click-time: all 353 valid decisions; pre-hover: the 137 decisions whose target is visible on the pre-hover screen,
+Click-time: all 353 valid decisions; pre-action: the 137 decisions whose target is visible on the pre-action screen,
 plus the same 137 decisions on their click-time screens (paired comparison).
 """
 import json

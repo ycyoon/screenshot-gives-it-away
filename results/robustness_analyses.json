@@ -1,5 +1,5 @@
 {
- "R1_R2": {
+ "part2_equivalence": {
   "OPeRA primary 2B held-out B3_raw-B1": {
    "n": 76,
    "clusters": 16,
@@ -226,7 +226,7 @@
    "equivalent_within_0_05": true
   }
  },
- "R2": {
+ "permutation": {
   "OPeRA probe appearance dMRR": {
    "n": 137,
    "clusters": 38,
@@ -287,7 +287,7 @@
    ],
    "perm_p": 0.6894310568943106
   },
-  "WebLINX E2 Qwen3-VL-8B initial": {
+  "WebLINX next-click Qwen3-VL-8B initial": {
    "n": 633,
    "clusters": 106,
    "mean": 0.07582938388625593,
@@ -297,7 +297,7 @@
    ],
    "perm_p": 0.0004999500049995
   },
-  "WebLINX E2 Qwen3-VL-8B replication": {
+  "WebLINX next-click Qwen3-VL-8B replication": {
    "n": 1995,
    "clusters": 342,
    "mean": 0.09473684210526316,
@@ -307,7 +307,7 @@
    ],
    "perm_p": 9.999000099990002e-05
   },
-  "WebLINX E2 Qwen2.5-VL-7B initial": {
+  "WebLINX next-click Qwen2.5-VL-7B initial": {
    "n": 633,
    "clusters": 106,
    "mean": 0.05845181674565561,
@@ -317,7 +317,7 @@
    ],
    "perm_p": 0.0017998200179982
   },
-  "WebLINX E2 Qwen2.5-VL-7B replication": {
+  "WebLINX next-click Qwen2.5-VL-7B replication": {
    "n": 1995,
    "clusters": 342,
    "mean": 0.05714285714285714,
@@ -328,7 +328,7 @@
    "perm_p": 9.999000099990002e-05
   }
  },
- "R3_DiD": {
+ "opera_reversal_did": {
   "click_gain": {
    "n": 76,
    "clusters": 16,
@@ -360,7 +360,7 @@
    "perm_p": 0.009799020097990201
   }
  },
- "R4": {
+ "weblinx_common_box": {
   "pairs_same_position": 2053,
   "pairs_total": 2628,
   "own_boxes": {

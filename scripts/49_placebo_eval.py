@@ -1,7 +1,7 @@
 """Evaluate the WebLINX placebo comparison.
 
-placebo = hit(C1) - hit(C2) (two earlier screens, no action between the leak-free captures and the target click)
-action  = hit(A)  - hit(C1) (the original the next-click test contrast on the same pairs)
+placebo = hit(C1) - hit(C2) (two earlier screens of the same page, neither captured at the action)
+action  = hit(A)  - hit(C1) (the next-click test contrast on the same pairs)
 DiD     = action - placebo
 Rule: placebo CI includes 0 and DiD CI lower bound > 0 -> the action-time gain is not explained by the screen being
 more recent; if placebo > 0, report its size as a recency component.

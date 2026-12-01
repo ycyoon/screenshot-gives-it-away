@@ -1,6 +1,6 @@
 """Combination model: candidate-level logistic regression on B0 features + VLM scores.
 
-Pooled dev_pilot + holdout_users pre-hover decisions, user-grouped 5-fold CV, repeated over CV seeds (exploratory).
+Pooled dev_pilot + holdout_users pre-action decisions, user-grouped 5-fold CV, repeated over CV seeds (exploratory).
 VLM scores are log-softmax-normalized within each screen. Rows of baseline_features_* follow visible_candidates()
 order, the same order as the VLM records' slugs, so they are joined by (sample_id, position).
 """
@@ -19,7 +19,7 @@ from sightrec.task import sample_metrics, user_bootstrap
 
 B0 = ["screen_order", "dom_rank", "log_rating_count", "rating", "has_rating", "query_rel", "history_sim", "sponsored", "rel_price", "box_y", "box_x"]
 ap = argparse.ArgumentParser()
-ap.add_argument("--models", default="q2b,q8b,q32b", help="score-file tags; q2b = original 2B files (no suffix)")
+ap.add_argument("--models", default="q2b,q4b,q8b,q32b", help="score-file tags; q2b = the 2B files (no suffix)")
 ap.add_argument("--seeds", type=int, default=10)
 ap.add_argument("--out", default="combo_lr_prehover.json")
 args = ap.parse_args()

@@ -3,7 +3,8 @@
 Each 240x240 crop (centred on the click point) is upscaled 2x and the model is asked whether a mouse pointer has its
 tip within ~25 px of the centre. Score = P(Yes) / (P(Yes) + P(No)) at the first answer token; "cursor" = score > 0.5
 (fixed before looking at results). Reports action vs control rates (paired McNemar) per platform and Cohen's kappa
-against the blinded LLM-agent labels.
+against the blinded labels of rater 1 (selections/agentnet_*_cursor_labels_rater1.csv).
+Inputs: the crops written by scripts/34_agentnet_sample_and_crop.py (data/interim/agentnet_crops/, .../winmac/).
 """
 import json
 import os
@@ -16,7 +17,11 @@ import torch
 from PIL import Image
 from scipy.stats import binomtest
 
-MODEL, REV = "Qwen/Qwen3-VL-8B-Instruct", "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+sys.path.insert(0, "src")
+from sightrec.models import REVISIONS  # noqa: E402
+
+MODEL = "Qwen/Qwen3-VL-8B-Instruct"
+REV = REVISIONS[MODEL]
 BASE = Path("data/interim/agentnet_crops")
 PROMPT = ("This image is a crop of a computer screen. Look at the exact centre of the image. "
           "Is a mouse pointer (an arrow, a pointing hand, or a text I-beam cursor) visible with its tip within about "
@@ -30,8 +35,9 @@ model = Qwen3VLForConditionalGeneration.from_pretrained(MODEL, revision=REV, dty
 yes, no = [proc.tokenizer.encode(w, add_special_tokens=False)[0] for w in ["Yes", "No"]]
 
 rows = []
-for sub, platform_col in [(BASE, None), (BASE / "winmac", "system")]:
-    lab = pd.read_csv(sub / "labels_unblinded.csv")
+for sub, platform_col, labels in [(BASE, None, "selections/agentnet_ubuntu_cursor_labels_rater1.csv"),
+                                  (BASE / "winmac", "system", "selections/agentnet_winmac_cursor_labels_rater1.csv")]:
+    lab = pd.read_csv(labels)  # rater 1 labels; crops are recreated under these names by scripts/34_agentnet_sample_and_crop.py
     for r in lab.itertuples():
         img = Image.open(sub / f"{r.crop_id}.png").convert("RGB").resize((480, 480), Image.LANCZOS)
         msgs = [{"role": "user", "content": [{"type": "image", "image": img}, {"type": "text", "text": PROMPT}]}]

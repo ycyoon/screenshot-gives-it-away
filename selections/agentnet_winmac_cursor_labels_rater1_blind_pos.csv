@@ -1,0 +1,117 @@
+sheet,pos,cursor_within25,hover_on_center_element,note
+0,0,no,no,docs search dropdown rows plain
+0,1,no,no,pdf text
+0,2,no,no,browser blank
+0,3,no,no,blank
+0,4,no,no,selected text (selection not hover)
+0,5,no,no,red button normal
+1,0,no,no,确定 button blue border = Windows default button
+1,1,yes,no,hand cursor ~18px from centre; row not highlighted
+1,2,yes,unclear,hand cursor ~19px; date cells 3-5 grey range (hover preview or selection?)
+1,3,no,no,hand cursor visible ~40px away (outside 25px); radio plain
+1,4,yes,unclear,arrow cursor tip at centre on single dropdown item highlighted blue (could be auto-highlight)
+1,5,no,no,text
+2,0,no,no,product image
+2,1,no,no,card text
+2,2,no,no,Excel ribbon tab plain
+2,3,unclear,no,hand-pointer shape inside framed tile at centre: probably an icon not the OS cursor
+2,4,no,no,image
+2,5,no,no,OK button default border; pointer shapes far away are list icons
+3,0,no,no,Select avatar button same as neighbour
+3,1,yes,no,hand cursor ~14px from centre on toggle; toggle normal off style
+3,2,no,no,arrow cursor far (~135px); grey area
+3,3,no,no,photo/blank
+3,4,no,no,menu whitespace
+3,5,yes,unclear,hand cursor at centre on select box; blue border could be focus or hover
+4,0,no,no,arrow cursor ~73px away
+4,1,unclear,no,arrow cursor ~28px from centre (borderline); chip plain like sibling
+4,2,no,no,I-beam ~70px away
+4,3,yes,no,arrow cursor ~13px from centre on font-name dropdown; boxes plain
+4,4,no,no,chart area
+4,5,no,no,template card plain
+5,0,no,no,Word style gallery plain
+5,1,no,no,calendar form whitespace
+5,2,no,no,arrow cursor ~67px away; checkbox plain
+5,3,no,no,dropdown plain
+5,4,no,no,ZIP field plain
+5,5,no,no,grey area
+6,0,no,no,blank with loading spinner
+6,1,no,no,Next button normal
+6,2,unclear,no,possible faint arrow overlapping 'Open' ~15px; row not highlighted
+6,3,no,no,search box text
+6,4,yes,no,arrow cursor tip at centre on Confirm button; no distinct hover style visible
+6,5,yes,no,arrow cursor tip at centre on heading text
+7,0,yes,no,hand cursor ~20px from centre on red button; colour same as other crop of this button
+7,1,no,no,ribbon Rotate icon plain
+7,2,no,no,arrow cursor ~70px away in dark panel
+7,3,no,no,START button normal
+7,4,unclear,no,possible cursor over scissors icon ~18px (could be icon shape)
+7,5,no,no,search box text
+8,0,no,no,Next button normal
+8,1,no,no,arrow cursor ~52px away; dock icon plain
+8,2,no,no,hollow arrow far (~115px); selected text
+8,3,no,no,checkbox plain
+8,4,no,no,greyed checkout button
+8,5,no,no,centre on map; cursor ~72px away on hovered menu row
+9,0,no,yes,hand cursor ~41px right of centre on same menu row; Heading 2 row grey hover highlight under centre
+9,1,unclear,no,arrow cursor ~31px above centre (borderline); menu plain
+9,2,yes,unclear,hand cursor ~21px; neighbouring Tasks row shows hover-only kebab icon
+9,3,no,no,file list plain
+9,4,no,no,hollow arrow ~42px away; Add Page plain
+9,5,no,no,product text
+10,0,no,no,hand cursor ~37px below centre; search input plain
+10,1,no,unclear,Forms drag handle visible at centre (shown on hover or focus); no cursor
+10,2,yes,yes,hand cursor at centre; Archive row hover highlight
+10,3,no,no,arrow ~41px away; chip same as sibling
+10,4,no,no,hand cursor ~97px away on other colour dot; centre dot plain
+10,5,unclear,no,hollow arrow ~25px below centre (borderline); dropdown plain
+11,0,no,no,document text
+11,1,no,no,grey panel
+11,2,no,no,START button normal
+11,3,no,no,filter list whitespace
+11,4,yes,no,hand cursor ~7px from centre; radio plain
+11,5,no,no,loading placeholders
+12,0,no,no,Search button normal
+12,1,yes,no,arrow cursor ~17px from centre on APPLY button; no distinct hover style
+12,2,no,no,font dropdown arrow plain
+12,3,no,no,Slides menu bar plain
+12,4,no,no,language list plain
+12,5,no,no,arrow ~77px away
+13,0,no,no,dialog X plain (window close button red elsewhere)
+13,1,no,no,text
+13,2,yes,no,hand cursor ~12px from centre on checkout button; no distinct hover style
+13,3,no,no,Excel ribbon tab plain
+13,4,no,no,menu row plain
+13,5,no,no,form text
+14,0,no,no,确定 button default border; no cursor
+14,1,yes,no,hollow arrow ~5px from centre on file row; row plain (other row selected)
+14,2,yes,no,I-beam at centre on form description; no hover style
+14,3,yes,yes,arrow ~5px; adjacent highlight-colour split-arrow has grey hover bg
+14,4,yes,yes,hand/arrow ~4px; Scholar title link underlined (hover)
+14,5,no,no,dock icons plain
+15,0,no,no,button edge plain
+15,1,no,no,grey/whitespace
+15,2,yes,yes,hand cursor ~9px on hamburger; 'Menu' hover tooltip shown
+15,3,no,no,hollow arrow ~78px away; Import toggle selected state
+15,4,yes,unclear,hand cursor ~17px on select box with blue border (focus or hover)
+15,5,no,no,Finder list row plain (another row selected)
+16,0,no,no,hand cursor ~110px away on avatar; menu row plain
+16,1,no,no,Search button normal
+16,2,no,no,template thumbnail plain
+16,3,no,no,grey area
+16,4,no,no,heading text
+16,5,yes,no,hand cursor at centre on Download button; no distinct hover style
+17,0,no,no,file row plain; hollow arrow ~90px away on another hovered row
+17,1,no,no,Browse button normal
+17,2,no,no,image
+17,3,no,no,Archive row plain; hand cursor ~118px away on hovered Copy row
+17,4,no,no,description field
+17,5,no,no,blank
+18,0,no,no,Word QAT save icon plain
+18,1,no,no,hand cursor ~65px away on New message icon (tooltip there)
+18,2,no,no,Next button normal
+18,3,no,no,OK button default border; far list icon
+18,4,no,no,I-beam ~70px away; dark gap
+18,5,no,no,suggestion row plain; cursor ~62px away on hovered next row
+19,0,no,no,image
+19,1,yes,yes,arrow ~7px on 保存 button; light-blue fill vs grey 取消 (Windows hover)

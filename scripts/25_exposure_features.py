@@ -1,6 +1,6 @@
-"""Per-card exposure features up to the pre-hover horizon.
+"""Per-card exposure features up to the pre-action horizon.
 
-OCR exposure   : from trajectory screenshots (24_traj_samples + 04 OCR): screens where the card's title was read.
+OCR exposure   : from session screenshots (24_session_screens.py + 04 OCR): screens where the card's title was read.
 Scroll exposure: page y of each card = scroll top at a trajectory screenshot + OCR title y / device-pixel ratio
                  (median over screens); cards never read are placed by monotone linear interpolation of page y on
                  DOM rank (linear extrapolation at the ends). In-view time = time the card's title y lay inside

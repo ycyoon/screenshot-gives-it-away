@@ -1,0 +1,117 @@
+crop_id,sheet,pos,cursor_within25,hover_on_center_element,note
+ae42d769,0,0,no,no,docs search dropdown rows plain
+e65f724d,0,1,no,no,pdf text
+41e03b3b,0,2,no,no,browser blank
+c57c001f,0,3,no,no,blank
+81e59905,0,4,no,no,selected text (selection not hover)
+f5a96010,0,5,no,no,red button normal
+3c58ba9b,1,0,no,no,确定 button blue border = Windows default button
+ed4f1925,1,1,yes,no,hand cursor ~18px from centre; row not highlighted
+9b8a10c3,1,2,yes,unclear,hand cursor ~19px; date cells 3-5 grey range (hover preview or selection?)
+5e1a6df1,1,3,no,no,hand cursor visible ~40px away (outside 25px); radio plain
+5556038e,1,4,yes,unclear,arrow cursor tip at centre on single dropdown item highlighted blue (could be auto-highlight)
+36a2eb2a,1,5,no,no,text
+543a8f49,2,0,no,no,product image
+671f4d21,2,1,no,no,card text
+370c120e,2,2,no,no,Excel ribbon tab plain
+8e4e981a,2,3,unclear,no,hand-pointer shape inside framed tile at centre: probably an icon not the OS cursor
+161ce77e,2,4,no,no,image
+9a8f7343,2,5,no,no,OK button default border; pointer shapes far away are list icons
+3b011eff,3,0,no,no,Select avatar button same as neighbour
+f2ca58eb,3,1,yes,no,hand cursor ~14px from centre on toggle; toggle normal off style
+48933689,3,2,no,no,arrow cursor far (~135px); grey area
+f1ff11fa,3,3,no,no,photo/blank
+4336d477,3,4,no,no,menu whitespace
+c8ad2951,3,5,yes,unclear,hand cursor at centre on select box; blue border could be focus or hover
+be606885,4,0,no,no,arrow cursor ~73px away
+92b1eb62,4,1,unclear,no,arrow cursor ~28px from centre (borderline); chip plain like sibling
+3df0f5a1,4,2,no,no,I-beam ~70px away
+3f73a439,4,3,yes,no,arrow cursor ~13px from centre on font-name dropdown; boxes plain
+c150ff34,4,4,no,no,chart area
+7456a886,4,5,no,no,template card plain
+ebdba8e0,5,0,no,no,Word style gallery plain
+2b9ae9c1,5,1,no,no,calendar form whitespace
+497f3aa0,5,2,no,no,arrow cursor ~67px away; checkbox plain
+946d6058,5,3,no,no,dropdown plain
+89596e6b,5,4,no,no,ZIP field plain
+813b42a5,5,5,no,no,grey area
+f11d7df6,6,0,no,no,blank with loading spinner
+6ab47414,6,1,no,no,Next button normal
+259ada5f,6,2,unclear,no,possible faint arrow overlapping 'Open' ~15px; row not highlighted
+b2424335,6,3,no,no,search box text
+05495665,6,4,yes,no,arrow cursor tip at centre on Confirm button; no distinct hover style visible
+8060de40,6,5,yes,no,arrow cursor tip at centre on heading text
+cb0291ab,7,0,yes,no,hand cursor ~20px from centre on red button; colour same as other crop of this button
+10040001,7,1,no,no,ribbon Rotate icon plain
+be3fa110,7,2,no,no,arrow cursor ~70px away in dark panel
+f281bcfd,7,3,no,no,START button normal
+70e546d0,7,4,unclear,no,possible cursor over scissors icon ~18px (could be icon shape)
+b85afed8,7,5,no,no,search box text
+2f37d969,8,0,no,no,Next button normal
+e17f5d4c,8,1,no,no,arrow cursor ~52px away; dock icon plain
+6b8b77f0,8,2,no,no,hollow arrow far (~115px); selected text
+e47b158d,8,3,no,no,checkbox plain
+281acd60,8,4,no,no,greyed checkout button
+10c04f98,8,5,no,no,centre on map; cursor ~72px away on hovered menu row
+f280a7fb,9,0,no,yes,hand cursor ~41px right of centre on same menu row; Heading 2 row grey hover highlight under centre
+c8feca83,9,1,unclear,no,arrow cursor ~31px above centre (borderline); menu plain
+a21c250c,9,2,yes,unclear,hand cursor ~21px; neighbouring Tasks row shows hover-only kebab icon
+47751b4f,9,3,no,no,file list plain
+1b60b37b,9,4,no,no,hollow arrow ~42px away; Add Page plain
+77982494,9,5,no,no,product text
+f8a55c60,10,0,no,no,hand cursor ~37px below centre; search input plain
+516b4bbb,10,1,no,unclear,Forms drag handle visible at centre (shown on hover or focus); no cursor
+53c95ef7,10,2,yes,yes,hand cursor at centre; Archive row hover highlight
+b988aadb,10,3,no,no,arrow ~41px away; chip same as sibling
+53399528,10,4,no,no,hand cursor ~97px away on other colour dot; centre dot plain
+c8c45e1e,10,5,unclear,no,hollow arrow ~25px below centre (borderline); dropdown plain
+5699eaf7,11,0,no,no,document text
+7536166b,11,1,no,no,grey panel
+55579feb,11,2,no,no,START button normal
+719bf847,11,3,no,no,filter list whitespace
+eed7d3e4,11,4,yes,no,hand cursor ~7px from centre; radio plain
+56d2017b,11,5,no,no,loading placeholders
+c07dc313,12,0,no,no,Search button normal
+53b151ac,12,1,yes,no,arrow cursor ~17px from centre on APPLY button; no distinct hover style
+ae186654,12,2,no,no,font dropdown arrow plain
+7c0c3f2a,12,3,no,no,Slides menu bar plain
+f1c00867,12,4,no,no,language list plain
+94fe759a,12,5,no,no,arrow ~77px away
+56dbcd57,13,0,no,no,dialog X plain (window close button red elsewhere)
+d8394c3e,13,1,no,no,text
+69ee1a92,13,2,yes,no,hand cursor ~12px from centre on checkout button; no distinct hover style
+eda99353,13,3,no,no,Excel ribbon tab plain
+ab976d37,13,4,no,no,menu row plain
+05d2223f,13,5,no,no,form text
+2d37ffbe,14,0,no,no,确定 button default border; no cursor
+a25b44f1,14,1,yes,no,hollow arrow ~5px from centre on file row; row plain (other row selected)
+879aad1d,14,2,yes,no,I-beam at centre on form description; no hover style
+e36597a0,14,3,yes,yes,arrow ~5px; adjacent highlight-colour split-arrow has grey hover bg
+ab2d9512,14,4,yes,yes,hand/arrow ~4px; Scholar title link underlined (hover)
+ba5a676f,14,5,no,no,dock icons plain
+bac7ec39,15,0,no,no,button edge plain
+d061ebd2,15,1,no,no,grey/whitespace
+76713271,15,2,yes,yes,hand cursor ~9px on hamburger; 'Menu' hover tooltip shown
+affddbe5,15,3,no,no,hollow arrow ~78px away; Import toggle selected state
+7595dddc,15,4,yes,unclear,hand cursor ~17px on select box with blue border (focus or hover)
+815578a0,15,5,no,no,Finder list row plain (another row selected)
+71326aab,16,0,no,no,hand cursor ~110px away on avatar; menu row plain
+e2a4617f,16,1,no,no,Search button normal
+29bb46ea,16,2,no,no,template thumbnail plain
+534d9457,16,3,no,no,grey area
+37e381e0,16,4,no,no,heading text
+59013a31,16,5,yes,no,hand cursor at centre on Download button; no distinct hover style
+bdda243b,17,0,no,no,file row plain; hollow arrow ~90px away on another hovered row
+8519541d,17,1,no,no,Browse button normal
+68463c30,17,2,no,no,image
+845af5ef,17,3,no,no,Archive row plain; hand cursor ~118px away on hovered Copy row
+7e2a5f11,17,4,no,no,description field
+079da00e,17,5,no,no,blank
+cf4977ae,18,0,no,no,Word QAT save icon plain
+69bb2274,18,1,no,no,hand cursor ~65px away on New message icon (tooltip there)
+d417c34e,18,2,no,no,Next button normal
+58c9ceea,18,3,no,no,OK button default border; far list icon
+250ba7da,18,4,no,no,I-beam ~70px away; dark gap
+e4f91ef9,18,5,no,no,suggestion row plain; cursor ~62px away on hovered next row
+ed57f5e9,19,0,no,no,image
+41a38791,19,1,yes,yes,arrow ~7px on 保存 button; light-blue fill vs grey 取消 (Windows hover)

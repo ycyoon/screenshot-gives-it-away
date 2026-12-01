@@ -1,7 +1,6 @@
 import os
 
-# This host is memory-fragmented: allocators that request transparent huge pages stall in kernel
-# compaction for minutes. Disable THP requests from Arrow's allocator and NumPy (must run before
-# pyarrow/numpy are imported, so also set in env.sh).
+# Ask Arrow and NumPy not to request transparent huge pages. On hosts with fragmented memory such requests can stall
+# for minutes in kernel compaction. This must run before pyarrow/numpy are imported, so it is also set in env.sh.
 os.environ.setdefault("ARROW_DEFAULT_MEMORY_POOL", "system")
 os.environ.setdefault("NUMPY_MADVISE_HUGEPAGE", "0")

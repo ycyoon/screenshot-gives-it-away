@@ -1,7 +1,7 @@
 """Evaluate the page-wide candidate task (scripts/20_page_rank.py): metrics, user-bootstrap CIs, paired differences.
 
 P0_dom_rank (page order) is computed from the same records. Subsets by whether the clicked card is visible on the
-pre-hover screen (defined from the target, so diagnostic only).
+pre-action screen (defined from the target, so diagnostic only).
 """
 import argparse
 import json

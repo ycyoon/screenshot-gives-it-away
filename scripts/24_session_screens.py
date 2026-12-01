@@ -1,8 +1,8 @@
 """Scroll-trajectory screens: every earlier screenshot of the same results page before the click.
 
-For each pre-hover decision (opera_prehover_input.jsonl) walk back through the OPeRA full log of the same session
-with the same rule as 11_prehover_samples.py (stop at the first action on another page that is not a scroll) and
-keep ALL actions on the same URL that have a screenshot, oldest first. The last one is the pre-hover screen.
+For each pre-action decision (opera_prehover_input.jsonl) walk back through the OPeRA full log of the same session
+with the same rule as 11_preaction_samples.py (stop at the first action on another page that is not a scroll) and
+keep ALL actions on the same URL that have a screenshot, oldest first. The last one is the pre-action screen.
 Per-screen OCR reuses 04_screen_features.py on pseudo-samples "<sample_id>__t<k>".
 
 Steps: --select  -> data/processed/opera_traj_selection.csv, opera_traj_screens_input.jsonl (one row per screen)

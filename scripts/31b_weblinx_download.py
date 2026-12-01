@@ -1,4 +1,5 @@
-"""Selective WebLINX download (rate-limit friendly): for each demo in demo_ids.txt fetch replay.json + metadata.json,
+"""Selective WebLINX download (rate-limit friendly): for each demo in a list of demonstration ids (default
+selections/weblinx_demos_all500.txt; any file written by 31_weblinx_sample_ids.py) fetch replay.json + metadata.json,
 then only the screenshots and bbox files of browser turns on URLs that have a click (click turns and their possible
 same-URL control turns). ~3 requests/s, retries on HTTP 429.
 """
@@ -31,8 +32,8 @@ def get(path):
     return None
 
 
-IDS = sys.argv[1] if len(sys.argv) > 1 else "demo_ids.txt"
-for k, d in enumerate(open(ROOT / IDS).read().split()):
+IDS = sys.argv[1] if len(sys.argv) > 1 else "selections/weblinx_demos_all500.txt"
+for k, d in enumerate(open(IDS).read().split()):
     base = f"demonstrations/{d}"
     rp = get(f"{base}/replay.json")
     get(f"{base}/metadata.json")

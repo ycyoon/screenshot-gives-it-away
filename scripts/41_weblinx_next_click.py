@@ -1,9 +1,11 @@
 """WebLINX next-click test: does the action-time screenshot raise a VLM's next-click accuracy over an earlier screenshot?
 
-Pairs = the 633 WebLINX click turns with an earlier same-URL control screen (src/sightrec/weblinx.py, all candidates).
-Input: the last <=6 chat utterances before the click + one screenshot (action-time or control). The target element's
-text is NOT given. Qwen3-VL-8B outputs click(x, y) in [0, 1000] relative coordinates; hit = point inside the target bbox
-on that screen. Pilot = first N pairs in a seeded shuffle.
+Pairs = the WebLINX click turns of the demonstrations in --demos that have an earlier same-URL control screen
+(src/sightrec/weblinx.py, all candidates): 633 pairs for the initial 120 demonstrations, 1,995 for the 380 replication
+demonstrations, 2,628 for all 500. Input: the last <=6 chat utterances before the click + one screenshot (action-time or
+control). The target element's text is NOT given. Qwen3-VL-8B outputs click(x, y) in [0, 1000] relative coordinates;
+Qwen2.5-VL-7B outputs pixels of its resized image. hit = point inside the target bbox on the screen shown.
+--n N keeps the first N pairs of a seeded shuffle (the pre-registered pilot used --n 100); --n 0 keeps all pairs.
 """
 import argparse
 import json
@@ -16,11 +18,11 @@ import torch
 from PIL import Image
 
 sys.path.insert(0, "src")
+from sightrec.models import REVISIONS
 from sightrec.paths import RESULTS
 from sightrec.weblinx import build
 
-MODELS = {"qwen3vl8b": ("Qwen/Qwen3-VL-8B-Instruct", "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"),
-          "qwen25vl7b": ("Qwen/Qwen2.5-VL-7B-Instruct", "cc594898137f460bfe9f0759e9844b3ce807cfb5")}
+MODELS = {k: (m, REVISIONS[m]) for k, m in [("qwen3vl8b", "Qwen/Qwen3-VL-8B-Instruct"), ("qwen25vl7b", "Qwen/Qwen2.5-VL-7B-Instruct")]}
 ROOT = Path("data/raw/weblinx/demonstrations")
 PROMPT = ("You are a web navigator helping a user through a chat. Below is the recent conversation and a screenshot of the "
           "browser. Predict where the navigator clicks next. Answer only with click(x, y), where {coord}.\n\n## Conversation\n{chat}")
@@ -39,7 +41,7 @@ def main():
     ap.add_argument("--n", type=int, default=100)
     ap.add_argument("--out", required=True)
     ap.add_argument("--model", default="qwen3vl8b", choices=list(MODELS))
-    ap.add_argument("--demos", default=None, help="file of demo ids to use (default: all downloaded)")
+    ap.add_argument("--demos", default=None, help="file of demo ids, e.g. selections/weblinx_demos_initial120.txt (default: all downloaded)")
     args = ap.parse_args()
     act, ctl, _ = build(ROOT, False, demos=args.demos)
     by = {a["screen_id"]: a for a in act}

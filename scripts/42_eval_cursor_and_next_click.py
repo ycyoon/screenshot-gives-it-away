@@ -1,9 +1,12 @@
-"""Evaluate the synthetic-cursor test and the WebLINX next-click test.
+"""Evaluate the synthetic-cursor test (--e1: output files of 40_synthetic_cursor_test.py) and the WebLINX next-click
+test (--e2: an output file of 41_weblinx_next_click.py).
 
-the synthetic-cursor test: hit = prediction within 50 px of the ground-truth click; attraction = P(within 50 px of the distractor | cursor_far)
-    - P(within 50 px of the same point | clean); GT gain = hit(cursor_gt) - hit(clean). Parse failures count as misses.
-    Task-level bootstrap 95% CIs; primary = attraction(OpenCUA) - attraction(Qwen2.5-VL).
-the next-click test: hit = point inside the target bbox; difference action - control, demonstration-level bootstrap 95% CI.
+Synthetic-cursor test: hit = prediction within 50 px of the recorded click; attraction = P(within 50 px of the
+    distractor | cursor_far) - P(within 50 px of the same point | clean); cursor gain = hit(cursor_gt) - hit(clean).
+    Parse failures count as misses. Task-level cluster bootstrap 95% CIs (2,000 replicates). Pre-registered primary
+    comparison: attraction(OpenCUA-7B) - attraction(Qwen2.5-VL-7B). Output keys E1_<model>, E1_primary_..., E1_go.
+Next-click test: hit = point inside the target bbox; difference action-time - earlier screen, demonstration-level
+    cluster bootstrap 95% CI (2,000 replicates). Output key E2.
 """
 import argparse
 import json
