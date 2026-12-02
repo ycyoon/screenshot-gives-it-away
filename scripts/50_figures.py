@@ -51,7 +51,7 @@ def fig1():
     d = "data/interim/agentnet_crops/winmac/"
     # AgentNet crops are 240x240 around the click point; show the central 120x120 enlarged so the cursor is visible
     crops += [Image.open(d + f).convert("RGB").crop((60, 60, 180, 180)) for f in ["41a38791.png", "10c04f98.png"]]
-    titles = ["(a) OPeRA, click-time screenshot", "(b) OPeRA, earlier screenshot (same decision)",
+    titles = ["(a) OPeRA, action-time screenshot", "(b) OPeRA, earlier screenshot (same decision)",
               "(c) AgentNet (Windows), selected action frame", "(d) AgentNet, previous step's frame"]
     notes = ["clicked title in hover colour", "same title, no hover", "cursor on target; hover fill", "no cursor at click point"]
     fig = plt.figure(figsize=(7.0, 3.9))
