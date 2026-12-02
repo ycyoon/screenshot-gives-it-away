@@ -1,0 +1,216 @@
+{
+ "sta_table1_reproduced": {
+  "test": {
+   "click": 856,
+   "input": 107,
+   "scroll": 545
+  },
+  "train": {
+   "click": 4379,
+   "input": 499,
+   "scroll": 3334
+  }
+ },
+ "n_users_total": 54,
+ "test_users": 15,
+ "train_users": 39,
+ "train": {
+  "units_all_types": {
+   "click": 3576,
+   "scroll": 2763,
+   "input": 399
+  },
+  "with_img_act": {
+   "click": 3341,
+   "scroll": 2659
+  },
+  "with_img_pre": {
+   "click": 2928,
+   "scroll": 1273,
+   "input": 274
+  },
+  "in_scope": {
+   "click": 2765,
+   "scroll": 1197
+  },
+  "in_scope_total": 3962,
+  "users": 39,
+  "sessions": 450,
+  "units_per_user": [
+   1,
+   1,
+   2,
+   3,
+   5,
+   10,
+   13,
+   20,
+   20,
+   22,
+   23,
+   23,
+   24,
+   24,
+   29,
+   29,
+   33,
+   45,
+   48,
+   49,
+   51,
+   53,
+   76,
+   76,
+   87,
+   92,
+   107,
+   109,
+   117,
+   157,
+   159,
+   160,
+   169,
+   177,
+   198,
+   259,
+   351,
+   385,
+   755
+  ],
+  "click_target_in_outline": 0.9175406871609403,
+  "click_target_in_page_outline_untruncated": 0.9996383363471971,
+  "outline_tokens_quantiles": {
+   "0.1": 2981.6000000000004,
+   "0.5": 5733.0,
+   "0.9": 8186.0
+  },
+  "outline_truncated_frac": 0.337203432609793,
+  "gap_s_quantiles": {
+   "0.1": 0.772,
+   "0.25": 1.435,
+   "0.5": 3.3805,
+   "0.75": 12.02125,
+   "0.9": 35.310100000000006
+  },
+  "pre_event_type": {
+   "click": {
+    "click": 1208,
+    "navigation": 130,
+    "scroll": 1297,
+    "tab_activate": 130
+   },
+   "scroll": {
+    "click": 432,
+    "navigation": 373,
+    "scroll": 110,
+    "tab_activate": 282
+   }
+  },
+  "click_type_dist": {
+   "review": 577,
+   "other": 341,
+   "product_option": 322,
+   "product_link": 299,
+   "search": 281,
+   "purchase": 243,
+   "page_related": 152,
+   "nav_bar": 145,
+   "quantity": 120,
+   "cart_page_select": 103,
+   "suggested_term": 79,
+   "cart_side_bar": 59,
+   "filter": 44
+  }
+ },
+ "test": {
+  "units_all_types": {
+   "click": 856,
+   "scroll": 545,
+   "input": 107
+  },
+  "with_img_act": {
+   "click": 801,
+   "scroll": 527
+  },
+  "with_img_pre": {
+   "click": 664,
+   "scroll": 240,
+   "input": 70
+  },
+  "in_scope": {
+   "click": 628,
+   "scroll": 224
+  },
+  "in_scope_total": 852,
+  "users": 15,
+  "sessions": 91,
+  "units_per_user": [
+   4,
+   4,
+   5,
+   9,
+   11,
+   25,
+   27,
+   43,
+   50,
+   55,
+   67,
+   90,
+   131,
+   153,
+   178
+  ],
+  "click_target_in_outline": 0.9745222929936306,
+  "click_target_in_page_outline_untruncated": 1.0,
+  "outline_tokens_quantiles": {
+   "0.1": 3564.0,
+   "0.5": 6393.0,
+   "0.9": 8186.9
+  },
+  "outline_truncated_frac": 0.3075117370892019,
+  "gap_s_quantiles": {
+   "0.1": 0.7895000000000001,
+   "0.25": 1.59125,
+   "0.5": 3.3375,
+   "0.75": 11.3885,
+   "0.9": 33.45879999999999
+  },
+  "pre_event_type": {
+   "click": {
+    "click": 257,
+    "navigation": 24,
+    "scroll": 310,
+    "tab_activate": 37
+   },
+   "scroll": {
+    "click": 104,
+    "navigation": 64,
+    "scroll": 10,
+    "tab_activate": 46
+   }
+  },
+  "click_type_dist": {
+   "review": 177,
+   "product_link": 100,
+   "product_option": 57,
+   "quantity": 44,
+   "purchase": 43,
+   "search": 42,
+   "nav_bar": 30,
+   "cart_side_bar": 29,
+   "other": 28,
+   "suggested_term": 24,
+   "filter": 22,
+   "page_related": 18,
+   "cart_page_select": 14
+  }
+ },
+ "dropped_test_user_train_units": {
+  "click": 803,
+  "scroll": 571,
+  "input": 100
+ },
+ "images_needed": 6801,
+ "images_missing": []
+}

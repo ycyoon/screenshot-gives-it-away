@@ -1,5 +1,5 @@
 {
- "label": "pre-registered second extension sample (LEAK_PLAN.md 2026-12-01, part A); reported in the paper as an additional analysis",
+ "label": "pre-registered second extension sample (the registered plan); reported in the paper as an additional analysis",
  "model": "Qwen/Qwen3-VL-8B-Instruct (sightrec.models.REVISIONS)",
  "i_extension": {
   "next_click_all_pairs": {
