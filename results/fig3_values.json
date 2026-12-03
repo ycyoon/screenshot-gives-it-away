@@ -89,21 +89,21 @@
  ],
  "c": [
   {
-   "label": "click-time screens",
+   "label": "action-time screens",
    "estimate": 0.11417081370641742,
    "ci_low": 0.035960724043725384,
    "ci_high": 0.18504947263993313,
    "sample": "orig"
   },
   {
-   "label": "pre-action screens",
+   "label": "earlier screens",
    "estimate": 0.0052290717538395586,
    "ci_low": -0.06540577496749857,
    "ci_high": 0.06388999236058054,
    "sample": "orig"
   },
   {
-   "label": "difference (click-time minus pre-action)",
+   "label": "difference (action-time minus earlier)",
    "estimate": 0.10894174195257787,
    "ci_low": 0.04300877961564612,
    "ci_high": 0.1797788772706052,

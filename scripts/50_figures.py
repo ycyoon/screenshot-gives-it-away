@@ -131,10 +131,10 @@ def fig3_values():
         return float(x.d.mean()), *user_bootstrap(x, ["d"])["d"]
 
     pre_ids = set(pd.read_csv(RESULTS / "vlm_per_sample_holdout_users_prehover.csv").sample_id)
-    C = [("click-time screens", *gain("vlm_per_sample_holdout_users.csv", pre_ids), "orig"),
-         ("pre-action screens", *gain("vlm_per_sample_holdout_users_prehover.csv"), "orig")]
+    C = [("action-time screens", *gain("vlm_per_sample_holdout_users.csv", pre_ids), "orig"),
+         ("earlier screens", *gain("vlm_per_sample_holdout_users_prehover.csv"), "orig")]
     did = load("robustness_analyses.json")["opera_reversal_did"]["difference_in_differences"]
-    C += [("difference (click-time minus pre-action)", did["mean"], *did["CI95"], "orig")]
+    C += [("difference (action-time minus earlier)", did["mean"], *did["CI95"], "orig")]
     return A, B, C
 
 
@@ -146,7 +146,7 @@ def fig3():
               (B, "(b) WebLINX next-click accuracy, Δ (action-time − earlier)"),
               (C, "(c) OPeRA, held-out users: screenshot gain over text (ΔMRR) and its difference")]
     fig, axes = plt.subplots(3, 1, figsize=(7.0, 5.2), gridspec_kw={"height_ratios": [len(A), len(B) + 0.6, len(C) + 0.6]})
-    style = {"orig": (BLUE, "o", "initial sample"), "rep": (ORANGE, "s", "held-out replication sample")}
+    style = {"orig": (BLUE, "o", "initial sample"), "rep": (ORANGE, "s", "replication sample")}
     for ax, (rows, title) in zip(axes, panels):
         labels, y = [], []
         prev = None
