@@ -279,7 +279,7 @@ Data for AdSERP (Zenodo record 15236546, CC BY 4.0) and CUA-Suite (Hugging Face 
 ```bibtex
 @article{yoon2026screenshot,
   author  = {Yoon, Yeo-Chan},
-  title   = {The Screenshot Gives It Away: Auditing Action-Time Leakage in Human GUI Interaction Datasets},
+  title   = {The Screenshot Gives It Away: Action-Time Leakage in Screen-Grounded User Behavior Data},
   note    = {Manuscript under review},
   year    = {2026}
 }
