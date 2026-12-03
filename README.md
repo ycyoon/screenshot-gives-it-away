@@ -222,7 +222,7 @@ their per-decision metrics (`*_per_sample.csv`) are.
 | Paper | File in `results/` |
 |---|---|
 | Section 3.3 neutralization probe (Hit@1 0.40 vs chance 0.15, development set, click-time) | `baseline_metrics_dev_pilot.json` (`LEAK_learned_probe_neut`; neutralization: `sightrec.screen.neutralize_hover`) |
-| Section 3.4 OCR box heights (0.080 vs 0.041) | `opera_descriptives.json` (`ocr_box_height`) |
+| Section 3.4 OCR box heights (0.063 vs 0.038 at the click, 0.055 vs 0.039 before it) | `postreview_geometry_control.json` |
 | Leak audit table (OPeRA, WebLINX, AgentNet, Mind2Web) and Figure 3a | `leak_probe_opera.json`, `leak_probe_weblinx*.json`, `leak_probe_mind2web.json`, `leak_agentnet_vlm_rater.json`; rater 1 labels in `selections/agentnet_*_cursor_labels_rater1.csv` |
 | Evaluation inflation table and Figure 3b–c | `e2_full_metrics.json`, `e1b_e2b_metrics.json`, `e2_ext_*_metrics.json`, `e2_500_*_metrics.json`, `robustness_analyses.json` (`opera_reversal_did`), `fig3_values.json` |
 | OPeRA click-time gains (Section 6.2) | `vlm_metrics_holdout_users.json`, `vlm_metrics_dev_pilot.json`, `vlm_metrics_*_q4b.json`, `vlm_metrics_*_q8b.json` |
