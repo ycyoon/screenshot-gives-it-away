@@ -270,6 +270,7 @@ Each of these analyses was registered before its results (paper, Section 5.8).
 | Fine-tuning on action-time versus earlier screens (6.4) | `80_build_train_pairs.py`, `81_finetune_lora.py`, `82_eval_finetuned.py`, `83_training_harm_analysis.py`; added seeds and placebo `84_training_harm_seeds.py` | `training_harm_analysis.json`, `training_harm_train_summary.json`, `training_harm_seeds.json`, `training_harm_*preds*.jsonl`; training demos in `selections/weblinx_demos_train_rest.txt` |
 | Placebo comparison for Qwen2.5-VL-7B (6.2) | `85_placebo_qwen25vl7b.py` | `placebo_qwen25vl7b.json`, `placebo_qwen25vl7b_per_pair.jsonl` |
 | Rebuilt See, Think, Act setting on OPeRA (6.5) | `96_sta_common.py`, `96_sta_build.py`, `96_sta_train.py`, `96_sta_eval.py`, `96_sta_analysis.py` | `sta_analysis.json`, `sta_data_summary.json`, `sta_preds_*.jsonl`; recency checks `97_sta_recency_checks.py` → `sta_recency_checks.json` |
+| AdSERP click-prediction case study (7.4) | `98_adserp_case_build.py`, `98_adserp_case_rank.py`, `98_adserp_case_eval.py` | `adserp_case_{8b,4b,2b}.json`, `adserp_case_per_trial_*.csv`, `adserp_case_scores_*.jsonl` |
 
 Data for AdSERP (Zenodo record 15236546, CC BY 4.0) and CUA-Suite (Hugging Face `ServiceNow/VideoCUA`, MIT) go under
 `data/raw/adserp/` and `data/raw/cuasuite/`; the scripts download only the files they need.

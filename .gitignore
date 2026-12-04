@@ -4,3 +4,4 @@ __pycache__/
 results/logs/
 figures/
 .venv/
+logs/
