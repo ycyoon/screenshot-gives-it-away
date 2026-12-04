@@ -1,0 +1,217 @@
+{
+ "n_clicks": 100,
+ "n_crops": 600,
+ "note": "R1/R3 labelled in the earlier blinded session (blind/), R1b/R2/R4/R5 in blind2/; same rater 1, same 100 clicks. Holm over R1b, R2, R4, R5 vs R1 per outcome; R3 vs R1 unadjusted (reported before).",
+ "outcomes": {
+  "near_25px_unsure_as_no": {
+   "rates": {
+    "R1": {
+     "k": 89,
+     "n": 100,
+     "rate": 0.89
+    },
+    "R1b": {
+     "k": 86,
+     "n": 100,
+     "rate": 0.86
+    },
+    "R2": {
+     "k": 59,
+     "n": 100,
+     "rate": 0.59
+    },
+    "R3": {
+     "k": 3,
+     "n": 100,
+     "rate": 0.03
+    },
+    "R4": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0
+    },
+    "R5": {
+     "k": 5,
+     "n": 100,
+     "rate": 0.05
+    }
+   },
+   "vs_R1": {
+    "R1b": {
+     "only_R1": 3,
+     "only_R1b": 0,
+     "diff_rate": -0.030000000000000027,
+     "mcnemar_exact_p": 0.25,
+     "holm_p": 0.25
+    },
+    "R2": {
+     "only_R1": 30,
+     "only_R2": 0,
+     "diff_rate": -0.30000000000000004,
+     "mcnemar_exact_p": 1.862645149230957e-09,
+     "holm_p": 3.725290298461914e-09
+    },
+    "R3": {
+     "only_R1": 86,
+     "only_R3": 0,
+     "diff_rate": -0.86,
+     "mcnemar_exact_p": 2.5849394142282115e-26
+    },
+    "R4": {
+     "only_R1": 89,
+     "only_R4": 0,
+     "diff_rate": -0.89,
+     "mcnemar_exact_p": 3.2311742677852644e-27,
+     "holm_p": 1.2924697071141057e-26
+    },
+    "R5": {
+     "only_R1": 85,
+     "only_R5": 1,
+     "diff_rate": -0.84,
+     "mcnemar_exact_p": 2.248897290378544e-24,
+     "holm_p": 6.746691871135632e-24
+    }
+   }
+  },
+  "near_25px_unsure_as_yes": {
+   "rates": {
+    "R1": {
+     "k": 93,
+     "n": 100,
+     "rate": 0.93
+    },
+    "R1b": {
+     "k": 91,
+     "n": 100,
+     "rate": 0.91
+    },
+    "R2": {
+     "k": 65,
+     "n": 100,
+     "rate": 0.65
+    },
+    "R3": {
+     "k": 4,
+     "n": 100,
+     "rate": 0.04
+    },
+    "R4": {
+     "k": 1,
+     "n": 100,
+     "rate": 0.01
+    },
+    "R5": {
+     "k": 6,
+     "n": 100,
+     "rate": 0.06
+    }
+   },
+   "vs_R1": {
+    "R1b": {
+     "only_R1": 2,
+     "only_R1b": 0,
+     "diff_rate": -0.020000000000000018,
+     "mcnemar_exact_p": 0.5,
+     "holm_p": 0.5
+    },
+    "R2": {
+     "only_R1": 29,
+     "only_R2": 1,
+     "diff_rate": -0.28,
+     "mcnemar_exact_p": 5.774199962615967e-08,
+     "holm_p": 1.1548399925231934e-07
+    },
+    "R3": {
+     "only_R1": 89,
+     "only_R3": 0,
+     "diff_rate": -0.89,
+     "mcnemar_exact_p": 3.2311742677852644e-27
+    },
+    "R4": {
+     "only_R1": 92,
+     "only_R4": 0,
+     "diff_rate": -0.92,
+     "mcnemar_exact_p": 4.0389678347315804e-28,
+     "holm_p": 1.6155871338926322e-27
+    },
+    "R5": {
+     "only_R1": 88,
+     "only_R5": 1,
+     "diff_rate": -0.8700000000000001,
+     "mcnemar_exact_p": 2.908056841006738e-25,
+     "holm_p": 8.724170523020214e-25
+    }
+   }
+  },
+  "visible_anywhere": {
+   "rates": {
+    "R1": {
+     "k": 99,
+     "n": 100,
+     "rate": 0.99
+    },
+    "R1b": {
+     "k": 99,
+     "n": 100,
+     "rate": 0.99
+    },
+    "R2": {
+     "k": 93,
+     "n": 100,
+     "rate": 0.93
+    },
+    "R3": {
+     "k": 30,
+     "n": 100,
+     "rate": 0.3
+    },
+    "R4": {
+     "k": 24,
+     "n": 100,
+     "rate": 0.24
+    },
+    "R5": {
+     "k": 40,
+     "n": 100,
+     "rate": 0.4
+    }
+   },
+   "vs_R1": {
+    "R1b": {
+     "only_R1": 0,
+     "only_R1b": 0,
+     "diff_rate": 0.0,
+     "mcnemar_exact_p": 1.0,
+     "holm_p": 1.0
+    },
+    "R2": {
+     "only_R1": 6,
+     "only_R2": 0,
+     "diff_rate": -0.05999999999999994,
+     "mcnemar_exact_p": 0.03125,
+     "holm_p": 0.0625
+    },
+    "R3": {
+     "only_R1": 69,
+     "only_R3": 0,
+     "diff_rate": -0.69,
+     "mcnemar_exact_p": 3.3881317890172014e-21
+    },
+    "R4": {
+     "only_R1": 75,
+     "only_R4": 0,
+     "diff_rate": -0.75,
+     "mcnemar_exact_p": 5.293955920339377e-23,
+     "holm_p": 2.117582368135751e-22
+    },
+    "R5": {
+     "only_R1": 60,
+     "only_R5": 1,
+     "diff_rate": -0.59,
+     "mcnemar_exact_p": 5.377642775528102e-17,
+     "holm_p": 1.6132928326584306e-16
+    }
+   }
+  }
+ }
+}

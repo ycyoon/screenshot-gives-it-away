@@ -1,0 +1,126 @@
+{
+ "label": "exploratory (existing per-sample results; no new model runs)",
+ "sizes": {
+  "Qwen3-VL-2B": {
+   "available": true,
+   "n_decisions": 76,
+   "n_users": 16,
+   "same_76_as_2B": true,
+   "click_gain": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.11417081370641742,
+    "CI95": [
+     0.037332591355391444,
+     0.18031481342537015
+    ],
+    "perm_p": 0.023897610238976102
+   },
+   "pre_gain": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.0052290717538395586,
+    "CI95": [
+     -0.06547102932679852,
+     0.06206402024679336
+    ],
+    "perm_p": 0.8746125387461254
+   },
+   "difference_in_differences": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.10894174195257787,
+    "CI95": [
+     0.04252688381739333,
+     0.17883531879304906
+    ],
+    "perm_p": 0.0084991500849915
+   },
+   "DiD_holm_p_across_sizes": 0.0254974502549745
+  },
+  "Qwen3-VL-4B": {
+   "available": true,
+   "n_decisions": 76,
+   "n_users": 16,
+   "same_76_as_2B": true,
+   "click_gain": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.11272039095665255,
+    "CI95": [
+     0.04216079157060233,
+     0.18284390049702678
+    ],
+    "perm_p": 0.015798420157984203
+   },
+   "pre_gain": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.07625301176201453,
+    "CI95": [
+     0.02770929458740018,
+     0.14552746972477196
+    ],
+    "perm_p": 0.012698730126987301
+   },
+   "difference_in_differences": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.03646737919463803,
+    "CI95": [
+     -0.04673025155481296,
+     0.10777716181099553
+    ],
+    "perm_p": 0.45965403459654036
+   },
+   "DiD_holm_p_across_sizes": 0.9193080691930807
+  },
+  "Qwen3-VL-8B": {
+   "available": true,
+   "n_decisions": 76,
+   "n_users": 16,
+   "same_76_as_2B": true,
+   "click_gain": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.06308010364074437,
+    "CI95": [
+     -0.020054069072554984,
+     0.1267237527149169
+    ],
+    "perm_p": 0.17278272172782722
+   },
+   "pre_gain": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.02081023873787032,
+    "CI95": [
+     -0.024906732237267044,
+     0.071043480890179
+    ],
+    "perm_p": 0.40675932406759324
+   },
+   "difference_in_differences": {
+    "n": 76,
+    "clusters": 16,
+    "mean": 0.04226986490287406,
+    "CI95": [
+     -0.04865420428742796,
+     0.11941687264981225
+    ],
+    "perm_p": 0.4767523247675233
+   },
+   "DiD_holm_p_across_sizes": 0.9193080691930807
+  },
+  "Qwen3-VL-32B": {
+   "available": false,
+   "click_time_file": false,
+   "pre_action_file": true
+  }
+ },
+ "holm_family": [
+  "Qwen3-VL-2B",
+  "Qwen3-VL-4B",
+  "Qwen3-VL-8B"
+ ]
+}
