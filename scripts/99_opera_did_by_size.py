@@ -1,4 +1,4 @@
-"""Exploratory analysis (; no new model runs): OPeRA held-out click-ranking difference-in-differences per model size.
+"""Exploratory reanalysis (no new model runs): OPeRA held-out click-ranking difference-in-differences per model size.
 
 DiD = [MRR(Text + screenshot) - MRR(Text)] on click-time screens - the same gain on the earlier (pre-action) screens, on the
 held-out decisions that have both (76 decisions, 16 users), as scripts/46 ("opera_reversal_did") does for Qwen3-VL-2B.
